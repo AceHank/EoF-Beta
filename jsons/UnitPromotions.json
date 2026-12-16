@@ -136,9 +136,9 @@
 	//Sacred Sun Theocracy~~~~~~~
 	{
 		"name": "Devoted Learner",
-		"uniques": ["Comment [When adjacent to a [Great Prophet], this unit gain 1 XP at turn end]",
+		"uniques": ["Comment [When adjacent to a [Great Prophet], this unit gain 1 XP every 2 turns]",
 		
-					"[This Unit] gains [1] XP <upon turn end> <every [3] turns> <when adjacent to a [Great Prophet] unit> <hidden from users>",
+					"[This Unit] gains [1] XP <upon turn end> <every [2] turns> <when adjacent to a [Great Prophet] unit> <hidden from users>",
 		]
 	},
 	
@@ -1221,12 +1221,12 @@
 	},
 	{
 		"name": "Infernal Regeneration",		
-		"uniques": ["Comment [Heals Azaniroth by 50 HP. Cost: 10 Mana. Cooldown: 15 turns.]"
+		"uniques": ["Comment [Heals [Archdemon Azaniroth] by 50 HP. Cost: 15 [Mana]. Cooldown: 10 turns.]"
 					]
 	},
 	{
 		"name": "Infernal Regeneration Cooldown",		
-		"uniques": ["Comment [Heals Azaniroth by 50 HP. Cost: 10 Mana. Cooldown: 15 turns.]"
+		"uniques": ["Comment [Heals [Archdemon Azaniroth] by 50 HP. Cost: 15 [Mana]. Cooldown: 10 turns.]"
 					]
 	},
 	{
@@ -1285,7 +1285,7 @@
 	//Salamander Empire~~~~~~~
 	{
 		"name": "Scorching Blow",
-		"uniques": ["Comment [Damaging an enemy applies [Burning] to Land unit for 2 turns. [Burning] unit takes 10 damage at turn end.]",
+		"uniques": ["Comment [Damaging an enemy applies [Burning] to Land unit for 2 turns. [Burning] unit takes 10 damage at turn start.]",
 					"[Target Unit] gains the [Burning] status for [2] turn(s) <upon damaging a [Land] unit> <hidden from users>"]
 	},
 	
@@ -1595,7 +1595,7 @@
 	},	
 	{
 		"name": "Armour of Frost",
-		"uniques": ["Comment [Passive. Block the next damage. Cooldown: 8 turns.]",
+		"uniques": ["Comment [Passive. Block the next damage. Cooldown: 10 turns.]",
 					
 		]
 	},

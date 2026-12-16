@@ -1718,7 +1718,7 @@
 				"cost": 400,
 				"maintenance": 2,
 				"requiredTech": "Atomic Theory",
-				"uniques": ["Comment [Attack applies [Disoriented] for 1 turn]",
+				"uniques": ["Comment [Attack applies [Disoriented] for 2 turns]",
 							"Only available <in cities with a [Eternal Glory Project]>",
 							"Only available <if [Focusing Crystal II] is constructed> <if [Obelisk Height II] is constructed>",
 							"Can be purchased with [Gold] [in all cities]",
