@@ -1,25 +1,90 @@
+v4.3
+
+New Civs:
+-Bleak Walker: If Einherjar Legion represents the Nordic belief of Honor in war, Bleak Walker represents the wildness, frenzy, and the bleakness of war.
+-Stygian Guard: An aquatic ancient race dwelling under the frozen lake of ..., now rises to conquer the surface
+-Tsukikaze Kenzoku: Hare demihuman civ that worship the Moon goddess (yeah, another Moon worshipper, much uniques very ideas)
+-Tyrindale Faey: The Faey of Tyrindale forest has lived in harmony with nature and each other for years, until...
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+v4.2
+
+New Civs:
+-Ekkimil Empire: Mesoamerican-themed Civilizations, worshipper of The Dying Star, they prophesied, prepared, and beckon the end time (so edgy)
+-Icztalatl Enclave: A Reptillian Enclave deep inside the Iczta jungle
+-Taoyuan Dynasty: Chinese Sanguo era inspired civ
+-The Atlanteans: How would you lead Atlantis before its demise? (pre-sunken Atlantis civ)
+-Yujiang Dynasty: Chinese-inspired dynasty built around the four mythical beasts of Chinese cosmology
+
+Universal changes:
+-Water Creature renamed to Aquatic
+-Flying units gained Anti-Air, now they can attack other Flying units
+-Changes several stats/resources gaining unique to scale with game speed
+-Further modernized status-related abilities (patch v4.1) to better clarify its intended effect and more accurate duration, this might results in nerf or buff. 
+ For example, "attacks/attacking" only applies on attack declaration and "damaging" also means when defending vs Melee.
+
+Civ changes:
+-Arata: (↑) Archer Maiden Rain of Arrows cooldown reduced to 5 turns from 7, Aragoto Blademaster Unyielding also gives +15% Strength when Wounded
+-Argonautian: (↑) Updated description and Civilopedia for better clarity on the uniques and added Future era Heroic General. Heroic General aura now only applies to Land Military, inline with Great General. Increased several of the one-time consume effect
+-Aureignis: (↑) Transmuter gained +1 Gold from Mined, Homonculus' Aspect of Horse movement increased to 2 from 1
+-Beastmen: (↓) Wardrummer more inline with GnK Great General, Rallying Cry now also grants "Can move after attacking" to stacked unit
+-Centaur: (↓) Warchief Crushed only applied on attack
+-Clockwerk: (↑) Mechanite promotion down to 20 damage taken per turn from 30
+-Deep Dweller: (↑) Deep One Aquatic changed into Abyssal, a stronger Aquatic
+-Dutushe: (↑) Pegasus Radiant Rider increased to 15 Golden Age points from 10
+-Einherjar: (↑) Valkyrie teleportation is now free of cost, Call of Valhalla now lasts for 4 turns, Valkyrie lasts 1 turn longer for every era, Valkyrie Blinding Smite only works on attack
+-Elmar: (↑) Moving Castle cost reduced by 10
+-Elven: (↑) Elven Ranger gained Elusive but lose its extra Strength
+-Gnoll: (↑) Gnoll Basher +1 Strength
+-Gnome: (↑) UA now also affect Library
+-Goblin: (~) Wolfrider Ensnared only applied on attack
+-Hide: (↓) Kizuna now only applied for Shinobis in Enemy Major civilizations territory instead of any Enemy
+-Khassiya: (↑) Abode of Wisdom gained +2 Faith from Oasis
+-Leonin: (↑) Vanguard Stunned only applied on attack and to non-Stunned, Pride of Tyrian Chained only applied on attack to Water and Embaraked units
+-Merfolk: (~) Sea Warden Ensnared only applied on attack
+-Night Elven: (↑) UA Rooted cooldown down to 5 turns from 6, Sanctuary cooldown down to 4 turns from 5
+-Sacred Sun: (↑) Holy Tribunal GA point up to 3 per turn from 2 
+-Shield Dwarven: (↓) Bear Cavalier Broken only applied on attack
+-Tauren: (↑) Enchant Totem cooldown lowered to 6 turns
+-Teutonica: (↑) Shock Trooper Stunned only applied on attack and to non-Stunned
+-The Amazons: (~) Chainmaster Disarmed only applied on attack
+-The Kaleeki: (↓) Chrono Disruption and Temporal Reset limit increase now also require 1 Coal
+-Vigilo: (↑) Alchemical Lab +1 Science
+
+Bug fixes:
+-Fixed Clockwerk Commander Protocol not giving +STR
+-Fixed Sacred Sun bugged Holy Tribunal
+-Fixed Shield Dwarven Runic Armament not applying the bonus STR
+-Fixed Troll Headhunter not gaining movement after attacking a Marked unit
+-Fixed various wrong statuses duration and/or description
+-Fixed various "enemy attacking this unit" promotion working both ways
+-Teleport abilities that gives extra attack now only do so when the unit actually teleports
+
+DON'T FORGET TO CHECK EACH
 
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 v4.1
 
-New Civs:
--Bleak Walker: If Einherjar Legion represents the Nordic belief of Honor in war, Bleak Walker represents the wildness, frenzy, and the bleakness of war.
--Ekkimil Empire: Mesoamerican-themed Civilizations, worshipper of The Dying Star, they prophesied, prepared, and beckon the end time (so edgy)
--Icztalatl Enclave: A Reptillian Enclave deep inside the Iczta jungle
--Stygian Guard: An aquatic ancient race dwelling under the frozen lake of ..., now rises to conquer the surface
--The Atlanteans: How would you lead Atlantis before its demise? (pre-sunken Atlantis civ)
--Tsukikaze Kenzoku: Hare demihuman civ that worship the Moon goddess (yeah, another Moon worshipper, much uniques very ideas)
--Tyrindale Faey: The Faey of Tyrindale forest has lived in harmony with nature and each other for years, until...
-
 Universal changes:
--Water Creature renamed to Abyssal
--Abyssal unit now can set up for ambush in Ocean
--All units with Water Creature now are replaced with Aquatic instead, a lesser Abyssal
--Sanctuary now is removed upon attacking a city (maybe? test pls)
+-In relation to EoF update v4.05 case, every "damage reduction" turned out to be better than expected (because they are also activated on attack for Melee), so I'm toning down the number for plenty of them, full list in Civ changes section.
+-Modernized plenty of ability related uniques and their tooltips, now they should reflect more accurately to what the tooltip says, 
+ i.e. "being damaged" means it's activated when the unit actually takes any damage be it when attacking/defending, "upon being attacked" means only when defending, etc.
 
 Civ changes:
--Salamander: Sun Obelisk now no longer reduces your Air unit capacity
--
+-Aureignis Dominium: (↓) Aspect of Tortoise DR reduced
+-Celestial: (↓) Spire DR reduced
+-Elmar: (↓) Aura of Protection DR reduced
+-Enkantos: (↑) UU's Mirage chance is now 100% but gained 5 turns of cooldown and Illusion duration up to 3 turns
+-Gold Dwarven: (↓) Heavily Armored DR reduced
+-Shield Dwarven: (↓) Heavily Armored DR reduced
+-Scazari: (↓) Armored Exoskeleton threshold from 50% to 40% HP
+-Teutonica: (↓) UA max DR reduced to 10 and only +1 DR every era
+-Troglodyte: (↓) Heavily Armored DR reduced
+
+Bug fixes:
+-Salamander's Sun Obelisk no longer reduces your city's Air unit capacity
+-Thanatos' Soul counter now should be visible on world screen
+-Sanctuary is now properly removed upon attacking a city
 
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 v4.05
@@ -61,7 +126,7 @@ Civ Changes:
 -The Titans: (↓) UU cost increased by 10
 
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-v3.9 
+v3.9
 
 New Civs:
 -Aureignis Dominium: An empire built upon alchemical and scholarly achivement, will their hubris become their downfal or their eternal glory?
