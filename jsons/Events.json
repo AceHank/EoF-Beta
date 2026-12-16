@@ -179,8 +179,8 @@
 						"Comment [+5 [Soul] multiplier for every Soul Harvest casted]",
 						
 						//backend
-						"Instantly gain [5] [Gold] <for every [Soul]> <for every [SHLimit]> <hidden from users>",
-						"Instantly gain [5] [Faith] <for every [Soul]> <for every [SHLimit]> <hidden from users>",
+						"Instantly gain [5] [Gold] <for every [Soul]> <for every [SHLimit]> <(modified by game speed)> <hidden from users>",
+						"Instantly gain [5] [Faith] <for every [Soul]> <for every [SHLimit]> <(modified by game speed)> <hidden from users>",
 						
 						"Instantly gain [1] [SHLimit] <hidden from users>",
 						"Instantly gain [-1] [Soul] <for every [Soul]> <hidden from users>",

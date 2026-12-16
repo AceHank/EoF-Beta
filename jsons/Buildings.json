@@ -333,8 +333,8 @@
 		"happiness": 2,
 		"hurryCostModifier": 50,
 		"uniques": ["Removes extra unhappiness from annexed cities", "Comment [Can be built in your own cities]",
-					"Comment [Gain +2 Golden Age points every turn]",
-					"Instantly gain [2 [Golden Age points] [Golden Age points] <upon turn end> <hidden from users>",
+					"Comment [Gain +3 Golden Age points every turn]",
+					"Instantly gain [3] [Golden Age points] <upon turn end> <hidden from users>",
 		],
 		"requiredTech": "Mathematics",
 		"civilopediaText": [
@@ -512,7 +512,7 @@
 	},
 	
 	//Gnome Alliance
-		/*
+		
 		{
 			"name": "Library R&D",
 			"uniqueTo": "Gnome Alliance",
@@ -521,7 +521,7 @@
 			"uniques": ["Only available <in cities with a [Library]>","Destroyed when the city is captured", "Automatically built in all cities where it is buildable",
 						"Unsellable", "Will not be displayed in Civilopedia"]
 		},
-		*/
+		
 		{
 			"name": "University R&D",
 			"uniqueTo": "Gnome Alliance",
@@ -615,7 +615,7 @@
 		"replaces": "Seaport",
 		"cost": 250,
 		"hurryCostModifier": 25,
-		"maintenance": 3,
+		"maintenance": 2,
 		"requiredBuilding": "Harbor",
 		"uniques": ["[+1 Production, +1 Gold] from [Water resource] tiles [in this city]", "[+1 Culture] from [Luxury resource] tiles [in this city]",
 			"Must be next to [Coast]", "[+15]% Production when constructing [Water] units [in this city]"],
@@ -1084,7 +1084,7 @@
 		"maintenance": 0,
 		"requiredTech": "Agriculture",
 		"uniques": ["Destroyed when the city is captured", //"[Land] Units adjacent to this city heal [15] HP per turn when healing"
-					"Comment [Unit adjacent to this city gain 10 damage reduction]", 
+					"Comment [Unit adjacent to this city gain 6 damage reduction]", 
 					],
 		"civilopediaText": [
 			{"text": "A tower for the well-being of the Celestials."},
@@ -1385,9 +1385,10 @@
 			"uniqueTo": "The Kaleeki",
 			"cost": 1,
 			"maintenance": 3,
-			"uniques": ["Comment [Convert 4 [Iron] into +1 limit for [Temporal Reset]]",
+			"uniques": ["Comment [Convert 4 [Iron] and 1 [Coal] into +1 limit for [Temporal Reset]]",
 						
 						"Consumes [4] [Iron] <hidden from users>", 
+						"Consumes [1] [Coal] <hidden from users>",
 						"Instantly gain [1] [TR Limit] <hidden from users>", 
 						"Only available <in cities with a [Gear Hive]> <in cities without a [Increase Chrono Disruption Limit]> <hidden from users>",
 						
@@ -1416,9 +1417,10 @@
 			"cost": 1,
 			"maintenance": 3,
 			"requiredTech": "Industrialization",
-			"uniques": ["Comment [Convert 4 [Iron] into +1 limit for [Chrono Disruption]]",
+			"uniques": ["Comment [Convert 4 [Iron] and 1 [Coal] into +1 limit for [Chrono Disruption]]",
 						
-						"Consumes [4] [Iron] <hidden from users>",  
+						"Consumes [4] [Iron] <hidden from users>",
+						"Consumes [1] [Coal] <hidden from users>",  
 						"Only available <in cities with a [Gear Hive]> <in cities without a [Increase Temporal Reset Limit]> <hidden from users>",
 						
 						"Limited to [1] per Civilization <hidden from users>",
@@ -1432,9 +1434,10 @@
 			"cost": 1,
 			"maintenance": 3,
 			"requiredTech": "Industrialization",
-			"uniques": ["Comment [Convert 4 [Iron] into +1 limit for [Chrono Disruption]]",
+			"uniques": ["Comment [Convert 4 [Iron] and 1 [Coal] into +1 limit for [Chrono Disruption]]",
 						
 						"Consumes [4] [Iron] <hidden from users>", 
+						"Consumes [1] [Coal] <hidden from users>",
 						"Only available <in cities with a [Gear Hive]> <in cities without a [Increase Temporal Reset Limit]> <hidden from users>",
 						
 						"Limited to [1] per Civilization <hidden from users>",
@@ -1530,6 +1533,7 @@
 		"specialistSlots": {"Scientist": 2},
 		"requiredBuilding": "Library",
 		"uniques": ["[+2 Science] from [Jungle] tiles [in this city]",
+					"[+2 Faith] from [Oasis] tiles [in this city]",
 					"Comment [+1 Golden Age points for every specialist in this city (up to 10)]",
 					
 					"Instantly gain [1] [Golden Age points] <upon turn end> <in cities with at least [1] [Specialists]> <hidden from users>",
@@ -1556,13 +1560,13 @@
 		"specialistSlots": {"Engineer": 1},
 		"hurryCostModifier": 25,
 		"maintenance": 2,
-		"uniques": ["Comment [+4 [Gold], -1 [Production] from [Mine]d Strategic resource in this city]",
+		"uniques": ["Comment [+5 [Gold], -1 [Production] from [Mine]d Strategic resource in this city]",
 					"Comment [-10% [Gold] cost of purchasing buildings in this city]",
 					
-					"[+4 Gold, -1 Production] from [Iron] tiles [in this city] <hidden from users>",
-					"[+4 Gold, -1 Production] from [Coal] tiles [in this city] <hidden from users>",
-					"[+4 Gold, -1 Production] from [Aluminum] tiles [in this city] <hidden from users>",
-					"[+4 Gold, -1 Production] from [Uranium] tiles [in this city] <hidden from users>",
+					"[+5 Gold, -1 Production] from [Iron] tiles [in this city] <hidden from users>",
+					"[+5 Gold, -1 Production] from [Coal] tiles [in this city] <hidden from users>",
+					"[+5 Gold, -1 Production] from [Aluminum] tiles [in this city] <hidden from users>",
+					"[+5 Gold, -1 Production] from [Uranium] tiles [in this city] <hidden from users>",
 					"[Gold] cost of purchasing [All] buildings [-10]% <hidden from users>",
 		],
 		"requiredTech": "Economics"
@@ -2052,6 +2056,34 @@
 					"Comment [[Patlani Witz] is an improvement that has +2 [Gold] and provides +1 [Science], +1 [Faith] to adjacent [Jungle] tiles]",
 					"Only available <when religion is enabled>", "Destroyed when the city is captured",
 					]
+	},
+	
+	//Icztalatl Enclave
+	{
+		"name": "Calpulli",
+		"uniqueTo": "Icztalatl Enclave",
+		"replaces": "Garden",
+		"uniques": ["Comment [Can also be built next to [Jungle]]",
+					"[+1 Faith] from [Jungle] tiles [in this city]",
+					"Free [Tezcatl Reaver] appears <before discovering [Steel]>",
+					"Only available <in cities without a [Calpulli (Jungle)]> <hidden from users>",
+					"[+25]% Great Person generation [in this city]", "Must be next to [Fresh water]"],
+		"hurryCostModifier": 25,
+		"maintenance": 1,
+		"requiredTech": "Theology"
+	},
+	{
+		"name": "Calpulli (Jungle)",
+		"uniqueTo": "Icztalatl Enclave",
+		"uniques": ["Comment [Can also be built next to [Jungle]]",
+					"[+1 Faith] from [Jungle] tiles [in this city]",
+					"Free [Tezcatl Reaver] appears <before discovering [Steel]>",
+					"Only available <in cities without a [Garden]> <hidden from users>",
+					"Will not be displayed in Civilopedia",
+					"[+25]% Great Person generation [in this city]", "Must be next to [Jungle]"],
+		"hurryCostModifier": 25,
+		"maintenance": 1,
+		"requiredTech": "Theology"
 	},
 	
 	/*

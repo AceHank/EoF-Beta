@@ -84,5 +84,25 @@
         "Cassir Elix"
     ]
 },
+{
+    "name": "Great Serpent",
+    "unitNames": [
+        "Itztli Cuetzpalin",
+        "Ocelotl Tecpatl",
+        "Cuauhtli Yaotl",
+        "Mazatl Chimalli",
+        "Citlalin Coatl",
+        "Yaotl Atlatl",
+        "Chimalli Cuauhtli",
+        "Tlilli Coatl",
+        "Tochtli Itztli",
+        "Cuetzpalin Tlacateccatl",
+        "Ameyalli Yaotl",
+        "Tecpatl Cuauhtli",
+        "Yolotl Chimalli",
+        "Macuahuitl Tlacatl",
+        "Tecuani Coatl"
+    ]
+}
 
 ]

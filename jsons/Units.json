@@ -124,7 +124,7 @@
 		"strength": 16,
 		"cost": 90,
 		"requiredTech": "Civil Service",
-		"promotions": ["Sentry", "Water Creature", "Ensnare"],
+		"promotions": ["Sentry", "Aquatic", "Ensnare"],
 		"uniques": ["[+50]% Strength <vs [Mounted] units>"],
 		"upgradesTo": "Lancer",
 		"obsoleteTech": "Metallurgy",
@@ -138,9 +138,9 @@
 		"uniqueTo": "Beastmen Empire",
 		"replaces": "Great General",
 		"uniques": [
-            "[+15]% Strength bonus for [Military] units within [2] tiles",
+            "[+15]% Strength bonus for [{Military} {Land}] units within [2] tiles",
             "Can instantly construct a [Citadel] improvement <by consuming this unit>",
-			"Can be earned through combat",
+			"Can be earned through combat <for [Land] units>",
             "Is part of Great Person group [General]",
             "[This Unit] gets a name from the [Wardrummers] group",
 			"Great Person - [War]", "Unbuildable", "Uncapturable"],
@@ -180,10 +180,10 @@
 		"replaces": "Composite Bowman",
 		"unitType": "Archery",
 		"movement": 2,
-		"strength": 11,
+		"strength": 7,
 		"rangedStrength": 11,
 		"cost": 75,
-		"promotions": ["Woodsman"],
+		"promotions": ["Woodsman", "Elusive"],
 		"requiredTech": "Construction",
 		"obsoleteTech": "Machinery",
 		"upgradesTo": "Crossbowman",
@@ -205,7 +205,7 @@
 		"obsoleteTech": "Metal Casting",
 		"upgradesTo": "Swordsman",
 		"uniques" : ["[10]% Strength <when fighting in [Coastal] tiles>", "[10]% Strength <when fighting in [Fresh Water] tiles>", "Only available <in cities with a [Old God Monument]>"],
-		"promotions": ["Water Creature"],
+		"promotions": ["Abyssal"],
 		"attackSound": "nonmetalhit",
 		"civilopediaText": [
 			{"text": "Horror creature from the abysmal sea. Surfaced from the prayer and calling of the Cultist."},
@@ -321,7 +321,7 @@
 			"strength": 17,
 			"upgradesTo": "Longswordsman",
 			"uniques": ["Cannot be purchased", "Will not be displayed in Civilopedia", "Unbuildable", "Can instantly construct a [Citadel] improvement <by consuming this unit>",
-						"Empire enters a [8]-turn Golden Age <by consuming this unit>", "Gain [250] [Gold] <by consuming this unit>"],
+						"Empire enters a [8]-turn Golden Age <by consuming this unit>", "Gain [500] [Gold] <by consuming this unit> <(modified by game speed)>"],
 			"promotions": ["Agoge", "Heroic General",
 					   "Bloodbath"],
 			"attackSound": "metalhit"
@@ -331,12 +331,12 @@
 			"uniqueTo": "Argonautian States",
 			"unitType": "Archery",
 			"movement": 2,
-			"strength": 18,
+			"strength": 21,
 			"rangedStrength": 21,
 			"range": 2,
 			"upgradesTo": "Gatling Gun",
 			"uniques": ["Cannot be purchased", "Will not be displayed in Civilopedia", "Unbuildable", "Can instantly construct a [Citadel] improvement <by consuming this unit>",
-						"Gain [75] [Culture] <by consuming this unit>", "Can instantly construct a [Orion's Monument] improvement <by consuming this unit>", "Can move after attacking"],
+						"Gain [150] [Culture] <by consuming this unit> <(modified by game speed)>", "Can instantly construct a [Orion's Monument] improvement <by consuming this unit>", "Can move after attacking"],
 			"promotions": ["Agoge", "Heroic General",
 					   "Accuracy I", "Barrage I"],
 			"attackSound": "arrow"
@@ -374,7 +374,7 @@
 						"Empire enters a [8]-turn Golden Age <by consuming this unit>", "Can instantly construct a [Landmark] improvement <by consuming this unit>"],
 			"promotions": ["Agoge", "Heroic General",
 					   "Blitz", "Ignores ZOC"],
-			"attackSound": "metalhit"
+			"attackSound": "shot"
 		},
 		{
 			"name": "Castor",			//Atomic
@@ -406,7 +406,22 @@
 						"Free Great Person <by consuming this unit>"],
 			"promotions": ["Agoge", "Heroic General",
 					   "Logistics"],
-			"attackSound": "metalhit"
+			"attackSound": "shot"
+		},
+		{
+			"name": "Deus Ex Machina",	//Future
+			"uniqueTo": "Argonautian States",
+			"unitType": "Armored",
+			"movement": 5,
+			"strength": 150,
+			"cost": 425,
+			"uniques": ["Cannot be purchased", "Will not be displayed in Civilopedia", "Unbuildable", "Can instantly construct a [Citadel] improvement <by consuming this unit>",
+						"Can move after attacking", "No defensive terrain bonus", "Never appears as a Barbarian unit"
+						"Free [Nuclear Missile] appears <by consuming this unit>",
+						],
+			"promotions": ["Agoge", "Heroic General",
+						"March"],
+			"attackSound": "gdrAttack"
 		},
 		
 			//Heroes' Spells list
@@ -1250,10 +1265,10 @@
 					"Comment [Gain 1 [Mana] at turn end and upon defeating a non-Barbarian unit (up to 100 [Mana])\n]",
 					
 					//Abilities	
-					"Comment [[Hellstride]: Teleport up to 8 tiles away. Only useable as first action. Cost: 10 [Mana]. Cooldown: 8 turns.]", 
+					"Comment [[Hellstride]: Teleport up to 8 tiles away. Only useable as first action. Can attack after teleporting. Cost: 10 [Mana]. Cooldown: 8 turns.]", 
 					"Comment [[Infernal Regeneration]: Instantly heals 50 HP. Cost: 15 [Mana]. Cooldown: 10 turns.]",
-					"Comment [[Negative Energy Touch]: Until the start of your next turn, attack deals extra 30 damage for this turn and applies [Withered] for 1 turns. Cost: 15 [Mana]. Cooldown: 5 turns.]",
-					"Comment [[True Demon Form]: Heals 15 HP at turn end. All damage is increased by 15. +1 Movement and gain Flying. All other abilities cost 0 [Mana]. Duration: 3 turns. Cost: 99 [Mana].]",	
+					"Comment [[Negative Energy Touch]: Until the start of your next turn, damaging an enemy deals an extra 30 damage for this turn and applies [Withered] for 1 turns. Cost: 15 [Mana]. Cooldown: 5 turns.]",
+					"Comment [[True Demon Form]: Heals 15 HP at turn end. Damaging an enemy deals an extra 15 damage. +1 Movement and gain Flying. All other abilities cost 0 [Mana]. Duration: 3 turns. Cost: 99 [Mana].]",	
 
 					//Hellstride
 					"[This Unit] gains the [Hellstride] status for [1] turn(s) <for [0] movement> <costs [10] [Azaniroth Mana]> <when above [9] [Azaniroth Mana]> <for units without [Hellstride Cooldown]> <for units without [True Demon Form]> <hidden from users>",
@@ -1299,7 +1314,7 @@
 		"replaces": "Swordsman",
 		"unitType": "Sword",
 		"movement": 2,
-		"strength": 15,
+		"strength": 16,
 		"cost": 75,
 		"requiredTech": "Iron Working",
 		"upgradesTo": "Longswordsman",
@@ -1457,7 +1472,7 @@
 		"strength": 24,
 		"movement": 2,
 		"uniques": ["Unbuildable", "Cannot be purchased", "[-99]% Strength <when defending>",
-					"[This Unit] gains the [Cooldown] status for [2] turn(s)",
+					"[This Unit] gains the [Cooldown] status for [3] turn(s)",
 					"[This Unit] takes [101] damage <upon turn end> <for units without [Cooldown]>",
 		],
 		"promotions": ["Mirage"],
@@ -1560,8 +1575,8 @@
 					//Abilities	
 					"Comment [[Indomitable]: Gain Immunity from all negative statuses. Cost: 100 [Faith]]", 
 					"Comment [[Aura of Valour]: +15% Strength for adjacent units, stacks with Great General. Cost: 150 [Faith]]",
-					"Comment [[Call of Valhalla]: Summon 2 extra [Valkyrie]s for 3 turns. Cost: 300 [Faith]]",
-					"Comment [[Ride of the Valkyrie]: Teleport anywhere on the map. Only useable as first action. Cost: 50 [Faith]. Cooldown: 5 turns.]",	
+					"Comment [[Call of Valhalla]: Summon 2 extra [Valkyrie]s for 4 turns or until [Valkyrie] expires. Cost: 300 [Faith]]",
+					"Comment [[Ride of the Valkyrie]: Teleport anywhere on the map. Only useable as first action. Can attack after teleporting. Cooldown: 5 turns.]",	
 					
 					//Abilities
 					//Indomitable
@@ -1571,7 +1586,7 @@
 					"[This Unit] gains the [Aura of Valour] promotion <for [0] movement> <costs [+150 Faith] stats> <once> <hidden from users>",
 					
 					//Ride of the Valkyrie
-					"[This Unit] gains the [Ride of the Valkyrie] status for [1] turn(s) <for [0] movement> <costs [+50 Faith] stats> <for units without [Ride of the Valkyrie Cooldown]> <hidden from users>",
+					"[This Unit] gains the [Ride of the Valkyrie] status for [1] turn(s) <for [0] movement> <for units without [Ride of the Valkyrie Cooldown]> <hidden from users>",
 					"[This Unit] gains the [Ride of the Valkyrie Cooldown] status for [5] turn(s) <upon gaining the [Ride of the Valkyrie] status> <hidden from users>", 
 					
 					//Call of Valhalla
@@ -1580,6 +1595,14 @@
 					//Timer related
 					"Instantly gain [-30] [Favor] <hidden from users>",
 					"Instantly gain [10] [Valkyrie Lifespan] <hidden from users>",
+					"Instantly gain [1] [Valkyrie Lifespan] <starting from the [Classical era]> <hidden from users>",
+					"Instantly gain [1] [Valkyrie Lifespan] <starting from the [Medieval era]> <hidden from users>",
+					"Instantly gain [1] [Valkyrie Lifespan] <starting from the [Renaissance era]> <hidden from users>",
+					"Instantly gain [1] [Valkyrie Lifespan] <starting from the [Industrial era]> <hidden from users>",
+					"Instantly gain [1] [Valkyrie Lifespan] <starting from the [Modern era]> <hidden from users>",
+					"Instantly gain [1] [Valkyrie Lifespan] <starting from the [Atomic era]> <hidden from users>",
+					"Instantly gain [1] [Valkyrie Lifespan] <starting from the [Information era]> <hidden from users>",
+					"Instantly gain [1] [Valkyrie Lifespan] <starting from the [Future era]> <hidden from users>",
 					"[This Unit] takes [101] damage <upon turn end> <when below [1] [Valkyrie Lifespan]> <hidden from users>",
 					
 					//Strength scaling
@@ -1613,7 +1636,7 @@
 					//Abilities	
 					"Comment [[Indomitable]: Gain Immunity from ALL negative statuses. Cost: 100 [Faith]]", 
 					"Comment [[Aura of Valour]: +15% Strength for units adjacent to [Valkyrie]. Cost: 150 [Faith]]",
-					"Comment [[Ride of the Valkyrie]: Teleport anywhere on the map from Friendly territory. Cost: 50 [Faith]. Cooldown: 5 turns.]",	
+					"Comment [[Ride of the Valkyrie]: Teleport anywhere on the map from Friendly territory. Can attack after teleporting. Cooldown: 5 turns.]",	
 					
 					//Abilities
 					//Indomitable
@@ -1623,11 +1646,11 @@
 					"[This Unit] gains the [Aura of Valour] promotion <for [0] movement> <costs [+150 Faith] stats> <once> <hidden from users>",
 					
 					//Ride of the Valkyrie
-					"[This Unit] gains the [Ride of the Valkyrie] status for [1] turn(s) <for [0] movement> <costs [+50 Faith] stats> <in [Friendly Land] tiles> <for units without [Ride of the Valkyrie Cooldown]> <hidden from users>",
+					"[This Unit] gains the [Ride of the Valkyrie] status for [1] turn(s) <for [0] movement> <in [Friendly Land] tiles> <for units without [Ride of the Valkyrie Cooldown]> <hidden from users>",
 					"[This Unit] gains the [Ride of the Valkyrie Cooldown] status for [5] turn(s) <upon gaining the [Ride of the Valkyrie] status> <hidden from users>", 
 					
 					//Timer related
-					"Instantly gain [3] [Summoned Valkyrie Lifespan] <hidden from users>",
+					"Instantly gain [2] [Summoned Valkyrie Lifespan] <hidden from users>",
 					"[This Unit] takes [101] damage <upon turn end> <when below [1] [Valkyrie Lifespan]> <hidden from users>",
 					"[This Unit] takes [101] damage <upon turn end> <when below [1] [Summoned Valkyrie Lifespan]> <hidden from users>",
 					
@@ -1941,7 +1964,7 @@
 		"movement": 5,
 		"strength": 30,
 		"rangedStrength": 30,
-		"cost": 250,
+		"cost": 240,
 		"requiredResource": "Iron",
 		"requiredTech": "Navigation",
 		"obsoleteTech": "Electronics",
@@ -1967,7 +1990,7 @@
 		"hurryCostModifier": 50,
 		"uniques": ["Comment [Strength scales with the tech required for Gunpowder units.\nMay transform between 4 protocols: Aegis, Havoc, Hunter, and Commander with 4 turns of cooldown.\n\nAegis:]",
 					
-					"Comment [[Chrono Disruption]:\nEnemy attacking this unit enters a [Dimensional Prison] state until the end of their next turn.\nUnit in [Dimensional Prison] cannot be interacted with in any way and take 15 damage.\nOnly one unit can be in [Dimensional Prison] state at a time per Civilization, this limit can be increased.\n\nLimited to 10 units of [Clockwerk Automata].]",
+					"Comment [[Chrono Disruption]:\nEnemy attacking this unit enters a [Dimensional Prison] state until the end of their next turn.\nUnit in [Dimensional Prison] takes 15 damage at turn start and can't attack or be attacked.\nOnly one unit can be in [Dimensional Prison] state at a time per Civilization, this limit can be increased.\n\nLimited to 10 units of [Clockwerk Automata].]",
 					
 					"[This Unit] gains the [Chrono Disruption] status for [1] turn(s) <upon turn end> <hidden from users>",
 					
@@ -2007,10 +2030,10 @@
 		"hurryCostModifier": 50,
 		"uniques": ["Comment [Strength scales with the tech required for Gunpowder and Siege units.\nMay transform between 4 protocols: Aegis, Havoc, Hunter, and Commander with 4 turns of cooldown.\n\nHavoc:]",
 					
-					"Comment [[Explosive Charge]:\nAttack deals 20 extra damage, then damage adjacent enemies for the same amount at the start of target's turn. Cooldown: 10 turns.\n\nLimited to 10 units of [Clockwerk Automata].]",
+					"Comment [[Explosive Charge]:\nAttack deals 20 extra damage, then adjacent enemies at their turn start. Cooldown: 10 turns.\n\nLimited to 10 units of [Clockwerk Automata].]",
 					
-					"[Target Unit] gains the [Explosive Charge] status for [2] turn(s) <upon damaging a [non-[Explosive Charge]] unit> <for units without [Explosive Charge Cooldown]> <hidden from users>",
-					"[This Unit] gains the [Explosive Charge Cooldown] status for [10] turn(s) <upon damaging a [non-[Explosive Charge]] unit> <for units without [Explosive Charge Cooldown]> <hidden from users>",
+					"[Target Unit] gains the [Explosive Charge] status for [2] turn(s) <upon entering combat> <when attacking> <vs [non-[Explosive Charge]] units> <for units without [Explosive Charge Cooldown]> <hidden from users>",
+					"[This Unit] gains the [Explosive Charge Cooldown] status for [10] turn(s) <upon entering combat> <when attacking> <vs [non-[Explosive Charge]] units> <for units without [Explosive Charge Cooldown]> <hidden from users>",
 					
 					//Stuffs
 					
@@ -2058,8 +2081,7 @@
 					
 					"[+1] Range <for units without [Prepared Shot Cooldown]> <hidden from users>",
 					"[Target Unit] takes [10] damage <upon damaging a [All] unit> <for units without [Prepared Shot Cooldown]> <hidden from users>",
-					"[This Unit] gains the [Prepared Shot Cooldown] status for [2] turn(s) <upon damaging a [All] unit> <hidden from users>",
-					"[This Unit] gains the [Prepared Shot Cooldown] status for [2] turn(s) <upon losing at least [1] HP in a single attack> <hidden from users>",
+					"[This Unit] gains the [Prepared Shot Cooldown] status for [2] turn(s) <upon entering combat> <hidden from users>",
 					
 					//Stuffs
 					
@@ -2205,7 +2227,7 @@
 		"strength": 16,
 		"cost": 90,
 		"requiredTech": "Civil Service",
-		"promotions": ["Water Creature", "Boarding Party I", "Mind Spike"],
+		"promotions": ["Aquatic", "Boarding Party I", "Mind Spike"],
 		"uniques": ["[+50]% Strength <vs [Mounted] units>"],
 		"upgradesTo": "Lancer",
 		"obsoleteTech": "Metallurgy",
@@ -2239,7 +2261,7 @@
 		"replaces": "Knight",
 		"unitType": "Mounted",
 		"movement": 4,
-		"strength": 21,
+		"strength": 20,
 		"cost": 120,
 		"requiredTech": "Chivalry",
 		"obsoleteTech": "Military Science",
@@ -2565,7 +2587,7 @@
 		"requiredTech": "Agriculture",
 		"obsoleteTech": "Scientific Theory",
 		"uniques": ["Invisibility", 
-					"ActiveShinobi <in [Enemy] tiles> <hidden from users>",
+					"ShinobiActive <in [{Enemy} [Major}] tiles> <hidden from users>",
 					"Never appears as a Barbarian unit"],
 		"promotions": ["Ignore terrain cost", "Shadow Exit", "Phantom Unit", "Kizuna"],
 		"attackSound": "nonmetalhit"
@@ -2577,13 +2599,13 @@
 		"unitType": "Civilian",
 		"uniqueTo": "Ekkimil Empire",
 		"uniques": [
-			"Comment [Gain +3 [Science], +3 [Faith] when ending turn adjacent to a Friendly or Allied City-State's [City center]]",
+			"Comment [Gain +2 [Science], +2 [Faith] when ending turn adjacent to a Friendly or Allied City-State's [City center]]",
             "Can Spread Religion <for [4] movement> <[2] times>",
 			"Can remove other religions from cities <in [Friendly] tiles> <once>",
 			"Prevents spreading of religion to the city it is next to",
             "May enter foreign tiles without open borders",
-			"Gain [3] [Science] <upon turn end> <within [1] tiles of a [{Friendly} {CityStatesMarker}]> <hidden from users>",
-			"Gain [3] [Faith] <upon turn end> <within [1] tiles of a [{Friendly} {CityStatesMarker}]> <hidden from users>",
+			"Gain [2] [Science] <upon turn end> <within [1] tiles of a [{Friendly} {CityStatesMarker}]> <hidden from users>",
+			"Gain [2] [Faith] <upon turn end> <within [1] tiles of a [{Friendly} {CityStatesMarker}]> <hidden from users>",
 			"Unbuildable", "Cannot be purchased", "Will not be displayed in Civilopedia", "Religious Unit"],
 		"movement": 4,
 		"religiousStrength": 1000
@@ -2594,7 +2616,7 @@
 		"replaces": "Pikeman",
 		"unitType": "Sword",
 		"movement": 2,
-		"strength": 18,
+		"strength": 17,
 		"cost": 90,
 		"requiredTech": "Civil Service",
 		"uniques": ["[+50]% Strength <vs [Mounted] units>"],
@@ -2604,24 +2626,72 @@
 		"attackSound": "metalhit"
 	},
 	
+	//Icztalatl Enclave
+	{
+		"name": "Obsidian Serpent",
+		"uniqueTo": "Icztalatl Enclave",
+		"replaces": "Great General",
+		"unitType": "Sword",
+		"strength": 8,
+		"promotions": ["Drill I", "Poisonous Scales"],
+		"uniques": [
+			"Comment [Strength scales with strongest available Sword/Gunpowder unit]",
+			"Comment [+1% Strength for every 100 [Faith] stockpiled]",
+			"[+10] HP when healing",
+			"[+1]% Strength <for every [100] [Faith]> <hidden from users>",
+			
+			//scaling
+			"[+6] Strength <after discovering [Iron Working]> <hidden from users>", 	//14
+			"[+7] Strength <after discovering [Steel]> <hidden from users>",			//21
+			"[+3] Strength <after discovering [Iron Working]> <hidden from users>",		//24
+			"[+10] Strength <after discovering [Iron Working]> <hidden from users>",	//34
+			"[+16] Strength <after discovering [Iron Working]> <hidden from users>",	//50
+			"[+20] Strength <after discovering [Iron Working]> <hidden from users>",	//70
+			"[+20] Strength <after discovering [Iron Working]> <hidden from users>", 	//90
+			
+			//base GG
+            "[+15]% Strength bonus for [{Military} {Land}] units within [2] tiles",
+            "Can instantly construct a [Citadel] improvement <by consuming this unit>",
+			"Can be earned through combat <for [Land] units>",
+            "Is part of Great Person group [General]",
+            "[This Unit] gets a name from the [Great Serpent] group",
+			"Great Person - [War]", "Unbuildable", "Uncapturable"],
+		"movement": 2
+	},
 	
+	{
+		"name": "Tezcatl Reaver",
+		"uniqueTo": "Icztalatl Enclave",
+		"replaces": "Swordsman",
+		"unitType": "Sword",
+		"movement": 2,
+		"strength": 15,
+		"cost": 90,
+		"requiredTech": "Iron Working",
+		"promotions": ["Macuahuitl", "Poisonous Scales"],
+		"upgradesTo": "Longswordsman",
+		"obsoleteTech": "Steel",
+		"requiredResource": "Iron",
+		"hurryCostModifier": 20,
+		"attackSound": "metalhit"
+	},
 	
 	//Test Purpose
 		{
 			"name": "Meo",
-			"unitType": "Sword",
+			"unitType": "Mounted",
 			"replaces": "Warrior",
 			"uniqueTo": "Night Elven Enclave",
 			"movement": 5,
 			"strength": 10,
 			"cost": 1,
 			"hurryCostModifier": -90,
-			"promotions": ["Sturdy", "Runic Armament"],
+			"promotions": ["Sturdy", "Relentless"],
 			"uniques": ["Ignores terrain cost", "[This Unit] gains [100] XP <upon turn end>", "May travel on Water tiles without embarking",
 						"[+5] Sight", "Can move immediately once bought", "Can see over obstacles",
 						
 						//Put test stuffs below
-						"[This Unit] gains the [Cooldown] status for [99] turn(s) <upon losing at least [1] HP in a single attack> <hidden from users>",
+						"[This Unit] gains the [Mana Shield Cooldown] status for [4] turn(s) <upon entering combat> <when defending> <vs [Ranged] units> <hidden from users>",
 						
 						
 						
@@ -2633,14 +2703,14 @@
 			"name": "Meo 2",
 			"unitType": "Sword",
 			"replaces": "Warrior",
-			"uniqueTo": "Drow Village",
+			"uniqueTo": "Aellenari Empire",
 			"movement": 5,
 			"strength": 10,
 			"rangedStrength": 10,
 			"range": 3,
 			"cost": 1,
 			"hurryCostModifier": -90,
-			"promotions": ["Disturbing Presence"],
+			"promotions": ["Slave"],
 			"uniques": ["Ignores terrain cost", "[This Unit] gains [100] XP <upon turn end>", "May travel on Water tiles without embarking",
 						"[+5] Sight", "Can move immediately once bought", "Can see over obstacles",
 						

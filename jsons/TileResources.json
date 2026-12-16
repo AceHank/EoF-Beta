@@ -426,12 +426,12 @@
 		]
 	},
 	
-	//Thanatos Imperium
+	//Thanatos Theocracy
 	{
 		"name": "Soul",	
 		"resourceType": "Strategic",
 		"uniques": [
-			"Not shown on world screen <for [non-[Thanatos Imperium]] Civilizations>", "Doesn't generate naturally",
+			"Not shown on world screen <for [non-[Thanatos Theocracy]] Civilizations>", "Doesn't generate naturally",
 			"Stockpiled",
 			"Cannot be traded", 
 			"Excluded from map editor", 
@@ -747,6 +747,20 @@
 		"resourceType": "Strategic",
 		"uniques": [
 			"Not shown on world screen <for [non-[Night Elven Enclave]] Civilizations>", "Doesn't generate naturally",
+			"Stockpiled", 
+			"Cannot be traded", 
+			"Excluded from map editor", 
+			"Will not be displayed in Civilopedia"
+		]
+	},
+	
+	//Icztalatl Enclave
+	{
+		"name": "Tribute to the Obsidian Serpent",	
+		"resourceType": "Strategic",
+		"uniques": [
+			"Not shown on world screen <for [non-[Icztalatl Enclave]] Civilizations>", 
+			"Doesn't generate naturally",
 			"Stockpiled", 
 			"Cannot be traded", 
 			"Excluded from map editor", 

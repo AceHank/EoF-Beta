@@ -71,7 +71,7 @@
 	
 	{
 		"name": "Rallying Cry",
-		"uniques": ["Comment [+1 additional attack for stacked unit]",
+		"uniques": ["Comment [Can move after attacking and +1 additional attack for stacked unit]",
 		]
 	},
 	//Centaur Tribes~~~~~~~
@@ -94,7 +94,7 @@
 	},
 	{
 		"name": "Heroic General",
-		"uniques": ["[+15]% Strength bonus for [Military] units within [2] tiles"]
+		"uniques": ["[+15]% Strength bonus for [{Land} {Military}] units within [2] tiles"]
 	},
 	{
 		"name": "Impetus",
@@ -126,7 +126,7 @@
 	//Necrontia~~~~~~~
 	{
 		"name": "Sacrifice",
-		"uniques": ["Gain [20] [Culture] <by consuming this unit>"]
+		"uniques": ["Gain [20] [Culture] <by consuming this unit> <(modified by game speed)>"]
 	},
 	{
 		"name": "[Lich] ability",
@@ -160,7 +160,7 @@
 	},
 	{
 		"name": "Harpy",
-		"uniques": ["Flying", "Can pass through impassable tiles", "Can see over obstacles"]
+		"uniques": ["Flying", "Anti-Air", "Can pass through impassable tiles", "Can see over obstacles"]
 	},
 	
 	//Troll Tribes~~~~~~~
@@ -209,21 +209,21 @@
 	//Scazari Hive~~~~~~~
 	{
 		"name": "Armored Exoskeleton",
-		"uniques": ["Comment [50% damage reduction when below 50 HP]",
-					"[+1]% Strength <when defending> <when below [50] HP> <hidden from users>",
-					"[This Unit] heals [1] HP <upon losing at least [2] HP in a single attack> <when below [50] HP> <hidden from users>","[This Unit] heals [1] HP <upon losing at least [4] HP in a single attack> <when below [50] HP> <hidden from users>","[This Unit] heals [1] HP <upon losing at least [6] HP in a single attack> <when below [50] HP> <hidden from users>",
-					"[This Unit] heals [1] HP <upon losing at least [8] HP in a single attack> <when below [50] HP> <hidden from users>","[This Unit] heals [1] HP <upon losing at least [10] HP in a single attack> <when below [50] HP> <hidden from users>","[This Unit] heals [1] HP <upon losing at least [12] HP in a single attack> <when below [50] HP> <hidden from users>","[This Unit] heals [1] HP <upon losing at least [14] HP in a single attack> <when below [50] HP> <hidden from users>",
-					"[This Unit] heals [1] HP <upon losing at least [16] HP in a single attack> <when below [50] HP> <hidden from users>","[This Unit] heals [1] HP <upon losing at least [18] HP in a single attack> <when below [50] HP> <hidden from users>","[This Unit] heals [1] HP <upon losing at least [20] HP in a single attack> <when below [50] HP> <hidden from users>","[This Unit] heals [1] HP <upon losing at least [22] HP in a single attack> <when below [50] HP> <hidden from users>",
-					"[This Unit] heals [1] HP <upon losing at least [22] HP in a single attack> <when below [50] HP> <hidden from users>","[This Unit] heals [1] HP <upon losing at least [24] HP in a single attack> <when below [50] HP> <hidden from users>","[This Unit] heals [1] HP <upon losing at least [26] HP in a single attack> <when below [50] HP> <hidden from users>","[This Unit] heals [1] HP <upon losing at least [28] HP in a single attack> <when below [50] HP> <hidden from users>",
-					"[This Unit] heals [1] HP <upon losing at least [30] HP in a single attack> <when below [50] HP> <hidden from users>","[This Unit] heals [1] HP <upon losing at least [32] HP in a single attack> <when below [50] HP> <hidden from users>","[This Unit] heals [1] HP <upon losing at least [34] HP in a single attack> <when below [50] HP> <hidden from users>","[This Unit] heals [1] HP <upon losing at least [36] HP in a single attack> <when below [50] HP> <hidden from users>",
-					"[This Unit] heals [1] HP <upon losing at least [38] HP in a single attack> <when below [50] HP> <hidden from users>","[This Unit] heals [1] HP <upon losing at least [40] HP in a single attack> <when below [50] HP> <hidden from users>","[This Unit] heals [1] HP <upon losing at least [42] HP in a single attack> <when below [50] HP> <hidden from users>","[This Unit] heals [1] HP <upon losing at least [44] HP in a single attack> <when below [50] HP> <hidden from users>",
-					"[This Unit] heals [1] HP <upon losing at least [46] HP in a single attack> <when below [50] HP> <hidden from users>","[This Unit] heals [1] HP <upon losing at least [48] HP in a single attack> <when below [50] HP> <hidden from users>","[This Unit] heals [1] HP <upon losing at least [50] HP in a single attack> <when below [50] HP> <hidden from users>","[This Unit] heals [1] HP <upon losing at least [52] HP in a single attack> <when below [50] HP> <hidden from users>",
-					"[This Unit] heals [1] HP <upon losing at least [54] HP in a single attack> <when below [50] HP> <hidden from users>","[This Unit] heals [1] HP <upon losing at least [56] HP in a single attack> <when below [50] HP> <hidden from users>","[This Unit] heals [1] HP <upon losing at least [58] HP in a single attack> <when below [50] HP> <hidden from users>","[This Unit] heals [1] HP <upon losing at least [60] HP in a single attack> <when below [50] HP> <hidden from users>",
-					"[This Unit] heals [1] HP <upon losing at least [62] HP in a single attack> <when below [50] HP> <hidden from users>","[This Unit] heals [1] HP <upon losing at least [64] HP in a single attack> <when below [50] HP> <hidden from users>","[This Unit] heals [1] HP <upon losing at least [66] HP in a single attack> <when below [50] HP> <hidden from users>","[This Unit] heals [1] HP <upon losing at least [68] HP in a single attack> <when below [50] HP> <hidden from users>",
-					"[This Unit] heals [1] HP <upon losing at least [70] HP in a single attack> <when below [50] HP> <hidden from users>","[This Unit] heals [1] HP <upon losing at least [72] HP in a single attack> <when below [50] HP> <hidden from users>","[This Unit] heals [1] HP <upon losing at least [74] HP in a single attack> <when below [50] HP> <hidden from users>","[This Unit] heals [1] HP <upon losing at least [76] HP in a single attack> <when below [50] HP> <hidden from users>",
-					"[This Unit] heals [1] HP <upon losing at least [78] HP in a single attack> <when below [50] HP> <hidden from users>","[This Unit] heals [1] HP <upon losing at least [80] HP in a single attack> <when below [50] HP> <hidden from users>","[This Unit] heals [1] HP <upon losing at least [82] HP in a single attack> <when below [50] HP> <hidden from users>","[This Unit] heals [1] HP <upon losing at least [84] HP in a single attack> <when below [50] HP> <hidden from users>",
-					"[This Unit] heals [1] HP <upon losing at least [86] HP in a single attack> <when below [50] HP> <hidden from users>","[This Unit] heals [1] HP <upon losing at least [88] HP in a single attack> <when below [50] HP> <hidden from users>","[This Unit] heals [1] HP <upon losing at least [90] HP in a single attack> <when below [50] HP> <hidden from users>","[This Unit] heals [1] HP <upon losing at least [92] HP in a single attack> <when below [50] HP> <hidden from users>",
-					"[This Unit] heals [1] HP <upon losing at least [94] HP in a single attack> <when below [50] HP> <hidden from users>","[This Unit] heals [1] HP <upon losing at least [96] HP in a single attack> <when below [50] HP> <hidden from users>","[This Unit] heals [1] HP <upon losing at least [98] HP in a single attack> <when below [50] HP> <hidden from users>","[This Unit] heals [1] HP <upon losing at least [100] HP in a single attack> <when below [50] HP> <hidden from users>",
+		"uniques": ["Comment [50% damage reduction when below 40 HP]",
+					"[+1]% Strength <when defending> <when below [40] HP> <hidden from users>",
+					"[This Unit] heals [1] HP <upon losing at least [2] HP in a single attack> <when below [40] HP> <hidden from users>","[This Unit] heals [1] HP <upon losing at least [4] HP in a single attack> <when below [40] HP> <hidden from users>","[This Unit] heals [1] HP <upon losing at least [6] HP in a single attack> <when below [40] HP> <hidden from users>",
+					"[This Unit] heals [1] HP <upon losing at least [8] HP in a single attack> <when below [40] HP> <hidden from users>","[This Unit] heals [1] HP <upon losing at least [10] HP in a single attack> <when below [40] HP> <hidden from users>","[This Unit] heals [1] HP <upon losing at least [12] HP in a single attack> <when below [40] HP> <hidden from users>","[This Unit] heals [1] HP <upon losing at least [14] HP in a single attack> <when below [40] HP> <hidden from users>",
+					"[This Unit] heals [1] HP <upon losing at least [16] HP in a single attack> <when below [40] HP> <hidden from users>","[This Unit] heals [1] HP <upon losing at least [18] HP in a single attack> <when below [40] HP> <hidden from users>","[This Unit] heals [1] HP <upon losing at least [20] HP in a single attack> <when below [40] HP> <hidden from users>","[This Unit] heals [1] HP <upon losing at least [22] HP in a single attack> <when below [40] HP> <hidden from users>",
+					"[This Unit] heals [1] HP <upon losing at least [22] HP in a single attack> <when below [40] HP> <hidden from users>","[This Unit] heals [1] HP <upon losing at least [24] HP in a single attack> <when below [40] HP> <hidden from users>","[This Unit] heals [1] HP <upon losing at least [26] HP in a single attack> <when below [40] HP> <hidden from users>","[This Unit] heals [1] HP <upon losing at least [28] HP in a single attack> <when below [40] HP> <hidden from users>",
+					"[This Unit] heals [1] HP <upon losing at least [30] HP in a single attack> <when below [40] HP> <hidden from users>","[This Unit] heals [1] HP <upon losing at least [32] HP in a single attack> <when below [40] HP> <hidden from users>","[This Unit] heals [1] HP <upon losing at least [34] HP in a single attack> <when below [40] HP> <hidden from users>","[This Unit] heals [1] HP <upon losing at least [36] HP in a single attack> <when below [40] HP> <hidden from users>",
+					"[This Unit] heals [1] HP <upon losing at least [38] HP in a single attack> <when below [40] HP> <hidden from users>","[This Unit] heals [1] HP <upon losing at least [40] HP in a single attack> <when below [40] HP> <hidden from users>","[This Unit] heals [1] HP <upon losing at least [42] HP in a single attack> <when below [40] HP> <hidden from users>","[This Unit] heals [1] HP <upon losing at least [44] HP in a single attack> <when below [40] HP> <hidden from users>",
+					"[This Unit] heals [1] HP <upon losing at least [46] HP in a single attack> <when below [40] HP> <hidden from users>","[This Unit] heals [1] HP <upon losing at least [48] HP in a single attack> <when below [40] HP> <hidden from users>","[This Unit] heals [1] HP <upon losing at least [50] HP in a single attack> <when below [40] HP> <hidden from users>","[This Unit] heals [1] HP <upon losing at least [52] HP in a single attack> <when below [40] HP> <hidden from users>",
+					"[This Unit] heals [1] HP <upon losing at least [54] HP in a single attack> <when below [40] HP> <hidden from users>","[This Unit] heals [1] HP <upon losing at least [56] HP in a single attack> <when below [40] HP> <hidden from users>","[This Unit] heals [1] HP <upon losing at least [58] HP in a single attack> <when below [40] HP> <hidden from users>","[This Unit] heals [1] HP <upon losing at least [60] HP in a single attack> <when below [40] HP> <hidden from users>",
+					"[This Unit] heals [1] HP <upon losing at least [62] HP in a single attack> <when below [40] HP> <hidden from users>","[This Unit] heals [1] HP <upon losing at least [64] HP in a single attack> <when below [40] HP> <hidden from users>","[This Unit] heals [1] HP <upon losing at least [66] HP in a single attack> <when below [40] HP> <hidden from users>","[This Unit] heals [1] HP <upon losing at least [68] HP in a single attack> <when below [40] HP> <hidden from users>",
+					"[This Unit] heals [1] HP <upon losing at least [70] HP in a single attack> <when below [40] HP> <hidden from users>","[This Unit] heals [1] HP <upon losing at least [72] HP in a single attack> <when below [40] HP> <hidden from users>","[This Unit] heals [1] HP <upon losing at least [74] HP in a single attack> <when below [40] HP> <hidden from users>","[This Unit] heals [1] HP <upon losing at least [76] HP in a single attack> <when below [40] HP> <hidden from users>",
+					"[This Unit] heals [1] HP <upon losing at least [78] HP in a single attack> <when below [40] HP> <hidden from users>","[This Unit] heals [1] HP <upon losing at least [80] HP in a single attack> <when below [40] HP> <hidden from users>","[This Unit] heals [1] HP <upon losing at least [82] HP in a single attack> <when below [40] HP> <hidden from users>","[This Unit] heals [1] HP <upon losing at least [84] HP in a single attack> <when below [40] HP> <hidden from users>",
+					"[This Unit] heals [1] HP <upon losing at least [86] HP in a single attack> <when below [40] HP> <hidden from users>","[This Unit] heals [1] HP <upon losing at least [88] HP in a single attack> <when below [40] HP> <hidden from users>","[This Unit] heals [1] HP <upon losing at least [90] HP in a single attack> <when below [40] HP> <hidden from users>","[This Unit] heals [1] HP <upon losing at least [92] HP in a single attack> <when below [40] HP> <hidden from users>",
+					"[This Unit] heals [1] HP <upon losing at least [94] HP in a single attack> <when below [40] HP> <hidden from users>","[This Unit] heals [1] HP <upon losing at least [96] HP in a single attack> <when below [40] HP> <hidden from users>","[This Unit] heals [1] HP <upon losing at least [98] HP in a single attack> <when below [40] HP> <hidden from users>","[This Unit] heals [1] HP <upon losing at least [100] HP in a single attack> <when below [40] HP> <hidden from users>",
 		]
 	},
 	
@@ -268,7 +268,7 @@
 	},
 	{
 		"name": "Spire Damage Block",
-		"uniques": ["Comment [Reduces damage taken by 10 when adjacent to a [City center] with [Curative Spire]]",
+		"uniques": ["Comment [Reduces damage taken by 6 when adjacent to a [City center] with [Curative Spire]]",
 					
 					"[+1]% Strength <hidden from users>",
 					"[This Unit] heals [1] HP <upon losing at least [1] HP in a single attack> <in cities with a [Curative Spire]> <in tiles adjacent to [City center] tiles> <hidden from users>",
@@ -277,10 +277,10 @@
 					"[This Unit] heals [1] HP <upon losing at least [4] HP in a single attack> <in cities with a [Curative Spire]> <in tiles adjacent to [City center] tiles> <hidden from users>",
 					"[This Unit] heals [1] HP <upon losing at least [5] HP in a single attack> <in cities with a [Curative Spire]> <in tiles adjacent to [City center] tiles> <hidden from users>",
 					"[This Unit] heals [1] HP <upon losing at least [6] HP in a single attack> <in cities with a [Curative Spire]> <in tiles adjacent to [City center] tiles> <hidden from users>",
-					"[This Unit] heals [1] HP <upon losing at least [7] HP in a single attack> <in cities with a [Curative Spire]> <in tiles adjacent to [City center] tiles> <hidden from users>",
-					"[This Unit] heals [1] HP <upon losing at least [8] HP in a single attack> <in cities with a [Curative Spire]> <in tiles adjacent to [City center] tiles> <hidden from users>",
-					"[This Unit] heals [1] HP <upon losing at least [9] HP in a single attack> <in cities with a [Curative Spire]> <in tiles adjacent to [City center] tiles> <hidden from users>",
-					"[This Unit] heals [1] HP <upon losing at least [10] HP in a single attack> <in cities with a [Curative Spire]> <in tiles adjacent to [City center] tiles> <hidden from users>",
+				//	"[This Unit] heals [1] HP <upon losing at least [7] HP in a single attack> <in cities with a [Curative Spire]> <in tiles adjacent to [City center] tiles> <hidden from users>",
+				//	"[This Unit] heals [1] HP <upon losing at least [8] HP in a single attack> <in cities with a [Curative Spire]> <in tiles adjacent to [City center] tiles> <hidden from users>",
+				//	"[This Unit] heals [1] HP <upon losing at least [9] HP in a single attack> <in cities with a [Curative Spire]> <in tiles adjacent to [City center] tiles> <hidden from users>",
+				//	"[This Unit] heals [1] HP <upon losing at least [10] HP in a single attack> <in cities with a [Curative Spire]> <in tiles adjacent to [City center] tiles> <hidden from users>",
 
 		]
 	},
@@ -329,26 +329,26 @@
 		But unfortunately (or fortunately?) the bug seems to only appears on Building (in my limited testing).
 	*/
 	
+	/*
 	{					
 		"name": "Mirage",			
 		"uniques": ["Comment [Heals 20 HP and summon [Illusion] for 2 turns upon losing at least 20 HP in a single attack with 35% chance]",
 					"[This Unit] heals [20] HP <upon losing at least [20] HP in a single attack> <with [35]% chance> <hidden from users>",	
 					"Free [Illusion] appears <upon losing at least [20] HP in a single attack> <with [35]% chance> <hidden from users>"]
 	},
+	*/
 	
-	/*
-		This version of Mirage is what Mirage supposed to be, but because the Mirage Cooldown can't be triggered via City Attack, it is currently deactivated.
-		Relevant uniques in UnitTypes.json are removed. Will be fixed when 'upon losing HP' uniques work with '<vs units>' conditional.
 	{					
 		"name": "Mirage",			
-		"uniques": ["Comment [Free [Illusion] appears upon taking damage. Cooldown: 5 turns.]",
-					"Free [Illusion] appears <upon losing at least [1] HP in a single attack> <for [{non-[Mirage CD]} {Mirage}] units> <hidden from users>"]
+		"uniques": ["Comment [Free [Illusion] appears upon being attacked. Cooldown: 5 turns.]",
+					"Free [Illusion] appears <upon entering combat> <when defending> <for [{non-[Mirage CD]} {Mirage}] units> <hidden from users>",
+					"[This Unit] gains the [Mirage Cooldown] status for [5] turn(s) <upon entering combat> <when defending> <for [{non-[Mirage CD]} {Mirage}] units> <hidden from users>",
+					]
 	},
 	{					
 		"name": "Mirage Cooldown",			
 		"uniques": ["Comment [Mirage in on cooldown.]", "Mirage CD"]
 	},
-	*/
 	
 	//Nature's Keeper~~~~~~~
 	
@@ -397,13 +397,13 @@
 		"name": "Einherjar",
 		"uniques": ["Comment [Gain 25 [Faith] and 1 [Favor] upon being defeated]",
 					"Comment [Gain 1 [Favor] upon defeating non-Barbarian unit]",
-					"Instantly gain [25] [Faith] <upon being defeated> <hidden from users>",
+					"Instantly gain [25] [Faith] <upon being defeated> <(modified by game speed)> <hidden from users>",
 					"Instantly gain [1] [Favor] <upon being defeated> <hidden from users>",
 					"Instantly gain [1] [Favor] <upon defeating a [non-[Barbarian]] unit> <when below [1] [Valkyrie Lifespan]> <hidden from users>"]
 	},
 	{
 		"name": "Shield Wall",
-		"uniques": ["Comment [Immunity to Flanking]",
+		"uniques": ["Comment [Immune to Flanking]",
 					"Flank Immune <hidden from users>"]
 	},
 	{
@@ -446,23 +446,18 @@
 	//Teutonica Imperium~~~~~~~
 	{
 		"name": "Magitek",
-		"uniques": ["Comment [Reduces damage taken by 2, increased by 2 upon entering new era (up to 15)]",
+		"uniques": ["Comment [Reduces damage taken by 2, increased by 1 upon entering new era (up to 10)]",
 					
 					"[This Unit] heals [1] HP <upon losing at least [1] HP in a single attack> <hidden from users>",
 					"[This Unit] heals [1] HP <upon losing at least [2] HP in a single attack> <hidden from users>",
 					"[This Unit] heals [1] HP <upon losing at least [3] HP in a single attack> <starting from the [Classical era]> <hidden from users>",
-					"[This Unit] heals [1] HP <upon losing at least [4] HP in a single attack> <starting from the [Classical era]> <hidden from users>",
-					"[This Unit] heals [1] HP <upon losing at least [5] HP in a single attack> <starting from the [Medieval era]> <hidden from users>",
-					"[This Unit] heals [1] HP <upon losing at least [6] HP in a single attack> <starting from the [Medieval era]> <hidden from users>",
-					"[This Unit] heals [1] HP <upon losing at least [7] HP in a single attack> <starting from the [Renaissance era]> <hidden from users>",
-					"[This Unit] heals [1] HP <upon losing at least [8] HP in a single attack> <starting from the [Renaissance era]> <hidden from users>",
-					"[This Unit] heals [1] HP <upon losing at least [9] HP in a single attack> <starting from the [Industrial era]> <hidden from users>",
-					"[This Unit] heals [1] HP <upon losing at least [10] HP in a single attack> <starting from the [Industrial era]> <hidden from users>",
-					"[This Unit] heals [1] HP <upon losing at least [11] HP in a single attack> <starting from the [Modern era]> <hidden from users>",
-					"[This Unit] heals [1] HP <upon losing at least [12] HP in a single attack> <starting from the [Modern era]> <hidden from users>",
-					"[This Unit] heals [1] HP <upon losing at least [13] HP in a single attack> <starting from the [Atomic era]> <hidden from users>",
-					"[This Unit] heals [1] HP <upon losing at least [14] HP in a single attack> <starting from the [Atomic era]> <hidden from users>",
-					"[This Unit] heals [1] HP <upon losing at least [15] HP in a single attack> <starting from the [Information era]> <hidden from users>",
+					"[This Unit] heals [1] HP <upon losing at least [4] HP in a single attack> <starting from the [Medieval era]> <hidden from users>",
+					"[This Unit] heals [1] HP <upon losing at least [5] HP in a single attack> <starting from the [Renaissance era]> <hidden from users>",
+					"[This Unit] heals [1] HP <upon losing at least [6] HP in a single attack> <starting from the [Industrial era]> <hidden from users>",
+					"[This Unit] heals [1] HP <upon losing at least [7] HP in a single attack> <starting from the [Modern era]> <hidden from users>",
+					"[This Unit] heals [1] HP <upon losing at least [8] HP in a single attack> <starting from the [Atomic era]> <hidden from users>",
+					"[This Unit] heals [1] HP <upon losing at least [9] HP in a single attack> <starting from the [Information era]> <hidden from users>",
+					"[This Unit] heals [1] HP <upon losing at least [10] HP in a single attack> <starting from the [Future era]> <hidden from users>",
 		]
 	},
 	{
@@ -522,8 +517,8 @@
 	//Dutushe Dynasty
 	{
 		"name": "Radiant Rider",
-		"uniques": ["Comment [Gain 10 Golden Age point upon gaining this unit]",
-					"Instantly gain [10] [Golden Age points] <hidden from users>",
+		"uniques": [
+					"Instantly gain [15] [Golden Age points]",
 		]
 	},
 	
@@ -559,7 +554,7 @@
 	//Khassiya Dynasty
 	{
 		"name": "Outmaneuver",		
-		"uniques": ["Comment [+50% Flanking bonus if Mounted, ignores Zone of Control if not]",
+		"uniques": ["Comment [+50% Flanking bonus when Mounted, Ignores Zone of Control when Dismounted]",
 					"[+50]% to Flank Attack bonuses <for [Mounted] units> <hidden from users>",
 					"Ignores Zone of Control <for [non-[Mounted]] units> <hidden from users>",
 		]
@@ -569,7 +564,7 @@
 	{
 		"name": "Runic Armament",
 		"uniques": ["Comment [Double the combat bonus received from [Great General]]",
-			"[+15]% Strength bonus for [{non-[Great General]} {Runic Armament}] units within [2] tiles <hidden from users>",
+			"[+30]% Strength bonus for [Runic Armament] units within [2] tiles <for [Great General] units> <hidden from users>",
 		]
 	},
 	
@@ -629,7 +624,7 @@
 	},	
 	{
 		"name": "Kizuna",
-		"uniques": ["Comment [+5% Strength for every 2 [Shinobi] in Enemy territory, up to +50%.]",
+		"uniques": ["Comment [+5% Strength for every 2 [Shinobi] in Enemy Major Civilization territory, up to +50%.]",
 		
 					"[+5]% Strength <when number of [[ShinobiActive] Units] is more than [1]> <hidden from users>",	
 					"[+5]% Strength <when number of [[ShinobiActive] Units] is more than [3]> <hidden from users>",	
@@ -680,6 +675,39 @@
 		]
 	},			
 	
+	//Icztalatl Enclave
+	{
+		"name": "Non-Captured",
+		"uniques": [
+					"Comment [This unit is created in cities]",
+					
+		]
+	},	
+	{
+		"name": "Slave",
+		"uniques": [					
+					"[+50]% construction time for [all] improvements <when stacked with a [Slave Driver] unit>",
+					
+					//summon stuff
+					"Instantly gain [25] [Faith] <for [non-[Non-Captured]] units> <by consuming this unit> <costs [-1] [Tribute to the Obsidian Serpent]> <hidden from users>",
+					
+		]
+	},	
+	{
+		"name": "Poisonous Scales",
+		"uniques": ["Comment [Melee unit attacking this unit receives [Poisoned] for 2 turns. [Poisoned] unit takes 5 damage at turn end and -5 HP when healing.]",					
+					]
+	},
+	{
+		"name": "Slave Driver",
+		"uniques": [
+					"Comment [Provides 100% faster improvement build time to stacked [Worker] unit]",
+					
+					"Free [Worker] appears <upon defeating a [non-[Barbarian]] unit> <hidden from users>",
+					
+		]
+	},	
+	
 	//Universal~~~~~~~
 	{
 		"name": "Vigorous",
@@ -700,15 +728,29 @@
 					"Invisibility"]
 	},
 	{
-		"name": "Water Creature",		//TLDR: yes water good, no water basic
+		"name": "Aquatic",		//TLDR: yes water good, no water basic
 		"uniques": ["May travel on Water tiles without embarking", 
+					"[-15]% Strength <vs [{non-[Embarked]} {Water}]>",
 					"Comment [Eliminates combat penalty for attacking over a Coast or River]",
-					"Comment [-15% Strength vs Ships]",
 					"Eliminates combat penalty for attacking across a coast <hidden from users>", 
 					"Eliminates combat penalty for attacking over a river <hidden from users>",
-					"[-15]% Strength <vs [Melee Water]> <hidden from users>",
-					"[-15]% Strength <vs [Ranged Water]> <hidden from users>",
-					"[-15]% Strength <vs [Submarine]> <hidden from users>"]
+					]
+	},
+	{
+		"name": "Abyssal",		//TLDR: yes water good, no water basic
+		"uniques": ["May travel on Water tiles without embarking", 
+					"Comment [Eliminates combat penalty for attacking over a Coast or River]",
+					"Comment [[Deep Ambusher]: Gain Invisibility in [Ocean] tiles upon turn start when outside of combat in the last 3 turns. Invisibility is lost upon moving or attacking.]",
+					
+					"Eliminates combat penalty for attacking across a coast <hidden from users>", 
+					"Eliminates combat penalty for attacking over a river <hidden from users>",
+										
+					"Invisibility <hidden from users>",
+					"[This Unit] gains the [Invisible] promotion <upon turn start> <in [Water] tiles> <for units without [Cooldown]> <hidden from users>",
+					"[This Unit] loses the [Invisible] promotion <upon entering combat> <hidden from users>",
+					"[This Unit] loses the [Invisible] promotion <upon entering a [All] tile> <hidden from users>",
+					"[This Unit] gains the [Cooldown] status for [3] turn(s) <upon entering combat> <hidden from users>",
+					]
 	},
 	{
 		"name": "Bloodbath",
@@ -750,7 +792,7 @@
 	},
 	{
 		"name": "Wings",
-		"uniques": ["Flying", "Can pass through impassable tiles", "Can see over obstacles"]
+		"uniques": ["Flying", "Anti-Air", "Can pass through impassable tiles", "Can see over obstacles"]
 	},
 	{
 		"name": "Sanctuary",		//This should only be gained in opponent's turn, because of Sanctuary First Turn.
@@ -767,7 +809,7 @@
 	{
 		"name": "Heavily Armored",
 		"uniques": [
-			"Comment [25% damage reduction, up to 15 damage]",
+			"Comment [25% damage reduction, up to 10 damage]",
 			"[This Unit] heals [1] HP <upon losing at least [4] HP in a single attack> <hidden from users>",
 			"[This Unit] heals [1] HP <upon losing at least [8] HP in a single attack> <hidden from users>",
 			"[This Unit] heals [1] HP <upon losing at least [12] HP in a single attack> <hidden from users>",
@@ -778,11 +820,11 @@
 			"[This Unit] heals [1] HP <upon losing at least [32] HP in a single attack> <hidden from users>",
 			"[This Unit] heals [1] HP <upon losing at least [36] HP in a single attack> <hidden from users>",
 			"[This Unit] heals [1] HP <upon losing at least [40] HP in a single attack> <hidden from users>",
-			"[This Unit] heals [1] HP <upon losing at least [44] HP in a single attack> <hidden from users>",
-			"[This Unit] heals [1] HP <upon losing at least [48] HP in a single attack> <hidden from users>",
-			"[This Unit] heals [1] HP <upon losing at least [52] HP in a single attack> <hidden from users>",
-			"[This Unit] heals [1] HP <upon losing at least [56] HP in a single attack> <hidden from users>",
-			"[This Unit] heals [1] HP <upon losing at least [60] HP in a single attack> <hidden from users>",
+		//	"[This Unit] heals [1] HP <upon losing at least [44] HP in a single attack> <hidden from users>",
+		//	"[This Unit] heals [1] HP <upon losing at least [48] HP in a single attack> <hidden from users>",
+		//	"[This Unit] heals [1] HP <upon losing at least [52] HP in a single attack> <hidden from users>",
+		//	"[This Unit] heals [1] HP <upon losing at least [56] HP in a single attack> <hidden from users>",
+		//	"[This Unit] heals [1] HP <upon losing at least [60] HP in a single attack> <hidden from users>",
 			]
 	},
 	{
@@ -822,8 +864,14 @@
 	
 	//Universal~~~~~~~
 	{
+		"name": "TeleNoExtraAttack",
+		"uniques": ["Comment [Ignore this]",
+					"[-1] additional attacks per turn",
+		]
+	},
+	{
 		"name": "Bonebreaker",
-		"uniques": ["Comment [Attack has a 15% chance to apply [Stunned] target Land unit for 1 turn]",
+		"uniques": ["Comment [Damaging an enemy has a 15% chance to apply [Stunned] target Land unit for 1 turn]",
 					"[Target Unit] gains the [Stunned] status for [1] turn(s) <upon damaging a [Land] unit> <with [15]% chance> <hidden from users>"]
 	},
 	{
@@ -853,7 +901,7 @@
 	
 	{
 		"name": "Shields Up",
-		"uniques": ["Comment [Block the next attack. Cooldown: 5 turns.]",
+		"uniques": ["Comment [Block the next damage. Cooldown: 5 turns.]",
 		
 					"[This Unit] gains the [Shields Up Cooldown] status for [5] turn(s) <upon losing at least [1] HP in a single attack> <for units without [Shields Up Cooldown]> <hidden from users>",	
 					
@@ -903,6 +951,7 @@
 		"name": "Fly",	//Fly
 		"uniques": ["Comment [Activate to gain Flying for 2 turns. Cooldown: 10 turns.]",
 					"[This Unit] gains the [Fly Active] status for [2] turn(s) <for [0] movement> <for units without [Fly Cooldown]> <hidden from users>",	
+					"[This Unit] gains the [Fly Cooldown] status for [10] turn(s) <upon gaining the [Fly Active] status> <hidden from users>",
 					],
 	},
 	{
@@ -914,8 +963,7 @@
 					"Eliminates combat penalty for attacking across a coast",
 					"May travel on Water tiles without embarking",
 					"No defensive terrain bonus",
-					"Flying",
-					"[This Unit] gains the [Fly Cooldown] status for [10] turn(s) <upon gaining the [Fly Active] status> <hidden from users>",
+					"Flying", "Anti-Air",
 					]
 	},
 	{
@@ -938,12 +986,12 @@
 	//Clockwerk Theotechnate~~~~~~~
 	{
 		"name": "Overdrive Protocol",		
-		"uniques": ["Comment [Activate to gain +35% Strength and no wounded damage penalty for 2 turns. Receive 30 damage at turn end during the duration.]", 
+		"uniques": ["Comment [Activate to gain +35% Strength and no wounded damage penalty for 2 turns. Takes 20 damage at turn end during the duration.]", 
 					"[This Unit] gains the [Overdrive Protocol Active] status for [2] turn(s) <for [0] movement> <hidden from users>"]
 	},
 	{
 		"name": "Overdrive Protocol Active",
-		"uniques": ["[+35]% Strength", "No damage penalty for wounded units", "[This Unit] takes [30] damage <upon turn end>"]
+		"uniques": ["[+35]% Strength", "No damage penalty for wounded units", "[This Unit] takes [20] damage <upon turn end>"]
 	},
 	
 	//Gaia Preserver~~~~~~~
@@ -953,8 +1001,7 @@
 					"[This Unit] gains the [Chameleon Cloak Active] status for [3] turn(s) <for [0] movement> <for units without [Chameleon Cloak Cooldown]> <hidden from users>", 
 					"[This Unit] loses the [Chameleon Cloak Active] status <upon damaging a [All] unit> <hidden from users>",
 					"[This Unit] gains the [Chameleon Cloak Cooldown] status for [8] turn(s) <upon gaining the [Chameleon Cloak Active] status> <hidden from users>",
-					"[This Unit] gains the [Chameleon Cloak Cooldown] status for [2] turn(s) <upon damaging a [All] unit> <hidden from users>",
-					"[This Unit] gains the [Chameleon Cloak Cooldown] status for [2] turn(s) <upon losing at least [1] HP in a single attack> <hidden from users>"
+					"[This Unit] gains the [Chameleon Cloak Cooldown] status for [2] turn(s) <upon entering combat> <hidden from users>",
 					]
 	},
 	{
@@ -973,8 +1020,7 @@
 					"[This Unit] gains the [Shukuchi Active] status for [2] turn(s) <for [0] movement> <for units without [Shukuchi Cooldown]> <hidden from users>", 
 					"[This Unit] loses the [Shukuchi Active] status <upon damaging a [All] unit> <hidden from users>",
 					"[This Unit] gains the [Shukuchi Cooldown] status for [10] turn(s) <upon gaining the [Shukuchi Active] status> <hidden from users>",
-					"[This Unit] gains the [Shukuchi Cooldown] status for [2] turn(s) <upon damaging a [All] unit> <hidden from users>",
-					"[This Unit] gains the [Shukuchi Cooldown] status for [2] turn(s) <upon losing at least [1] HP in a single attack> <hidden from users>"
+					"[This Unit] gains the [Shukuchi Cooldown] status for [2] turn(s) <upon entering combat> <hidden from users>",
 					]
 	},
 	{
@@ -990,7 +1036,7 @@
 	//Harpies Tribe~~~~~~~
 	{
 		"name": "Galestorm Leap",		
-		"uniques": ["Comment [Teleport up to 5 tiles away. Only useable as first action. Cooldown: 12 turns.]", 
+		"uniques": ["Comment [Teleport up to 5 tiles away. Only useable as first action. Cannot attack after teleporting. Cooldown: 12 turns.]", 
 					"[This Unit] gains the [Galestorm Leap Active] status for [1] turn(s) <for [0] movement> <for units without [Galestorm Leap Cooldown]> <hidden from users>",
 					"[This Unit] gains the [Galestorm Leap Cooldown] status for [12] turn(s) <upon gaining the [Galestorm Leap Active] status> <hidden from users>", 
 					]
@@ -1006,20 +1052,13 @@
 	{
 		"name": "Harpies Flight",	//Harpies Flight
 		"uniques": ["Comment [[Harpies Flight]: Activate to gain Flying for 3 turns. Cooldown: 12 turns.]",
-					"[This Unit] gains the [Harpies Flight Active] status for [3] turn(s) <for [0] movement> <for units without [Harpies Flight Cooldown]> <hidden from users>",	
+					"[This Unit] gains the [Harpies Flight Active] status for [1] turn(s) <for [0] movement> <for units without [Harpies Flight Cooldown]> <hidden from users>",	
 					],
 	},
 	{
 		"name": "Harpies Flight Active",
 		"uniques": [
-					"Can pass through impassable tiles",
-					"All tiles cost 1 movement",
-					"Eliminates combat penalty for attacking over a river",
-					"Eliminates combat penalty for attacking across a coast",
-					"May travel on Water tiles without embarking",
-					"No defensive terrain bonus",
-					"Can see over obstacles",
-					"Flying",
+					"[This Unit] gains the [Fly Active] status for [3] turn(s) <upon gaining the [Harpies Flight Active] status> <hidden from users>",
 					"[This Unit] gains the [Harpies Flight Cooldown] status for [12] turn(s) <upon gaining the [Harpies Flight Active] status> <hidden from users>",
 					]
 	},
@@ -1031,7 +1070,7 @@
 	//Lyrian Kingdom~~~~~~~
 	{
 		"name": "Divine Smite",		
-		"uniques": ["Comment [Attack deals extra 15 damage. Cooldown: 5 turns.]", 
+		"uniques": ["Comment [Damaging an enemy deals an extra 15 damage. Cooldown: 5 turns.]", 
 					"[Target Unit] takes [15] damage <upon damaging a [All] unit> <for units without [Divine Smite Cooldown]> <hidden from users>",
 					"[+1]% Strength <for units without [Divine Smite Cooldown]> <hidden from users>",
 					"[This Unit] gains the [Divine Smite Cooldown] status for [5] turn(s) <upon damaging a [All] unit> <for units without [Divine Smite Cooldown]> <hidden from users>"]
@@ -1059,7 +1098,7 @@
 	//Shinso~~~~~~~
 	{
 		"name": "Withering Curse",		
-		"uniques": ["Comment [Attack applies [Withered] for 2 turns. [Withered] unit can't heal naturally, can't pillage, and receive no defensive terrain bonus. Cooldown: 5 turns.]", 
+		"uniques": ["Comment [Damaging an enemy applies [Withered] for 2 turns. [Withered] unit can't heal naturally, can't pillage, and receive no defensive terrain bonus. Cooldown: 5 turns.]", 
 					"[Target Unit] gains the [Withered] status for [3] turn(s) <upon damaging a [All] unit> <for units without [Withering Curse Cooldown]> <hidden from users>",
 					"[+1]% Strength <for units without [Withering Curse Cooldown]> <hidden from users>",
 					"[This Unit] gains the [Withering Curse Cooldown] status for [5] turn(s) <upon damaging a [All] unit> <for units without [Withering Curse Cooldown]> <hidden from users>"]
@@ -1072,9 +1111,9 @@
 	//Tauren Clan~~~~~~~
 	{
 		"name": "Enchant Totem",		
-		"uniques": ["Comment [Activate to gain 1 free attack for this turn. Cooldown: 10 turns.]",
+		"uniques": ["Comment [Activate to gain 1 free attack for this turn. Cooldown: 6 turns.]",
 					"[This Unit] gains the [Enchant Totem Active] status for [1] turn(s) <for [0] movement> <for units without [Enchant Totem Cooldown]> <hidden from users>", 
-					"[This Unit] gains the [Enchant Totem Cooldown] status for [10] turn(s) <upon gaining the [Enchant Totem Active] status> <hidden from users>",
+					"[This Unit] gains the [Enchant Totem Cooldown] status for [6] turn(s) <upon gaining the [Enchant Totem Active] status> <hidden from users>",
 					]
 	},
 	{
@@ -1092,8 +1131,10 @@
 	//Wizard Council~~~~~~~
 	{
 		"name": "Mana Shield",
-		"uniques": ["Comment [Block the next Ranged attack. Cooldown: 4 turns.]",
-					"[+1000]% Strength <when defending> <vs [Ranged] units> <for units without [Mana Shield Cooldown]> <hidden from users>"]
+		"uniques": ["Comment [Block the next Ranged attack from units. Cooldown: 4 turns.]",
+					"[+1000]% Strength <when defending> <vs [Ranged] units> <for units without [Mana Shield Cooldown]> <hidden from users>",
+					"[This Unit] gains the [Mana Shield Cooldown] status for [4] turn(s) <upon entering combat> <when defending> <vs [Ranged] units> <for units without [Mana Shield Cooldown]> <hidden from users>",
+					]
 	},
 	{
 		"name": "Mana Shield Cooldown",
@@ -1104,10 +1145,9 @@
 	//Undines~~~~~~~
 	{
 		"name": "Regeneration",		
-		"uniques": ["Comment [Heals 10 HP at turn end when not in combat in the last 2 turns.]", 
+		"uniques": ["Comment [Heals 10 HP at turn end when outside combat in the last 2 turns.]", 
 					"[This Unit] heals [10] HP <upon turn end> <for units without [Regeneration Cooldown]> <hidden from users>",
-					"[This Unit] gains the [Regeneration Cooldown] status for [2] turn(s) <upon damaging a [All] unit> <hidden from users>",
-					"[This Unit] gains the [Regeneration Cooldown] status for [2] turn(s) <upon losing at least [1] HP in a single attack> <hidden from users>",
+					"[This Unit] gains the [Regeneration Cooldown] status for [2] turn(s) <upon entering combat> <hidden from users>",
 					]
 	},
 	{
@@ -1119,7 +1159,7 @@
 	{
 		"name": "Disarming Strike",
 		"uniques": ["Comment [Attack applies [Disarmed] to Land unit for 1 turns. [Disarmed] unit can't attack. Cooldown: 6 turns.]",
-					"[Target Unit] gains the [Disarmed] status for [2] turn(s) <upon damaging a [Land] unit> <for units without [Disarming Strike Cooldown]> <hidden from users>",
+					"[Target Unit] gains the [Disarmed] status for [2] turn(s) <upon entering combat> <when attacking> <vs [Land] units> <for units without [Disarming Strike Cooldown]> <hidden from users>",
 					"[+1]% Strength <for units without [Disarming Strike Cooldown]> <hidden from users>",
 					"[This Unit] gains the [Disarming Strike Cooldown] status for [6] turn(s) <upon damaging a [Land] unit> <for units without [Disarming Strike Cooldown]> <hidden from users>"]
 	},
@@ -1131,20 +1171,20 @@
 	//Merfolk Council
 	{
 		"name": "Ensnaring Attack",
-		"uniques": ["Comment [Attack applies [Ensnared] to enemy Land, Embarked, and pre-Industrial era Water units for 1 turn. [Ensnared] units can't move and can't Melee attack. Cooldown: 8 turns.]",
-					"[Target Unit] gains the [Ensnared] status for [2] turn(s) <upon damaging a [Land] unit> <for units without [Ensnaring Attack Cooldown]> <hidden from users>",
-					"[Target Unit] gains the [Ensnared] status for [2] turn(s) <upon damaging a [Embarked] unit> <for units without [Ensnaring Attack Cooldown]> <hidden from users>",
-					"[Target Unit] gains the [Ensnared] status for [2] turn(s) <upon damaging a [{Water} {Ancient era}] unit> <for units without [Ensnaring Attack Cooldown]> <hidden from users>",
-					"[Target Unit] gains the [Ensnared] status for [2] turn(s) <upon damaging a [{Water} {Classical era}] unit> <for units without [Ensnaring Attack Cooldown]> <hidden from users>",
-					"[Target Unit] gains the [Ensnared] status for [2] turn(s) <upon damaging a [{Water} {Medieval era}] unit> <for units without [Ensnaring Attack Cooldown]> <hidden from users>",
-					"[Target Unit] gains the [Ensnared] status for [2] turn(s) <upon damaging a [{Water} {Renaissance era}] unit> <for units without [Ensnaring Attack Cooldown]> <hidden from users>",
+		"uniques": ["Comment [Attack applies [Ensnared] to an enemy Land, Embarked, and pre-Industrial era Water units for 1 turn. [Ensnared] units can't move and can't Melee attack. Cooldown: 8 turns.]",
+					"[Target Unit] gains the [Ensnared] status for [2] turn(s) <upon entering combat> <when attacking> <vs [Land] units> <for units without [Ensnaring Attack Cooldown]> <hidden from users>",
+					"[Target Unit] gains the [Ensnared] status for [2] turn(s) <upon entering combat> <when attacking> <vs [Embarked] units> <for units without [Ensnaring Attack Cooldown]> <hidden from users>",
+					"[Target Unit] gains the [Ensnared] status for [2] turn(s) <upon entering combat> <when attacking> <vs [{Water} {Ancient era}] units> <for units without [Ensnaring Attack Cooldown]> <hidden from users>",
+					"[Target Unit] gains the [Ensnared] status for [2] turn(s) <upon entering combat> <when attacking> <vs [{Water} {Classical era}] units> <for units without [Ensnaring Attack Cooldown]> <hidden from users>",
+					"[Target Unit] gains the [Ensnared] status for [2] turn(s) <upon entering combat> <when attacking> <vs [{Water} {Medieval era}] units> <for units without [Ensnaring Attack Cooldown]> <hidden from users>",
+					"[Target Unit] gains the [Ensnared] status for [2] turn(s) <upon entering combat> <when attacking> <vs [{Water} {Renaissance era}] units> <for units without [Ensnaring Attack Cooldown]> <hidden from users>",
 					"[+1]% Strength <for units without [Ensnaring Attack Cooldown]> <hidden from users>",
-					"[This Unit] gains the [Ensnaring Attack Cooldown] status for [8] turn(s) <upon damaging a [Land] unit> <for units without [Ensnaring Attack Cooldown]> <hidden from users>",
-					"[This Unit] gains the [Ensnaring Attack Cooldown] status for [8] turn(s) <upon damaging a [Embarked] unit> <for units without [Ensnaring Attack Cooldown]> <hidden from users>",
-					"[This Unit] gains the [Ensnaring Attack Cooldown] status for [8] turn(s) <upon damaging a [{Water} {Ancient era}] unit> <for units without [Ensnaring Attack Cooldown]> <hidden from users>",
-					"[This Unit] gains the [Ensnaring Attack Cooldown] status for [8] turn(s) <upon damaging a [{Water} {Classical era}] unit> <for units without [Ensnaring Attack Cooldown]> <hidden from users>",
-					"[This Unit] gains the [Ensnaring Attack Cooldown] status for [8] turn(s) <upon damaging a [{Water} {Medieval era}] unit> <for units without [Ensnaring Attack Cooldown]> <hidden from users>",
-					"[This Unit] gains the [Ensnaring Attack Cooldown] status for [8] turn(s) <upon damaging a [{Water} {Renaissance era}] unit> <for units without [Ensnaring Attack Cooldown]> <hidden from users>",
+					"[This Unit] gains the [Ensnaring Attack Cooldown] status for [8] turn(s) <upon entering combat> <when attacking> <vs [Land] units> <for units without [Ensnaring Attack Cooldown]> <hidden from users>",
+					"[This Unit] gains the [Ensnaring Attack Cooldown] status for [8] turn(s) <upon entering combat> <when attacking> <vs [Embarked] units> <for units without [Ensnaring Attack Cooldown]> <hidden from users>",
+					"[This Unit] gains the [Ensnaring Attack Cooldown] status for [8] turn(s) <upon entering combat> <when attacking> <vs [{Water} {Ancient era}] units> <for units without [Ensnaring Attack Cooldown]> <hidden from users>",
+					"[This Unit] gains the [Ensnaring Attack Cooldown] status for [8] turn(s) <upon entering combat> <when attacking> <vs [{Water} {Classical era}] units> <for units without [Ensnaring Attack Cooldown]> <hidden from users>",
+					"[This Unit] gains the [Ensnaring Attack Cooldown] status for [8] turn(s) <upon entering combat> <when attacking> <vs [{Water} {Medieval era}] units> <for units without [Ensnaring Attack Cooldown]> <hidden from users>",
+					"[This Unit] gains the [Ensnaring Attack Cooldown] status for [8] turn(s) <upon entering combat> <when attacking> <vs [{Water} {Renaissance era}] units> <for units without [Ensnaring Attack Cooldown]> <hidden from users>",
 					]
 	},
 	{
@@ -1155,8 +1195,8 @@
 	//Leonin Kingdom~~~~~~~
 	{
 		"name": "Overwhelming Attack",		
-		"uniques": ["Comment [Attack applies [Stunned] to Wounded units for 1 turn. Cooldown: 7 turns.]",
-					"[Target Unit] gains the [Stunned] status for [1] turn(s) <upon damaging a [Wounded] unit> <for units without [Overwhelming Attack Cooldown]> <hidden from users>",
+		"uniques": ["Comment [Attack applies [Stunned] to non-[Stunned] units for 1 turn. Cooldown: 7 turns.]",
+					"[Target Unit] gains the [Stunned] status for [1] turn(s) <upon entering combat> <when attacking> <vs [non-[Stunned]] units> <for units without [Overwhelming Attack Cooldown]> <hidden from users>",
 					"[+1]% Strength <for units without [Overwhelming Attack Cooldown]> <hidden from users>",
 					"[This Unit] gains the [Overwhelming Attack Cooldown] status for [7] turn(s) <upon damaging a [Wounded] unit> <for units without [Overwhelming Attack Cooldown]> <hidden from users>"
 					]
@@ -1170,7 +1210,10 @@
 	//Azaniroth's abilities
 	{
 		"name": "Hellstride",
-		"uniques": ["May Paradrop to [All] tiles up to [8] tiles away", "[1] additional attacks per turn"]
+		"uniques": ["May Paradrop to [All] tiles up to [8] tiles away", 
+					"[1] additional attacks per turn"
+					"[This Unit] gains the [TeleNoExtraAttack] status for [1] turn(s) <upon entering combat> <when attacking> <hidden from users>",
+		]
 	},
 	{
 		"name": "Hellstride Cooldown",
@@ -1202,7 +1245,7 @@
 		"name": "True Demon Form",		
 		"uniques": ["[Target Unit] takes [15] damage <upon damaging a [All] unit>",
 					"[This Unit] heals [15] HP <upon turn end>",
-					"[+1] Movement", "Flying", "Can pass through impassable tiles", "Can see over obstacles",
+					"[+1] Movement", "Flying", "Anti-Air", "Can pass through impassable tiles", "Can see over obstacles",
 					"[+1]% Strength <hidden from users>", 
 					]
 	},
@@ -1210,7 +1253,7 @@
 	//High Elf Concordat~~~~~~~
 	{
 		"name": "Second Wind",
-		"uniques": ["Comment [Heals 15 HP and cannot be attacked for 1 turn upon reaching 25 HP or less. Can only be activated once.]",
+		"uniques": ["Comment [Heals 15 HP and cannot be attacked for 1 turn upon being reduced to 25 HP or less. Can only be activated once.]",
 					"[This Unit] gains the [Second Wind Active] promotion <hidden from users>",
 					"[This Unit] loses the [Second Wind Active] promotion <upon losing at least [1] HP in a single attack> <when below [26] HP> <for units with [Second Wind Active]> <hidden from users>",
 					]		
@@ -1228,7 +1271,7 @@
 	//Pyre Clan~~~~~~~
 	{
 		"name": "Mark of Bane",
-		"uniques": ["Comment [Attack applies [Baned] for 3 turns. [Baned] unit takes 5 extra damage and deals 5 less damage.]",
+		"uniques": ["Comment [Damaging an enemy applies [Baned] for 3 turns. [Baned] unit takes 5 extra damage and deals 5 less damage.]",
 					"[Target Unit] gains the [Baned] status for [4] turn(s) <upon damaging a [All] unit> <hidden from users>"]
 	},
 	
@@ -1236,52 +1279,54 @@
 	{
 		"name": "Stampede",
 		"uniques": ["Comment [Attack applies [Crushed] to Land unit for 2 turns. [Crushed] unit has -15% Strength.]", 
-					"[Target Unit] gains the [Crushed] status for [3] turn(s) <upon damaging a [Land] unit> <hidden from users>"]
+					"[Target Unit] gains the [Crushed] status for [3] turn(s) <upon entering combat> <when attacking> <vs [Land] units> <hidden from users>"]
 	},
 	
 	//Salamander Empire~~~~~~~
 	{
 		"name": "Scorching Blow",
-		"uniques": ["Comment [Attack applies [Burning] to Land unit for 2 turns. [Burning] unit takes 10 damage at turn end.]",
+		"uniques": ["Comment [Damaging an enemy applies [Burning] to Land unit for 2 turns. [Burning] unit takes 10 damage at turn end.]",
 					"[Target Unit] gains the [Burning] status for [2] turn(s) <upon damaging a [Land] unit> <hidden from users>"]
 	},
 	
 	//Troll Tribes~~~~~~~
 	{
 		"name": "Hunter's Mark",		
-		"uniques": ["Comment [Mark target unit for 2 turns. Gain +1 Movement and +15% Strength when attacking a [Marked] unit.]",
-					"[Target Unit] gains the [Marked] status for [2] turn(s) <upon damaging a [All] unit> <hidden from users>",
+		"uniques": ["Comment [Attack applies [Marked] for 2 turns. Gain +1 Movement and +15% Strength when attacking a [Marked] unit.]",
+					"[Target Unit] gains the [Marked] status for [3] turn(s) <upon entering combat> <when attacking> <hidden from users>",
 					"[This Unit] gains [+1] movement <upon damaging a [IsMarked] unit> <hidden from users>",
 					"[+15]% Strength <when attacking> <vs [IsMarked] units> <hidden from users>",
-					"Can move after attacking <vs [Mounted] units> <hidden from users>",
+					"Can move after attacking <vs [IsMarked] units> <hidden from users>",
 					]
 	},
 	
 	//Uldra~~~~~~~
 	{
 		"name": "Winter's Grasp",
-		"uniques": ["Comment [Attack applies [Chilled] for 2 turns. [Chilled] unit has -10% Strength and has 10% chance to be [Frozen] for 1 turn.]",
+		"uniques": ["Comment [Damaging an enemy applies [Chilled] for 2 turns. [Chilled] unit has -10% Strength and has 15% chance to be [Frozen] for 1 turn.]",
 					"[Target Unit] gains the [Chilled] status for [3] turn(s) <upon damaging a [All] unit> <hidden from users>"]
 	},	
 	
 	//Leonin Kingdom~~~~~~~
 	{
 		"name": "Chain Shot",
-		"uniques": ["Comment [Attack applies [Chained] for 2 turns. [Chained] unit has its movement reduced by 3.]",
-					"[Target Unit] gains the [Chained] status for [3] turn(s) <upon damaging a [All] unit> <hidden from users>"]
+		"uniques": ["Comment [Attack applies [Chained] to Water units for 2 turns. [Chained] unit has its movement reduced by 3.]",
+					"[Target Unit] gains the [Chained] status for [3] turn(s) <upon entering combat> <when attacking> <vs [Water] units> <hidden from users>",
+					
+					]
 	},
 	
 	//Necrontia
 	{
 		"name": "Ice Attack",
-		"uniques": ["Comment [Attack applies [Chilled] for 2 turns. [Chilled] unit has -10% Strength and has 10% chance to be [Frozen] for 1 turn.]",
+		"uniques": ["Comment [Damaging an enemy applies [Chilled] for 2 turns. [Chilled] unit has -10% Strength and has 15% chance to be [Frozen] for 1 turn.]",
 					"[Target Unit] gains the [Chilled] status for [3] turn(s) <upon damaging a [All] unit> <hidden from users>"]
 	},	
 	
 	//The Walrus People~~~~~~~
 	{
 		"name": "Frostbrand",
-		"uniques": ["Comment [Attack applies [Frostbitten] to Land unit for 2 turns. [Frostbitten] unit has -1 Movement and takes 10 damage at turn end.]",
+		"uniques": ["Comment [Damaging an enemy applies [Frostbitten] to Land unit for 2 turns. [Frostbitten] unit has -1 Movement and takes 10 damage at turn end.]",
 					"[Target Unit] gains the [Frostbitten] status for [2] turn(s) <upon damaging a [Land] unit> <hidden from users>"]
 	},	
 	
@@ -1294,13 +1339,13 @@
 	//Kemetian Dynasty~~~~~~
 	{
 		"name": "Kheru Hebet",
-		"uniques": ["Comment [Attack instantly kills enemy unit that is reduced to 15 HP or less]",
+		"uniques": ["Comment [Damaging an enemy to 15 HP or less instantly kills it]",
 					"[Target Unit] gains the [Judgement] status for [1] turn(s) <upon damaging a [non-[Judgement]] unit> <hidden from users>",
 					]
 	},
 	{
 		"name": "Judgement",	//This doesn't counts as `debuff` because it's only used as a method/workaround
-		"uniques": ["Comment [Instantly dies when taking damage below 16 HP]",
+		"uniques": ["Comment [Instantly dies when HP is reduced to 15 HP or less]",
 					
 					"[This Unit] loses the [Judgement] status <upon gaining the [Judgement] status> <when above [15] HP> <hidden from users>",
 					"[This Unit] takes [101] damage <upon gaining the [Judgement] status> <when below [16] HP> <hidden from users>",
@@ -1330,11 +1375,11 @@
 	},
 	{
 		"name": "Blinding Smite",		
-		"uniques": ["Comment [Attack deals 15 extra damage and applies [Blinded] for 1 turns. [Blinded] unit has its Movement reduced to 1 and takes +50% Flank bonus. Cooldown: 3 turns.]", 
-					"[Target Unit] takes [15] damage <upon damaging a [All] unit> <for units without [Blinding Smite Cooldown]> <hidden from users>",
+		"uniques": ["Comment [Attack deals an 15 extra damage and applies [Blinded] for 1 turns. [Blinded] unit has its Movement reduced to 1 and takes +50% Flank bonus. Cooldown: 3 turns.]", 
+					"[Target Unit] takes [15] damage <upon entering combat> <when attacking> <for units without [Blinding Smite Cooldown]> <hidden from users>",
 					"[+1]% Strength <for units without [Blinding Smite Cooldown]> <hidden from users>",
-					"[Target Unit] gains the [Blinded] status for [2] turn(s) <upon damaging a [All] unit> <for units without [Blinding Smite Cooldown]> <hidden from users>",
-					"[This Unit] gains the [Blinding Smite Cooldown] status for [3] turn(s) <upon damaging a [All] unit> <for units without [Blinding Smite Cooldown]> <hidden from users>"]
+					"[Target Unit] gains the [Blinded] status for [2] turn(s) <upon entering combat> <when attacking> <for units without [Blinding Smite Cooldown]> <hidden from users>",
+					"[This Unit] gains the [Blinding Smite Cooldown] status for [3] turn(s) <upon entering combat> <when attacking> <for units without [Blinding Smite Cooldown]> <hidden from users>"]
 	},
 	{
 		"name": "Blinding Smite Cooldown",
@@ -1342,7 +1387,10 @@
 	},
 	{
 		"name": "Ride of the Valkyrie",
-		"uniques": ["May Paradrop to [All] tiles up to [500] tiles away", "[1] additional attacks per turn"]
+		"uniques": ["May Paradrop to [All] tiles up to [500] tiles away", 
+					"[1] additional attacks per turn"
+					"[This Unit] gains the [TeleNoExtraAttack] status for [1] turn(s) <upon entering combat> <when attacking> <hidden from users>",
+					]
 	},
 	{
 		"name": "Ride of the Valkyrie Cooldown",
@@ -1415,12 +1463,14 @@
 	
 	{
 		"name": "Shocknade",		
-		"uniques": ["Comment [Attack applies [Stunned] for 1 turn to Armored/Construct units. Cooldown: 10 turns.]", 
+		"uniques": ["Comment [Attack applies [Stunned] for 1 turn to non [Stunned] Armored/Construct units. Cooldown: 10 turns.]", 
 					"[+1]% Strength <for units without [Shocknade Cooldown]> <hidden from users>",
-					"[Target Unit] gains the [Stunned] status for [1] turn(s) <upon damaging a [{non-[Construct]} {Armored}] unit> <for units without [Shocknade Cooldown]> <hidden from users>",
-					"[Target Unit] gains the [Stunned] status for [1] turn(s) <upon damaging a [{non-[Armored]} {Construct}] unit> <for units without [Shocknade Cooldown]> <hidden from users>",
-					"[Target Unit] gains the [Stunned] status for [1] turn(s) <upon damaging a [{Armored} {Construct}] unit> <for units without [Shocknade Cooldown]> <hidden from users>",
-					"[This Unit] gains the [Shocknade Cooldown] status for [10] turn(s) <upon damaging a [All] unit> <for units without [Shocknade Cooldown]> <hidden from users>"
+					"[Target Unit] gains the [Stunned] status for [1] turn(s) <upon entering combat> <when attacking> <vs [{non-[Stunned]} {non-[Construct]} {Armored}] units> <for units without [Shocknade Cooldown]> <hidden from users>",
+					"[Target Unit] gains the [Stunned] status for [1] turn(s) <upon entering combat> <when attacking> <vs [{non-[Stunned]} {non-[Armored]} {Construct}] units> <for units without [Shocknade Cooldown]> <hidden from users>",
+					"[Target Unit] gains the [Stunned] status for [1] turn(s) <upon entering combat> <when attacking> <vs [{non-[Stunned]} {Armored} {Construct}] units> <for units without [Shocknade Cooldown]> <hidden from users>",
+					"[This Unit] gains the [Shocknade Cooldown] status for [10] turn(s) <upon entering combat> <when attacking> <vs [{non-[Stunned]} {non-[Construct]} {Armored}] units> <for units without [Shocknade Cooldown]> <hidden from users>",
+					"[This Unit] gains the [Shocknade Cooldown] status for [10] turn(s) <upon entering combat> <when attacking> <vs [{non-[Stunned]} {non-[Armored]} {Construct}] units> <for units without [Shocknade Cooldown]> <hidden from users>",
+					"[This Unit] gains the [Shocknade Cooldown] status for [10] turn(s) <upon entering combat> <when attacking> <vs [{non-[Stunned]} {Armored} {Construct}] units> <hidden from users>",
 					]
 	},
 	{
@@ -1433,8 +1483,8 @@
 		"name": "Elune's Protection",
 		"uniques": ["Comment [This unit has gained the grace of Elune's protection]",
 		
-					"[This Unit] gains the [Sanctuary] status for [1] turn(s) <upon losing at least [1] HP in a single attack> <for [All] units> <in [your] tiles> <without [Elune Protection Cooldown]> <hidden from users>",
-					"Instantly gain [5] [Elune Protection Cooldown] <upon gaining the [Sanctuary] status> <when below [1] [Elune Protection Cooldown]> <hidden from users>",
+					"[This Unit] gains the [Sanctuary] status for [1] turn(s) <upon losing at least [1] HP in a single attack> <in [your] tiles> <without [Elune Protection Cooldown]> <hidden from users>",
+					"Instantly gain [4] [Elune Protection Cooldown] <upon gaining the [Sanctuary] status> <when below [1] [Elune Protection Cooldown]> <hidden from users>",
 					
 		]
 	},
@@ -1448,21 +1498,20 @@
 	},	
 	{
 		"name": "Ambusher",
-		"uniques": ["Comment [Gain Invisibility in [Forest] or [Jungle] tiles upon turn start when not in combat in the last 3 turns. Invisibility is lost upon moving or attacking.]",
+		"uniques": ["Comment [Gain Invisibility in [Forest] or [Jungle] tiles upon turn start when outside of combat in the last 3 turns. Invisibility is lost upon moving or attacking.]",
 					"Invisibility <hidden from users>",
 					"[This Unit] gains the [Invisible] promotion <upon turn start> <in [Forest] tiles> <for units without [Cooldown]> <hidden from users>",
 					"[This Unit] gains the [Invisible] promotion <upon turn start> <in [Jungle] tiles> <for units without [Cooldown]> <hidden from users>",
-					"[This Unit] loses the [Invisible] promotion <upon damaging a [All] unit> <hidden from users>",
+					"[This Unit] loses the [Invisible] promotion <upon entering combat> <hidden from users>",
 					"[This Unit] loses the [Invisible] promotion <upon entering a [All] tile> <hidden from users>",
-					"[This Unit] gains the [Cooldown] status for [3] turn(s) <upon damaging a [All] unit> <hidden from users>",
-					"[This Unit] gains the [Cooldown] status for [3] turn(s) <upon losing at least [1] HP in a single attack> <hidden from users>",
+					"[This Unit] gains the [Cooldown] status for [3] turn(s) <upon entering combat> <hidden from users>",
 		]
 	},	
 	
 	//Aellenari Empire~~~~~~~
 	{
 		"name": "Restless",
-		"uniques": ["Comment [Attack applies [Fatigued] for 1 turn. [Fatigued] unit takes 5 damage upon moving, has -10 HP when healing and cannot attack & move in the same turn.]",
+		"uniques": ["Comment [Damaging an enemy applies [Fatigued] for 1 turn. [Fatigued] unit takes 5 damage upon moving, has -10 HP when healing and cannot attack & move in the same turn.]",
 					"[Target Unit] gains the [Fatigued] status for [2] turn(s) <upon damaging a [All] unit> <hidden from users>"]
 	},	
 	
@@ -1500,7 +1549,7 @@
 	{
 		"name": "Warden II",
 		"prerequisites": ["Warden I"],
-		"uniques": ["Comment [[Armour of Frost]: Passive. Block the next attack. Cooldown: 10 turns.]",
+		"uniques": ["Comment [[Armour of Frost]: Passive. Block the next damage. Cooldown: 10 turns.]",
 					
 					"[This Unit] gains the [Armour of Frost Cooldown] status for [10] turn(s) <upon losing at least [1] HP in a single attack> <for units without [Armour of Frost Cooldown]> <hidden from users>",	
 					
@@ -1546,7 +1595,7 @@
 	},	
 	{
 		"name": "Armour of Frost",
-		"uniques": ["Comment [Passive. Block the next attack. Cooldown: 8 turns.]",
+		"uniques": ["Comment [Passive. Block the next damage. Cooldown: 8 turns.]",
 					
 		]
 	},
@@ -1570,7 +1619,7 @@
 	{
 		"name": "Negate Hostility",		
 		"uniques": ["[+1]% Strength <for units without [Negate Hostility Cooldown]> <hidden from users>",
-					"[Target Unit] gains the [Pacified] status for [3] turn(s) <upon damaging a [All] unit> <for units without [Negate Hostility Cooldown]> <hidden from users>",
+					"[Target Unit] gains the [Pacified] status for [3] turn(s) <upon entering combat> <when attacking> <for units without [Negate Hostility Cooldown]> <hidden from users>",
 					]
 	},
 	{
@@ -1593,7 +1642,7 @@
 	{
 		"name": "Ice Prison",		
 		"uniques": ["[+1]% Strength <for units without [Ice Prison Cooldown]> <hidden from users>",
-					"[Target Unit] gains the [Frozen] status for [2] turn(s) <upon damaging a [All] unit> <for units without [Ice Prison Cooldown]> <hidden from users>",
+					"[Target Unit] gains the [Frozen] status for [2] turn(s) <upon entering combat> <when attacking> <for units without [Ice Prison Cooldown]> <hidden from users>",
 					]
 	},
 	{
@@ -1614,7 +1663,7 @@
 	},	
 	{
 		"name": "Mend Wounds",		
-		"uniques": ["[+1]% Strength <for units without [Mend Wounds Cooldown]> <hidden from users>",
+		"uniques": [
 					"Mend Wounds Aura <hidden from users>",
 					]
 	},
@@ -1625,11 +1674,11 @@
 	{
 		"name": "Benediction II",
 		"prerequisites": ["Benediction I"],
-		"uniques": ["Comment [[Aura of Protection]: Passive. This and adjacent units gain 8 damage reduction.]",
+		"uniques": ["Comment [[Aura of Protection]: Passive. This and adjacent units gain 5 damage reduction.]",
 					"Aura of Protection Aura <hidden from users>",
 					"[This Unit] heals [1] HP <upon losing at least [1] HP in a single attack> <hidden from users>","[This Unit] heals [1] HP <upon losing at least [2] HP in a single attack> <hidden from users>","[This Unit] heals [1] HP <upon losing at least [3] HP in a single attack> <hidden from users>",
-					"[This Unit] heals [1] HP <upon losing at least [4] HP in a single attack> <hidden from users>","[This Unit] heals [1] HP <upon losing at least [5] HP in a single attack> <hidden from users>","[This Unit] heals [1] HP <upon losing at least [6] HP in a single attack> <hidden from users>",
-					"[This Unit] heals [1] HP <upon losing at least [7] HP in a single attack> <hidden from users>","[This Unit] heals [1] HP <upon losing at least [8] HP in a single attack> <hidden from users>",
+					"[This Unit] heals [1] HP <upon losing at least [4] HP in a single attack> <hidden from users>","[This Unit] heals [1] HP <upon losing at least [5] HP in a single attack> <hidden from users>",
+				//	"[This Unit] heals [1] HP <upon losing at least [6] HP in a single attack> <hidden from users>","[This Unit] heals [1] HP <upon losing at least [7] HP in a single attack> <hidden from users>","[This Unit] heals [1] HP <upon losing at least [8] HP in a single attack> <hidden from users>",
 					
 		],
 		"unitTypes": ["Gunpowder", "Sword"],
@@ -1638,7 +1687,7 @@
 	},	
 	{
 		"name": "Aura of Protection",		
-		"uniques": ["Comment [Passive. This and adjacent units gain 8 damage reduction.]",
+		"uniques": ["Comment [Passive. This and adjacent units gain 5 damage reduction.]",
 					"Aura of Protection Aura <hidden from users>",
 					]
 	},
@@ -1654,8 +1703,9 @@
 					"[+1]% Strength <when adjacent to a [Aura of Protection Aura] unit> <hidden from users>",
 					"[This Unit] heals [15] HP <upon turn end> <when adjacent to a [Mend Wounds Aura] unit> <hidden from users>",
 					"[This Unit] heals [1] HP <upon losing at least [1] HP in a single attack> <when adjacent to a [Aura of Protection Aura] unit> <hidden from users>","[This Unit] heals [1] HP <upon losing at least [2] HP in a single attack> <when adjacent to a [Aura of Protection Aura] unit> <hidden from users>","[This Unit] heals [1] HP <upon losing at least [3] HP in a single attack> <when adjacent to a [Aura of Protection Aura] unit> <hidden from users>",
-					"[This Unit] heals [1] HP <upon losing at least [4] HP in a single attack> <when adjacent to a [Aura of Protection Aura] unit> <hidden from users>","[This Unit] heals [1] HP <upon losing at least [5] HP in a single attack> <when adjacent to a [Aura of Protection Aura] unit> <hidden from users>","[This Unit] heals [1] HP <upon losing at least [6] HP in a single attack> <when adjacent to a [Aura of Protection Aura] unit> <hidden from users>",
-					"[This Unit] heals [1] HP <upon losing at least [7] HP in a single attack> <when adjacent to a [Aura of Protection Aura] unit> <hidden from users>","[This Unit] heals [1] HP <upon losing at least [8] HP in a single attack> <when adjacent to a [Aura of Protection Aura] unit> <hidden from users>",
+					"[This Unit] heals [1] HP <upon losing at least [4] HP in a single attack> <when adjacent to a [Aura of Protection Aura] unit> <hidden from users>","[This Unit] heals [1] HP <upon losing at least [5] HP in a single attack> <when adjacent to a [Aura of Protection Aura] unit> <hidden from users>",
+				//	"[This Unit] heals [1] HP <upon losing at least [6] HP in a single attack> <when adjacent to a [Aura of Protection Aura] unit> <hidden from users>",
+				//	"[This Unit] heals [1] HP <upon losing at least [7] HP in a single attack> <when adjacent to a [Aura of Protection Aura] unit> <hidden from users>","[This Unit] heals [1] HP <upon losing at least [8] HP in a single attack> <when adjacent to a [Aura of Protection Aura] unit> <hidden from users>",
 		],
 	},	
 	
@@ -1707,7 +1757,7 @@
 	},
 	{
 		"name": "Chrono Stasis",		
-		"uniques": ["Comment [This unit is in stasis, rewinding all damage taken. It can't be interacted in any way until it reaches full HP. (Except Nuke)]",
+		"uniques": ["Comment [This unit is in stasis, rewinding all damage taken. It can't attack or be attacked until it reaches full HP]",
 					
 					"IsInStasis <hidden from users>",
 					"[+1]% Strength",
@@ -1727,7 +1777,7 @@
 	},
 	{
 		"name": "Dimensional Prison",
-		"uniques": ["Comment [This unit is in [Dimensional Prison]. It can't be interacted in any way (except Nukes) until duration ends and take 15 damage.]",
+		"uniques": ["Comment [This unit is in [Dimensional Prison]. It takes 15 damage upon turn start and can't attack or be attacked until duration ends.]",
 					
 					"IsInStasis <hidden from users>",
 					"[-1]% Strength",
@@ -1740,7 +1790,7 @@
 	},
 	{
 		"name": "Explosive Charge",		
-		"uniques": ["Comment [Deals 20 extra damage and damage adjacent enemies at the start of target's turn]",
+		"uniques": ["Comment [Deals 20 extra damage to this unit, then adjacent enemies at turn start]",
 		
 					"[This Unit] takes [20] damage <upon gaining the [Explosive Charge] status> <hidden from users>",
 					"[This Unit] loses the [Explosive Charge] status <upon turn end> <hidden from users>",
@@ -1770,11 +1820,11 @@
 	
 	{
 		"name": "Purity",		
-		"uniques": ["Comment [This unit gain [Sanctuary] for 1 turn when damaged. [Sanctuary] unit cannot be attacked. Cooldown: 12 turns.]",
+		"uniques": ["Comment [This unit gain [Sanctuary] for 1 turn when attacked. [Sanctuary] unit cannot be attacked. Cooldown: 12 turns.]",
 					
-					"[This Unit] gains the [Sanctuary] status for [1] turn(s) <upon losing at least [1] HP in a single attack> <for units without [Purity Cooldown]> <hidden from users>",
+					"[This Unit] gains the [Sanctuary] status for [1] turn(s) <upon entering combat> <when defending> <for units without [Purity Cooldown]> <hidden from users>",
 					
-					"[This Unit] gains the [Purity Cooldown] status for [12] turn(s) <upon losing at least [1] HP in a single attack> <for units without [Purity Cooldown]> <hidden from users>",
+					"[This Unit] gains the [Purity Cooldown] status for [12] turn(s) <upon entering combat> <when defending> <for units without [Purity Cooldown]> <hidden from users>",
 		]
 	},
 	{
@@ -1785,20 +1835,19 @@
 	//The Blighted
 	{
 		"name": "Mana Tainted",	
-		"uniques": ["Comment [Land units has a 15% chance to gain [Bleeding] for 2 turns and [Crippled] for 1 turn upon taking damage.]",
+		"uniques": ["Comment [Land units has a 15% chance to gain [Bleeding] for 2 turns and [Crippled] for 1 turn upon being attacked.]",
 					"Comment [Land units attack has a 30% chance to apply [Bleeding] for 2 turns and [Crippled] for 1 turn.]",
 					
-					"[This Unit] gains the [Mana Tainted Activator] status for [1] turn(s) <upon losing at least [1] HP in a single attack> <with [15]% chance> <hidden from users>",
+					"[This Unit] gains the [Mana Tainted Activator] status for [1] turn(s) <upon entering combat> <when defending> <with [15]% chance> <hidden from users>",
 					
-					"[Target Unit] gains the [Mana Tainted Activator] status for [1] turn(s) <upon damaging a [All] unit> <with [30]% chance> <hidden from users>",
+					"[Target Unit] gains the [Mana Tainted Activator] status for [1] turn(s) <upon entering combat> <when attacking> <with [30]% chance> <hidden from users>",
 					
 					"Can transform to [Blight Spores] <when adjacent to a [Blightsayer] unit> <without [Counter Something]> <for [{non-[Scout]} {Military}] units> <hidden from users>",
 		],
 	},
 	{
 		"name": "Mana Tainted Activator",		
-		"uniques": ["Comment [Land units has a 15% chance to gain [Bleeding] for 2 turns and [Crippled] for 1 turn upon taking damage.]",
-					"Comment [Land units attack has a 30% chance to apply [Bleeding] for 2 turns and [Crippled] for 1 turn.]",
+		"uniques": ["Comment [Ignore this]",
 					
 					"Will not be displayed in Civilopedia", "Not shown on world screen",
 					
@@ -1826,13 +1875,13 @@
 	//Bakunawa's Chosen
 	{
 		"name": "Mind Spike",
-		"uniques": ["Comment [Attack applies [Disoriented] for 2 turns. [Disoriented] unit has -1 Range if Ranged and will miss 50% of its attack if Melee.]",
+		"uniques": ["Comment [Damaging an enemy applies [Disoriented] for 2 turns. [Disoriented] unit has -1 Range if Ranged and will miss 50% of its attack if Melee.]",
 					"[Target Unit] gains the [Disoriented] status for [3] turn(s) <upon damaging a [All] unit> <hidden from users>",
 					]
 	},
 	{
 		"name": "Vampiric",		
-		"uniques": ["Comment [Attack deals 10 extra damage and heals 10 HP. Cooldown: 5 turns.]", 
+		"uniques": ["Comment [Damaging an enemy deals an extra 10 damage and heals 10 HP. Cooldown: 5 turns.]", 
 					"[Target Unit] takes [10] damage <upon damaging a [All] unit> <for units without [Vampiric Cooldown]> <hidden from users>",
 					"[This Unit] heals [10] HP <upon damaging a [All] unit> <for units without [Vampiric Cooldown]> <hidden from users>",
 					"[+1]% Strength <for units without [Vampiric Cooldown]> <hidden from users>",
@@ -1880,14 +1929,14 @@
 					
 		],
         "civilopediaText": [
-			{"text": "[Aspect of Tiger]: Attack applies [Bleeding] for 2 turns"}
-			{"text": "[Aspect of Spider]: Attack applies [Slowed] for 2 turns"}
-			{"text": "[Aspect of Bull]: Attack applies [Disoriented] for 1 turn"}
+			{"text": "[Aspect of Tiger]: Damaging an enemy applies [Bleeding] for 2 turns"}
+			{"text": "[Aspect of Spider]: Damaging an enemy applies [Slowed] for 2 turns"}
+			{"text": "[Aspect of Bull]: Damaging an enemy applies [Disoriented] for 1 turn"}
 			{"text": "[Aspect of Eagle]: Gain Flying"}
 			{"text": "[Aspect of Tortoise]: Reduces damage taken by 10"}
-			{"text": "[[Aspect of Horse]: +1 Movement"}
+			{"text": "[[Aspect of Horse]: +2 Movement"}
 			{"text": "[[Aspect of Owl]: +2 Sight, can see over obstacle and can see Invisibility unit"}
-			{"text": "[[Aspect of Seal]: This unit is [Water Creature]"}
+			{"text": "[[Aspect of Seal]: This unit is [Aquatic]"}
 		]
 	},
 	{
@@ -1896,21 +1945,21 @@
 	},
 	{
 		"name": "Aspect of Tiger",		
-		"uniques": ["Comment [Attack applies [Bleeding] for 2 turns.]",
-					"[Target Unit] gains the [Bleeding] status for [2] turn(s) <upon damaging a [All] unit> <hidden from users>",
+		"uniques": ["Comment [Damaging an enemy applies [Bleeding] for 2 turns.]",
+					"[Target Unit] gains the [Bleeding] status for [3] turn(s) <upon damaging a [All] unit> <hidden from users>",
 					"[This Unit] gains the [Polymorphic Cooldown] status for [5] turn(s) <upon gaining the [Aspect of Tiger] status> <hidden from users>",
 		]
 	},
 	{
 		"name": "Aspect of Spider",		
-		"uniques": ["Comment [Attack applies [Slowed] for 2 turns]",
+		"uniques": ["Comment [Damaging an enemy applies [Slowed] for 2 turns]",
 					"[Target Unit] gains the [Slowed] status for [3] turn(s) <upon damaging a [All] unit> <hidden from users>",
 					"[This Unit] gains the [Polymorphic Cooldown] status for [5] turn(s) <upon gaining the [Aspect of Spider] status> <hidden from users>",
 		]
 	},
 	{
 		"name": "Aspect of Bull",		
-		"uniques": ["Comment [Attack applies [Disoriented] for 1 turn]",
+		"uniques": ["Comment [Damaging an enemy applies [Disoriented] for 1 turn]",
 					"[Target Unit] gains the [Disoriented] status for [2] turn(s) <upon damaging a [All] unit> <hidden from users>",
 					"[This Unit] gains the [Polymorphic Cooldown] status for [5] turn(s) <upon gaining the [Aspect of Bull] status> <hidden from users>",
 		]
@@ -1918,32 +1967,26 @@
 	{
 		"name": "Aspect of Eagle",		
 		"uniques": [
-					"Can pass through impassable tiles",
-					"All tiles cost 1 movement",
-					"Eliminates combat penalty for attacking over a river",
-					"Eliminates combat penalty for attacking across a coast",
-					"May travel on Water tiles without embarking",
-					"No defensive terrain bonus",
-					"Flying",
+					"[This Unit] gains the [Fly Active] status for [2] turn(s) <upon gaining the [Aspect of Eagle] status> <hidden from users>",
 					"[This Unit] gains the [Polymorphic Cooldown] status for [5] turn(s) <upon gaining the [Aspect of Eagle] status> <hidden from users>",
 		]
 	},
 	{
 		"name": "Aspect of Tortoise",		
-		"uniques": ["Comment [Reduces damage taken by 10]",
+		"uniques": ["Comment [Reduces damage taken by 6]",
 					
 					"[This Unit] heals [1] HP <upon losing at least [1] HP in a single attack> <hidden from users>","[This Unit] heals [1] HP <upon losing at least [2] HP in a single attack> <hidden from users>",
 					"[This Unit] heals [1] HP <upon losing at least [3] HP in a single attack> <hidden from users>","[This Unit] heals [1] HP <upon losing at least [4] HP in a single attack> <hidden from users>",
 					"[This Unit] heals [1] HP <upon losing at least [5] HP in a single attack> <hidden from users>","[This Unit] heals [1] HP <upon losing at least [6] HP in a single attack> <hidden from users>",
-					"[This Unit] heals [1] HP <upon losing at least [7] HP in a single attack> <hidden from users>","[This Unit] heals [1] HP <upon losing at least [8] HP in a single attack> <hidden from users>",
-					"[This Unit] heals [1] HP <upon losing at least [9] HP in a single attack> <hidden from users>","[This Unit] heals [1] HP <upon losing at least [10] HP in a single attack> <hidden from users>",
+				//	"[This Unit] heals [1] HP <upon losing at least [7] HP in a single attack> <hidden from users>","[This Unit] heals [1] HP <upon losing at least [8] HP in a single attack> <hidden from users>",
+				//	"[This Unit] heals [1] HP <upon losing at least [9] HP in a single attack> <hidden from users>","[This Unit] heals [1] HP <upon losing at least [10] HP in a single attack> <hidden from users>",
 		
 					"[This Unit] gains the [Polymorphic Cooldown] status for [5] turn(s) <upon gaining the [Aspect of Tortoise] status> <hidden from users>",
 		]
 	},
 	{
 		"name": "Aspect of Horse",		
-		"uniques": ["[+1] Movement",
+		"uniques": ["[+2] Movement",
 					"[This Unit] gains the [Polymorphic Cooldown] status for [5] turn(s) <upon gaining the [Aspect of Horse] status> <hidden from users>",
 		]
 	},
@@ -1958,12 +2001,9 @@
 		"uniques": [
 					"May travel on Water tiles without embarking", 
 					"Comment [Eliminates combat penalty for attacking over a Coast or River]",
-					"Comment [-15% Strength vs Ships]",
+					"[-15]% Strength <vs [{non-[Embarked]} {Water}]>",
 					"Eliminates combat penalty for attacking across a coast <hidden from users>", 
 					"Eliminates combat penalty for attacking over a river <hidden from users>",
-					"[-15]% Strength <vs [Melee Water]> <hidden from users>",
-					"[-15]% Strength <vs [Ranged Water]> <hidden from users>",
-					"[-15]% Strength <vs [Submarine]> <hidden from users>"
 					"[This Unit] gains the [Polymorphic Cooldown] status for [5] turn(s) <upon gaining the [Aspect of Seal] status> <hidden from users>",
 		]
 	},
@@ -1972,7 +2012,7 @@
 	{
 		"name": "Charger",
 		"uniques": ["Comment [Attack applies [Broken] for 1 turn. [Broken] unit has no defensive terrain bonus and can't Fortify.]",
-					"[Target Unit] gains the [Broken] status for [2] turn(s) <upon damaging a [All] unit> <hidden from users>",
+					"[Target Unit] gains the [Broken] status for [2] turn(s) <upon entering combat> <when attacking> <hidden from users>",
 		]
 	},	
 	
@@ -2027,10 +2067,10 @@
 	},	
 	{
 		"name": "Ensnare",		
-		"uniques": ["Comment [Attack applies [Ensnared] to enemy Land units for 1 turn. [Ensnared] units can't move and can't Melee attack. Cooldown: 8 turns.]",
-					"[Target Unit] gains the [Ensnared] status for [2] turn(s) <upon damaging a [{non-[Ensnared]} {Land}] unit> <for units without [Ensnare Cooldown]> <hidden from users>",
+		"uniques": ["Comment [Attack applies [Ensnared] to non-[Ensnared] Land units for 1 turn. [Ensnared] units can't move and can't Melee attack. Cooldown: 8 turns.]",
+					"[Target Unit] gains the [Ensnared] status for [2] turn(s) <upon entering combat> <when attacking> <vs [{non-[Ensnared]} {Land}] units> <for units without [Ensnare Cooldown]> <hidden from users>",
 					"[+1]% Strength <for units without [Ensnare Cooldown]> <hidden from users>",
-					"[This Unit] gains the [Ensnare Cooldown] status for [8] turn(s) <upon damaging a [Wounded] unit> <for units without [Ensnare Cooldown]> <hidden from users>"
+					"[This Unit] gains the [Ensnare Cooldown] status for [8] turn(s) <upon entering combat> <when attacking> <vs [{non-[Ensnared]} {Land}] units> <for units without [Ensnare Cooldown]> <hidden from users>"
 					]
 	},
 	{
@@ -2041,7 +2081,7 @@
 	//Arata Clan
 	{
 		"name": "Rain of Arrows",
-		"uniques": ["Comment [Activate to gain +25% Strength and can attack over obstacle until the end of this turn. Cooldown: 7 turns.]",
+		"uniques": ["Comment [Activate to gain +25% Strength and can attack over obstacle until the end of this turn. Cooldown: 5 turns.]",
 					"[This Unit] gains the [Rain of Arrows Active] status for [1] turn(s) <for [0] movement> <for units without [Rain of Arrows Cooldown]> <hidden from users>",	
 					],
 	},
@@ -2050,7 +2090,7 @@
 		"uniques": ["[+25]% Strength",
 					"Ranged attacks may be performed over obstacles",
 					
-					"[This Unit] gains the [Rain of Arrows Cooldown] status for [7] turn(s) <upon gaining the [Rain of Arrows Active] status> <hidden from users>",
+					"[This Unit] gains the [Rain of Arrows Cooldown] status for [5] turn(s) <upon gaining the [Rain of Arrows Active] status> <hidden from users>",
 					"[This Unit] loses the [Rain of Arrows Active] status <upon turn end> <hidden from users>",
 					]
 	},
@@ -2060,8 +2100,10 @@
 	},
 	{
 		"name": "Unyielding",
-		"uniques": ["Comment [Gain [Debuff Immune] for 1 turn upon reaching 50 HP and 25 HP.]",
-					
+		"uniques": [
+					"[+15]% Strength <when [Wounded]>",
+					"Comment [Gain [Debuff Immune] for 1 turn upon being reduced to 50 HP or below and again at 25 HP or below]",
+										
 					"[This Unit] gains the [Debuff Immune] status for [1] turn(s) <upon losing at least [1] HP in a single attack> <when below [51] HP> <hidden from users>",
 					"[This Unit] gains the [Debuff Immune] status for [1] turn(s) <upon losing at least [1] HP in a single attack> <when below [26] HP> <hidden from users>",
 		]
@@ -2070,7 +2112,7 @@
 	//Hide Clan
 	{
 		"name": "Shadow Exit",
-		"uniques": ["Comment [Activate to gain Invisibility for 2 turn and may teleport 3-tiles away. Only useable as first action. Can only be used once.]",
+		"uniques": ["Comment [Activate to gain Invisibility for 2 turn and may teleport 3-tiles away. Only useable as first action. Cannot attack after teleporting. Can only be used once.]",
 					"[This Unit] gains the [Shadow Exit Active] status for [1] turn(s) <for [0] movement> <if it hasn't used other actions yet> <removing the [Shadow Exit] promotion/status> <hidden from users>",	
 					],
 	},
@@ -2085,6 +2127,17 @@
 		"name": "Shadow Exit Cooldown",
 		"uniques": ["Comment [Shadow Exit is on Cooldown]"]
 	},
+	
+	//Icztalatl Enclave
+	{
+		"name": "Macuahuitl",
+		"uniques": [					
+					"Comment [Attack applies [Crushed] for 1 turn. [Crushed] unit has -15% Strength.]",
+					
+					"[Target Unit] gains the [Crushed] status for [2] turn(s) <upon entering combat> <when attacking> <hidden from users>",
+					
+		]
+	},	
 	
 	//~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~//
 	//							Neutral List																			  //
@@ -2280,7 +2333,7 @@
 					"Comment [Can only be applied every 6 turns]",
 					"Cannot move <if [Elune's Shrine] is constructed by anybody> <hidden from users>", 
 					"Cannot attack <for [Melee] units> <if [Elune's Shrine] is constructed by anybody> <hidden from users>",
-					"[This Unit] gains the [Elune's Wrath Cooldown] status for [6] turn(s) <upon gaining the [Rooted] status> <if [Elune's Shrine] is constructed by anybody> <hidden from users>",
+					"[This Unit] gains the [Elune's Wrath Cooldown] status for [5] turn(s) <upon gaining the [Rooted] status> <if [Elune's Shrine] is constructed by anybody> <hidden from users>",
 					"[-1]% Strength <hidden from users>",
 		],
 	},

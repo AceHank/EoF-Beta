@@ -74,14 +74,14 @@
 		"terrainsCanBeBuiltOn": ["Land"],
 		"culture": 2,
 		"faith": 2,
-		"gold": 2,
+		"gold": 4,
 		"uniques": ["Great Improvement", "Removes removable features when built", "Pillaging this improvement yields approximately [+20 Gold]"]
 	},
 	{
 		"name": "Basilikoi Paides",
 		"terrainsCanBeBuiltOn": ["Land"],
-		"science": 3,
-		"production": 3,
+		"science": 4,
+		"production": 4,
 		"uniques": ["Great Improvement", "Removes removable features when built", "Pillaging this improvement yields approximately [+20 Gold]"]
 	},
 	
@@ -259,7 +259,7 @@
 		"terrainsCanBeBuiltOn": ["Forest", "Jungle"],
 		"faith": 1,
 		"uniques": ["Comment [Improves Luxury and Strategic resources in this tile]", 
-					"Comment [Apply [Rooted] for 2 turns to any non-[Night Elven Enclave] units entering this tile. Each unit can only receive [Rooted] once every 6 turns.]",
+					"Comment [Apply [Rooted] for 2 turns to any non-[Night Elven Enclave] units entering this tile. Each unit can only receive [Rooted] once every 5 turns.]",
 					"Will not be replaced by automated units <hidden from users>",
 					"Improves [Luxury] resource in this tile",
 					"Improves [Strategic] resource in this tile",
@@ -277,7 +277,7 @@
 		"name": "Alchemical Lab",
 		"uniqueTo": "Vigilo Order",
 		"terrainsCanBeBuiltOn": ["Land"],
-		"science": 5,
+		"science": 6,
 		"gold": 3,
 		"uniques": ["Provides [1] [Alchemical Lab Production] <hidden from users>",
 		//	"Comment [+15% [Production] in cities with at least 1 [Alchemical Lab]]",
