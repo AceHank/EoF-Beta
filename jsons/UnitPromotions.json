@@ -701,7 +701,7 @@
 	{
 		"name": "Slave Driver",
 		"uniques": [
-					"Comment [Provides 100% faster improvement build time to stacked [Worker] unit]",
+					"Comment [Provides 50% faster improvement build time to stacked [Worker] unit]",
 					
 					"Free [Worker] appears <upon defeating a [non-[Barbarian]] unit> <hidden from users>",
 					
@@ -2330,7 +2330,7 @@
 	{
 		"name": "Elune's Rooted",
 		"uniques": ["Comment [Cannot move, Cannot attack for Melee units]",
-					"Comment [Can only be applied every 6 turns]",
+					"Comment [Can only be applied every 5 turns]",
 					"Cannot move <if [Elune's Shrine] is constructed by anybody> <hidden from users>", 
 					"Cannot attack <for [Melee] units> <if [Elune's Shrine] is constructed by anybody> <hidden from users>",
 					"[This Unit] gains the [Elune's Wrath Cooldown] status for [5] turn(s) <upon gaining the [Rooted] status> <if [Elune's Shrine] is constructed by anybody> <hidden from users>",
