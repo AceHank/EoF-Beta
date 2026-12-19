@@ -708,6 +708,8 @@
 		]
 	},	
 	
+	//The Atlantean
+	
 	//Universal~~~~~~~
 	{
 		"name": "Vigorous",
@@ -856,6 +858,29 @@
 		"uniques": ["Comment [Ignores penalty from terrain and wounded units]",
 					"No defensive terrain penalty <hidden from users>", "No damage penalty for wounded units <hidden from users>",
 					]
+	},
+	{
+		"name": "Sea Champion",
+		"uniques": ["[+30]% Strength <when fighting in [Water] tiles>",
+					]
+	},
+	{
+		"name": "Thalassic Affinity",
+		"uniques": [
+					"Comment [Land unit: 1 Movement to embark/disembark; May attack when embarked]",
+					"Comment [Water unit: Ignores Zone of Control; +50% Flank Attack bonuses]",
+					"Comment [Air unit: [+2] Range within 1-tile of Water tile]",
+					
+					"[1] Movement point cost to disembark <for [Land] units> <hidden from users>",
+					"[1] Movement point cost to embark <for [Land] units> <hidden from users>",
+					"May attack when embarked <for [Land] units> <hidden from users>",
+					
+					"Ignores Zone of Control <for [Water] units> <hidden from users>",
+					"[+50]% to Flank Attack bonuses <for [Water] units> <hidden from users>",
+					
+					"[+2] Range <within [1] tiles of a [Water]> <for [Air] units> <hidden from users>",
+					
+		]
 	},
 	
 	//~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~//

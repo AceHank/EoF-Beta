@@ -443,7 +443,7 @@
 		"outerColor": [0,136,230],
 		"innerColor": [255,255,255],
 		"uniqueName": "Heroic Tales",
-		"uniques": ["Comment [-100% [Great General] Point generation, but receive free different unique [Heroic General] every era in capital (See Civilopedia for the full list)]",
+		"uniques": ["Comment [-100% [Great General] Point generation, but receive a [Heroic General] upon entering a new era, unique for every era. (See Civilopedia for the full list)]",
 					
 					"[Great General] is earned [-100]% faster <hidden from users>",
 					"Free [Achilles] appears <upon entering the [Classical era]> <hidden from users>",
@@ -3326,14 +3326,59 @@
 					
 					
 					],
-		"cities": ["City1", "City2", "City3", "City4", "City5", "City6", "City7", "City8", "City9", "City10", "City11", "City12", "City13", "City14", "City15"],
-		"spyNames": ["Spy1","Spy2","Spy3","Spy4","Spy5"],
+		"cities": ["Itzcalan", "Tlacozin", "Tezcatlan", "Ixcoatl", "Tlapozca", "Chimalco", "Acatzin", "Metztolan", "Xolotec", "Yolotlan", "Zacatla", "Oztocan", "Cozamal", "Tepozco", "Mazatla"],
+		"spyNames": ["Itzyaotl","Tezcatl","Cuauhtli","Ocelotl","Tlilpochtli"],
 		"civilopediaText": [
 			{"text":"Desc"},
 			{"text":"Desc"},
         ]
 	},
 	
+	//Atlas of The Atlanteans
+	{
+		"name": "The Atlanteans",
+		"leaderName": "Atlas",
+		"adjective": ["Atlantean"],
+		"startBias": ["Coast"],
+	//	"preferredVictoryType": "Scientific",
+	//	"personality": "",
+		
+		"startIntroPart1": ".",
+		"startIntroPart2": "Can you build a civilization that will stand the test of time?",
+		
+		"declaringWar": ".",
+		"attacked": ".!",
+		"defeated": ".",
+		"introduction": "Greetings!",
+		
+		"neutralHello": ".",
+		"hateHello": ".",
+		"tradeRequest": ".",
+					
+		"outerColor": [15, 42, 68],
+		"innerColor": [190, 160, 85],
+
+		"uniqueName": "Nesos Atlantikos",
+		"uniques": ["Starts with [Sailing]",
+			//		"Comment [Great Person is earned 50% faster in cities during We Love the King Day]",
+					"[+50]% Great Person generation [in all cities] <during We Love The King Day>",
+					"[All] units gain the [Thalassic Affinity] promotion",
+					
+					"Comment [\n[Thalassic Affinity]:]",
+					"Comment [Land unit: 1 Movement to embark/disembark; May attack when embarked]",
+					"Comment [Water unit: Ignores Zone of Control; +50% Flank Attack bonuses]",
+					"Comment [Air unit: [+2] Range within 1-tile of Water tile]",
+					
+					//backend
+					
+					],
+		"cities": ["Atlantis", "Erytheia", "Gadeiros", "Aegirhia", "Pelagion", "Tartessos", "Thalasson", "Helike", "Aurionis", "Oceanis", "Thera", "Celestara", "Aquarion", "Laviathos", "Marineris", "Poseidonia"],
+		"spyNames": ["Aeson","Theron","Alkaios","Damon","Leandros"],		
+		"civilopediaText": [
+			{"text":"Desc"},
+			{"text":"Desc"},
+        ]
+	},
 	
 	/* SHELVED cause currently no idea on how to do the cycle system
 	//Mikohime of Tsukikage Kenzoku
@@ -3404,7 +3449,11 @@
 		"innerColor": [100, 100, 100],
 
 		"uniqueName": "UniqueAbility",
-		"uniques": ["Comment [ThisCivCanDoXYandZ]",
+		"uniques": [
+					"Comment [ThisCivCanDoXYandZ]",
+					
+					//backend
+					" <hidden from users>",
 					
 					],
 		"cities": ["City1", "City2", "City3", "City4", "City5", "City6", "City7", "City8", "City9", "City10", "City11", "City12", "City13", "City14", "City15"],

@@ -2587,7 +2587,7 @@
 		"requiredTech": "Agriculture",
 		"obsoleteTech": "Scientific Theory",
 		"uniques": ["Invisibility", 
-					"ShinobiActive <in [{Enemy} [Major}] tiles> <hidden from users>",
+					"ShinobiActive <in [{Enemy} {Major}] tiles> <hidden from users>",
 					"Never appears as a Barbarian unit"],
 		"promotions": ["Ignore terrain cost", "Shadow Exit", "Phantom Unit", "Kizuna"],
 		"attackSound": "nonmetalhit"
@@ -2676,6 +2676,23 @@
 		"attackSound": "metalhit"
 	},
 	
+	//The Atlanteans
+	{
+		"name": "Mormyros",
+		"uniqueTo": "The Atlanteans",
+		"replaces": "Pikeman",
+		"unitType": "Sword",
+		"movement": 2,
+		"strength": 18,
+		"cost": 90,
+		"requiredTech": "Civil Service",
+		"promotions": ["Thalassic Affinity", "Sea Champion"],
+		"uniques": ["[+50]% Strength <vs [Mounted] units>"],
+		"upgradesTo": "Lancer",
+		"obsoleteTech": "Metallurgy",
+		"attackSound": "metalhit"
+	},
+	
 	//Test Purpose
 		{
 			"name": "Meo",
@@ -2686,7 +2703,7 @@
 			"strength": 10,
 			"cost": 1,
 			"hurryCostModifier": -90,
-			"promotions": ["Sturdy", "Relentless"],
+			"promotions": ["Sturdy", "Thalassic Affinity"],
 			"uniques": ["Ignores terrain cost", "[This Unit] gains [100] XP <upon turn end>", "May travel on Water tiles without embarking",
 						"[+5] Sight", "Can move immediately once bought", "Can see over obstacles",
 						
