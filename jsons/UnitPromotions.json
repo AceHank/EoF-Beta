@@ -213,7 +213,7 @@
 					"[+1]% Strength <when defending> <when below [40] HP> <hidden from users>",
 					"[This Unit] heals [1] HP <upon losing at least [2] HP in a single attack> <when below [40] HP> <hidden from users>","[This Unit] heals [1] HP <upon losing at least [4] HP in a single attack> <when below [40] HP> <hidden from users>","[This Unit] heals [1] HP <upon losing at least [6] HP in a single attack> <when below [40] HP> <hidden from users>",
 					"[This Unit] heals [1] HP <upon losing at least [8] HP in a single attack> <when below [40] HP> <hidden from users>","[This Unit] heals [1] HP <upon losing at least [10] HP in a single attack> <when below [40] HP> <hidden from users>","[This Unit] heals [1] HP <upon losing at least [12] HP in a single attack> <when below [40] HP> <hidden from users>","[This Unit] heals [1] HP <upon losing at least [14] HP in a single attack> <when below [40] HP> <hidden from users>",
-					"[This Unit] heals [1] HP <upon losing at least [16] HP in a single attack> <when below [40] HP> <hidden from users>","[This Unit] heals [1] HP <upon losing at least [18] HP in a single attack> <when below [40] HP> <hidden from users>","[This Unit] heals [1] HP <upon losing at least [20] HP in a single attack> <when below [40] HP> <hidden from users>","[This Unit] heals [1] HP <upon losing at least [22] HP in a single attack> <when below [40] HP> <hidden from users>",
+					"[This Unit] heals [1] HP <upon losing at least [16] HP in a single attack> <when below [40] HP> <hidden from users>","[This Unit] heals [1] HP <upon losing at least [18] HP in a single attack> <when below [40] HP> <hidden from users>","[This Unit] heals [1] HP <upon losing at least [20] HP in a single attack> <when below [40] HP> <hidden from users>",
 					"[This Unit] heals [1] HP <upon losing at least [22] HP in a single attack> <when below [40] HP> <hidden from users>","[This Unit] heals [1] HP <upon losing at least [24] HP in a single attack> <when below [40] HP> <hidden from users>","[This Unit] heals [1] HP <upon losing at least [26] HP in a single attack> <when below [40] HP> <hidden from users>","[This Unit] heals [1] HP <upon losing at least [28] HP in a single attack> <when below [40] HP> <hidden from users>",
 					"[This Unit] heals [1] HP <upon losing at least [30] HP in a single attack> <when below [40] HP> <hidden from users>","[This Unit] heals [1] HP <upon losing at least [32] HP in a single attack> <when below [40] HP> <hidden from users>","[This Unit] heals [1] HP <upon losing at least [34] HP in a single attack> <when below [40] HP> <hidden from users>","[This Unit] heals [1] HP <upon losing at least [36] HP in a single attack> <when below [40] HP> <hidden from users>",
 					"[This Unit] heals [1] HP <upon losing at least [38] HP in a single attack> <when below [40] HP> <hidden from users>","[This Unit] heals [1] HP <upon losing at least [40] HP in a single attack> <when below [40] HP> <hidden from users>","[This Unit] heals [1] HP <upon losing at least [42] HP in a single attack> <when below [40] HP> <hidden from users>","[This Unit] heals [1] HP <upon losing at least [44] HP in a single attack> <when below [40] HP> <hidden from users>",
@@ -2185,21 +2185,9 @@
 	{
 		"name": "Sword Flight",	//Sword Flight
 		"uniques": ["Comment [Activate to gain Flying for 1 turn. Cooldown: 5 turns.]",
-					"[This Unit] gains the [Sword Flight Active] status for [1] turn(s) <for [0] movement> <for units without [Sword Flight Cooldown]> <hidden from users>",	
-					"[This Unit] gains the [Sword Flight Cooldown] status for [5] turn(s) <upon gaining the [Sword Flight Active] status> <hidden from users>",
+					"[This Unit] gains the [Fly Active] status for [1] turn(s) <for [0] movement> <for units without [Sword Flight Cooldown]> <hidden from users>",	
+					"[This Unit] gains the [Sword Flight Cooldown] status for [5] turn(s) <upon gaining the [Fly Active] status> <hidden from users>",
 					],
-	},
-	{
-		"name": "Sword Flight Active",
-		"uniques": [
-					"Can pass through impassable tiles",
-					"All tiles cost 1 movement",
-					"Eliminates combat penalty for attacking over a river",
-					"Eliminates combat penalty for attacking across a coast",
-					"May travel on Water tiles without embarking",
-					"No defensive terrain bonus",
-					"Flying", "Anti-Air",
-					]
 	},
 	{
 		"name": "Sword Flight Cooldown",

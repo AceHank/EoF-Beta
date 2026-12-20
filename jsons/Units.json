@@ -2701,7 +2701,7 @@
 		"unitType": "Sword",
 		"movement": 2,
 		"strength": 16,
-		"cost": 90,
+		"cost": 75,
 		"requiredTech": "Iron Working",
 		"promotions": ["Sword Flight", "Sword Control"],
 		"upgradesTo": "Longswordsman",
@@ -2723,7 +2723,6 @@
 					"Comment [Self-destructs when attacking and upon turn end]",
 					
 					//scaling
-					"[+6] Strength <after discovering [Iron Working]> <hidden from users>", 	//14
 					"[+7] Strength <after discovering [Steel]> <hidden from users>",			//21
 					"[+3] Strength <after discovering [Iron Working]> <hidden from users>",		//24
 					"[+10] Strength <after discovering [Iron Working]> <hidden from users>",	//34
