@@ -3380,6 +3380,47 @@
         ]
 	},
 	
+	//Gu Yunxu of Cloud Sword Sect
+	{
+		"name": "Cloud Sword Sect",
+		"leaderName": "Gu Yunxu",
+		"adjective": ["Cultivator"],
+		"startBias": ["Mountain"],
+		"preferredVictoryType": "Domination",
+	//	"personality": "",
+		
+		"startIntroPart1": ".",
+		"startIntroPart2": "Can you build a civilization that will stand the test of time?",
+		
+		"declaringWar": ".",
+		"attacked": ".!",
+		"defeated": ".",
+		"introduction": "Greetings!",
+		
+		"neutralHello": ".",
+		"hateHello": ".",
+		"tradeRequest": ".",
+		
+		"outerColor": [75, 115, 190],
+		"innerColor": [225, 220, 230],
+		
+		"uniqueName": "Path of the Immortal Sword",
+		"uniques": [
+					"May buy [Pagoda] buildings with [Faith] [in all cities] <after discovering [Philosophy]>",
+					"Comment [Land units heals 34 HP and gain [Debuff Immune] for 1 turn upon reaching 34 HP or less, once per unit]",
+					
+					//backend
+					"[Land] units gain the [Jade Elixir] promotion <hidden from users>",
+					
+					],
+		"cities": ["Qingyun","Yunxiao","Lingfeng","Cangyun","Feixia","Xuanfeng","Baiyun","Jianmen","Yunling","Qixia","Tianchi","Songyun","Zhaoyue","Yujing","Tianjian"],
+		"spyNames": ["Lin Yue","Shen Feng","Gu Qing","Xu Ming","Han Xue"],
+		"civilopediaText": [
+			{"text":"Desc"},
+			{"text":"Desc"},
+        ]
+	},
+	
 	/* SHELVED cause currently no idea on how to do the cycle system
 	//Mikohime of Tsukikage Kenzoku
 	{

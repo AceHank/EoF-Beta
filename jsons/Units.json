@@ -2693,6 +2693,52 @@
 		"attackSound": "metalhit"
 	},
 	
+	//Cloud Sword Sect
+	{
+		"name": "Flying Sword Adept",
+		"uniqueTo": "Cloud Sword Sect",
+		"replaces": "Swordsman",
+		"unitType": "Sword",
+		"movement": 2,
+		"strength": 16,
+		"cost": 90,
+		"requiredTech": "Iron Working",
+		"promotions": ["Sword Flight", "Sword Control"],
+		"upgradesTo": "Longswordsman",
+		"obsoleteTech": "Steel",
+		"requiredResource": "Iron",
+		"hurryCostModifier": 20,
+		"attackSound": "metalhit"
+	},
+	{
+		"name": "Flying Sword",
+		"unitType": "Sword",
+		"strength": 16,
+		"rangedStrength": 16,
+		"range": 2,
+		"movement": 2,
+		"cost": 1,
+		"uniques": [
+					"Comment [Strength scales with strongest available Sword/Gunpowder-type unit]",
+					"Comment [Self-destructs when attacking and upon turn end]",
+					
+					//scaling
+					"[+6] Strength <after discovering [Iron Working]> <hidden from users>", 	//14
+					"[+7] Strength <after discovering [Steel]> <hidden from users>",			//21
+					"[+3] Strength <after discovering [Iron Working]> <hidden from users>",		//24
+					"[+10] Strength <after discovering [Iron Working]> <hidden from users>",	//34
+					"[+16] Strength <after discovering [Iron Working]> <hidden from users>",	//50
+					"[+20] Strength <after discovering [Iron Working]> <hidden from users>",	//70
+					"[+20] Strength <after discovering [Iron Working]> <hidden from users>", 	//90
+					
+					"Self-destructs when attacking <hidden from users>",
+					"[This Unit] takes [200] damage <upon turn end> <hidden from users>",
+					"Unbuildable", "Cannot be purchased",
+		],
+		"requiredTech": "Iron Working",
+		"attackSound": "metalhit"
+	},
+	
 	//Test Purpose
 		{
 			"name": "Meo",

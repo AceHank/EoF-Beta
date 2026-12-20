@@ -2099,6 +2099,22 @@
 		"requiredTech": "Optics"
 	},
 	
+	//Cloud Sword Sect
+	{
+		"name": "Meditation Terrace",
+		"uniqueTo": "Cloud Sword Sect",
+		"replaces": "Garden",
+		"faith": 2,
+		"uniques": [
+					"[+25]% Great Person generation [in this city]",
+					"[+25]% Great Person generation [in this city] <within [1] tiles of a [Mountain]>",
+					
+					],
+		"hurryCostModifier": 25,
+		"maintenance": 1,
+		"requiredTech": "Theology"
+	},
+	
 	/*
 	//TEST PURPOSE
 		{

@@ -2164,6 +2164,60 @@
 		]
 	},	
 	
+	//Cloud Sword Sect
+	{
+		"name": "Jade Elixir",
+		"uniques": ["Comment [Heals 34 HP and gain [Debuff Immune] for 1 turn upon being reduced to 34 HP or less. Can only be activated once.]",
+					"[This Unit] gains the [Jade Elixir Active] promotion <hidden from users>",
+					"[This Unit] loses the [Jade Elixir Active] promotion <upon losing at least [1] HP in a single attack> <when below [35] HP> <for units with [Jade Elixir Active]> <hidden from users>",
+					]		
+	},
+	{
+		"name": "Jade Elixir Active",
+		"uniques": [
+					"Comment [Jade Elixir is available]",
+					"[+1]% Strength <hidden from users>", 
+					"[This Unit] heals [34] HP <upon losing at least [1] HP in a single attack> <when below [35] HP> <hidden from users>",
+					"[This Unit] gains the [Debuff Immune] status for [1] turn(s) <upon losing at least [1] HP in a single attack> <when below [35] HP> <hidden from users>",
+					],
+	},
+	
+	{
+		"name": "Sword Flight",	//Sword Flight
+		"uniques": ["Comment [Activate to gain Flying for 1 turn. Cooldown: 5 turns.]",
+					"[This Unit] gains the [Sword Flight Active] status for [1] turn(s) <for [0] movement> <for units without [Sword Flight Cooldown]> <hidden from users>",	
+					"[This Unit] gains the [Sword Flight Cooldown] status for [5] turn(s) <upon gaining the [Sword Flight Active] status> <hidden from users>",
+					],
+	},
+	{
+		"name": "Sword Flight Active",
+		"uniques": [
+					"Can pass through impassable tiles",
+					"All tiles cost 1 movement",
+					"Eliminates combat penalty for attacking over a river",
+					"Eliminates combat penalty for attacking across a coast",
+					"May travel on Water tiles without embarking",
+					"No defensive terrain bonus",
+					"Flying", "Anti-Air",
+					]
+	},
+	{
+		"name": "Sword Flight Cooldown",
+		"uniques": ["Comment [Sword Flight is on cooldown.]"]
+	},
+	
+	{
+		"name": "Sword Control",		
+		"uniques": ["Comment [[Flying Sword] appears upon attacking an enemy. Cooldown: 3 turns.]", 
+					"Free [Flying Sword] appears <upon entering combat> <when attacking> <for units without [Sword Control Cooldown]> <hidden from users>",
+					"[+1]% Strength <for units without [Sword Control Cooldown]> <hidden from users>",
+					"[This Unit] gains the [Sword Control Cooldown] status for [3] turn(s) <upon entering combat> <when attacking> <for units without [Sword Control Cooldown]> <hidden from users>"]
+	},
+	{
+		"name": "Sword Control Cooldown",
+		"uniques": ["Comment [Sword Control is on cooldown.]"]
+	},
+	
 	//~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~//
 	//							Neutral List																			  //
 	//~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~//
