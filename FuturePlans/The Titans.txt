@@ -1,0 +1,16 @@
+Marg of The Titans
+
+Start Bias: None
+Victory: None
+
+NA Byggare
+-[+25]% Production when constructing World Wonder in cities without World Wonder			"[+25]% Production when constructing [World Wonder] wonders [in all cities]",
+-[+15]% STR all unit but more expensive to produce											"[-25]% Production when constructing [World Wonder] wonders [in all cities with a world wonder]"
+
+UB Arena of Blood
+-Replaces Colosseum
+-All newly-trained [relevant] units [in this city] receive the [Shock I] promotion
+
+UU Jätte
+-Replaces Swordsman
+-Promosi: Blitz

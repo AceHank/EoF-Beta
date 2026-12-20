@@ -1,0 +1,19 @@
+Jin'zak of Troll Tribes
+
+Start Bias: Jungle
+Victory: Domination
+
+NA The Great Hunt
+-[Land] units gain the [Woodsman] promotion
+-Receive free Troll Headhunter after discovering Bronze Working, Trapping, and Calendar
+
+UB Troll's Hut
+-Replaces Workshop
+-[+2] Production from Camp in this city
+
+UU Troll Headhunter
+-Replaces Spearman
+-STR +2 vs normal
+-Promosi: Troll Headhunter ability
+ [+25]% STR with 50% chance
+ 

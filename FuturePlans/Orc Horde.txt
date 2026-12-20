@@ -1,0 +1,20 @@
+Rog of Orc Horde
+
+Start Bias: None
+Victory: Domination
+
+NA Endless Horde
+-[+15]% Production when producing Military Land units
+-[+15]% Flank attack bonus
+
+UU Orc Brute
+-Replaces Swordsman
+-STR +4 vs normal
+-Cost +10 vs normal
+-[-20]% STR when defending
+-Can construct Improved Barricade
+
+UI Improved Barricade
+-Gives defensive bonus 50%
+-Can be built outside your borders
+-[+1] Culture if adjacent to another Improved Barricade

@@ -1,0 +1,80 @@
+Ta'scha of Tyrindale Faey
+
+Start Bias: Forest
+Victory: Culture/Science (but actually good at Domi)
+
+NA Uneasy Pact
+-Treat Forest like Road 																											//Same as Iroquis
+-Gain 1 [Mana Essence] for every 7 [Queen's Guard] trained
+-Choose 1 of the boons from the Oakmother upon entering your first Golden Age. Afterward, choose 1 upon entering new era.
+ Oakmother's Boons:
+ -Mana Rain: Gain 2 Mana Essence.		 																							//Mana Essence is stockpiled
+ -Arcane Revelation: +25% Science for 15 turns.
+ -Blissful Trance: All current cities enters We Love the King Day
+ -Gleaming Verdant: +1 Culture to all Forest and Jungle for 25 turns.
+ -Tales of Glory: Gain 300 Golden Age Points
+ -Abundant Gifts: Gain 5 Horse, 5 Iron, and 5 Coal																					//Probably use stockpiled + NA with 'Provides ...' unique
+ *-Little Helpers: All current cities gain +1 Production, up to +5 Production														//Use City-level stockpiled??
+
+UU Manawielder
+-Replaces nothing																													//Sprites looks like a Moose demihuman, with huge antler, and druid-like attire
+-UnitType: Manawielders																												//Will be simpler Mage
+-Only available starting from Medieval era
+-Limited to 7 per Civ
+-Cost 150																															//Increasing by 50 each era, if able
+-Cost 1 Mana Essence																												//Mergo Mana Essence stockpiled dan jarang entuk, dadi ne yen mati rugi besar
+-Strength scales with era																											//STR same as strongest available Ranged Footman
+-Range 2
+-Move 2
+-This unit has a unique promotion tree which lets you cast various abilities
+-Promosi:
+ Meditate: Gain 1 XP upon ending a turn in City center every 2 turns.
+
+UU Queen's Guard																													//Horned and Faun-like sprite
+-Replaces Pikeman
+-Cost +20 vs normal																													//Almost same as Longswordsman
+-Consumes 1 Iron
+-STR +3 vs normal																													
+-Ability:
+ Rupture Tendon: Attack applies Ruptured for 3 turns. Ruptured unit takes 10 damage upon moving or attacking. Cooldown: 8 turns.
+-Promosi:
+ Guardian: +15% Strength and heals 10 HP at turn end if it hasn't used other actions yet
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Mage promotion
+-Same as EoF Mages but without -mancy
+ Instead: Light, Dark, Creation, Destruction
+ 
+ Light I
+ -Healing Ritual: Active. Heal 15 HP to adjacent allies at turn end for 2 turns. Cooldown: 10 turns. Cost: 2 Move.
+ Light II
+ -Mana Surge: Passive. Every 3 turns, gain +1 Movement.																																//Which can be used to cast more spells in a turn
+ -Warding Aura: Active. Reduces damage taken by 10 when defending for this and adjacent units. Duration: 2 turns. Cooldown: 10 turns. Cost: 2 Move.
+ Light III
+ -Fulmination: Active. Deal 15 extra damage and apply Blinded and Shocked for 2 turns. Radius: 1. Cooldown: 15 turns. 																//No cost, is free activation
+ 
+ Dark I
+ -Poison Blast: Active. Attack applies Poisoned (Takes 10 damage at turn end) for 2 turns. Radius: 1. Cooldown: 7. Cost: 1 Move.										
+ Dark II
+ -Raise Dead: Passive. 34% chance to capture killed enemy units.
+ -Obscure Self: Gain Invisibility for 3 turns. Status is lost upon dealing damage. Cooldwon: 10 turns.
+ Dark III
+ -Pandemy: Active. Attack applies [Infected] for 3 turns in a radius of 1-tile at their turn start. [Infected] unit has -10% Strength and takes 10 damage at turn start. Cooldown: 15 turns. Cost: 1 Move.			//Add non-Infected to prevent reapply
+ 
+ Creation I
+ -Blizzard: Active. Attack applies Chilled and Frostbitten for 2 turns. Radius: 1. Cooldown: 12 turns. Cost: 1 Move.
+ Creation II
+ -Fortis: Passive. +40% Strength when defending until attacked. Cooldown: 8 turns.
+ -Form Hill: Active. Turn this tile into [Hill]. Cooldown: 15 turns. Cost: 2 move.
+ Creation III
+ -Shape Golem: Active. Create a strongest available Footman unit as Construct. Cooldown: 20 turns. Cost: All Move.																	//
+ 
+ Destruction I
+ -Call Lightning: Active. Deal 15 extra damage and apply Shocked (-1 Move and nullify any additional attack) for 2 turns. Cooldown: 10 turns. Cost: 1 Move.							//Nullify extra attack = -99 move upon damaging
+ Destruction II
+ -Corrosive: Passive. Attack applies Corroded (-10% Strength when defending) for 2 turns.
+ -Epidemic of Fire: Active. Attack applies Hellfire (Takes 10 damage at turn end) for 3 turns. Hellfire spread to adjacent enemy at their turn start. Cooldown: 12 turns. Cost: 1 Move.
+ Destruction III
+ -Lava Surge: Active. Attack turns tile into Lava (Unit entering and ending turn in this tile takes 30 damage and receives Burning for 1 turn, can be removed by Worker). Cooldown: 15 turns. Cost: 1 Move.
+ *-Ice Age: Active. Attack turns tile into Ice Wasteland (No yields and -0.15 defence) and applies Permafrost (Frozen permanently). Cooldown: 20 turns. Cost: 1 Move.
+ 

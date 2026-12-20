@@ -1,0 +1,18 @@
+Dreckfang of Gnoll Warband
+
+Start Bias: None
+Victory: Domination
+
+NA Feared Mercenaries
+-Gain [200] [Gold] <upon declaring war with a major Civilization>
+-Free strongest available Melee unit appears upon declaring war with a major Civilization
+
+UB Spoils Depot
+-Replaces Armory
+-Maintenance 0
+-[+1 Happiness, +2 Culture] <when at war>
+
+UU Gnoll Basher
+-Replaces Swordsman
+-STR +3 vs normal
+-Promosi: Quick Study

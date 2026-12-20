@@ -1,0 +1,23 @@
+Kronus of Lithoid Combine
+
+Start Bias: Hill
+Victory: None
+
+NA Deep Slumber
+-May unearth up to 3 population for cities on Hill or from adjacent Mountain									//Unearth Lithoid I~III (Mountain)/(Hill)
+ Cost 75, 100, 125
+
+UB Catalyst
+-Replaces Granary
+-Lost ability: +1 Food from food source
+-[+1] Food from every Mine
+
+UU Rockspewer
+-Replaces Trebuchet
+-Lost ability: Must set up to ranged attack
+-Ranged STR 16 vs 14
+
+Color Stellaris Crystal pink-ungu inner biru keirengan outer
+
+"cities": ["Forgefall","Kiln Edge","Leevoss","Pittenrock","Bordstone","Armstane","Falkid","Eskrick","Undulonn","Rask","Ousten Bank",
+			"Ratholl","Baikenvoss","Apitea","Mennia","Lamder"],

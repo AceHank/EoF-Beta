@@ -1,0 +1,50 @@
+Takashi no Seimei of Shinso
+
+Start Bias: None
+Victory: Flexible
+
+NA Pillars of Heaven
+-Gain access to 4 unique wonders at Writing (Learning), Mathematics (Life), Thelogy (Faith), and Guilds (Prosperity)
+
+UU Onmyouji
+-Replaces Composite Bowman
+-STR +3 vs normal
+-Promosi:
+ Formation
+
+UU Tsukaima
+-Replaces Horseman
+-Horse not needed
+-STR +3 vs normal
+-Promosi:
+ Mobility I
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Four Pillars
+-World Wonder
+-Cost setara World Wonder
+
+NW Pillar of Life
+-Requires Mathematics
+-[+4] Food
+-[+15%] growth [in all cities]	
+-[+2] Engineer slots
+		
+NW Pillar of Prosperity
+-Requires Guilds
+-[+4] Gold
+-[+1] Gold from every Market and Bank
+-[+2] Merchant slots
+
+NW Pillar of Learning
+-Requires Writing
+-[+4] Science
+-[+2] Science from each trade route
+-[+2] Scientist slots
+
+NW Pillar of Faith
+-Requires Theology
+-[+4] Faith
+-[+3 Culture] from [Mountain] tiles [in all cities]
+-[+2] Artist slots
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~

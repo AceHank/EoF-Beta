@@ -1,0 +1,23 @@
+Vlad of Morlovia
+
+Start Bias: None
+Victory: Domination
+
+NA Nightstalker
+-Gain a free Vampire every era starting at Classical era
+
+UI Vampire Castle
+-Limited to 4 per civilization
+-Gain yield based on nearby improvement
+
+UU Damphyr
+-Replaces Swordsman
+-STR +2 vs normal
+-[+40%] STR when defending in Vampire Castle
+-[-25]% STR in Desert
+		  
+UU Vampire
+-STR 20
+-[+50]% STR every era starting from Medieval era
+ [-25]% STR in Desert
+ 

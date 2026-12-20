@@ -1,0 +1,23 @@
+Huwbert of Chronicler
+
+Start Bias: Desert
+Victory: Scientific
+
+NA Shrouded Archivist
+-Gain a free [Archive] [in all cities] <in [Desert] tiles>
+-[+25]% Production when constructing [Science] buildings [in all cities]
+
+UB Archive
+-Replaces Library
+-[+1] Archiver slot (+3 Science, +3 Culture, +3 Great Scientist Point)
+
+UU Sentinel
+-Replaces Musketman
+-STR 26 vs 24
+-Promosi: Sentinel ability ([+33]% Strength <when fighting units from a Civilization with more Cities than you>,
+							[+1] Movement <in [Friendly Land] tiles>)
+
+Color Outer White, Inner Grey
+
+"cities": ["Matabbah","Al Karak","Madai'in","Jissa","Ohakim","Abboud","Shaurya","Kumar","Nadeer","Imani","Matshediso",
+			"Kunlun","Ararat"],

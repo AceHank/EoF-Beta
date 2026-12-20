@@ -1,0 +1,19 @@
+Yurr of The Walrus People
+
+Lore; Nomadic civs
+
+Start Bias: Snow/Tundra
+Victory: None
+
+NA Howling Fjord
+-Free Settler appears in cities settled on Snow tiles
+-[+2] Food, Production, Culture in cities on Snow and Tundra tiles with less than 5 population
+
+UB Frosten Theatre
+-Replaces Amphitheatre
+-[+1] Culture from every 5 population in this city
+
+UU Tuskarr
+-Replaces Spearmen
+-STR +2 vs normal
+-May capture killed [Barbarian (ganti Mythical Beast yen wes implementasi)] units <with [66%]% chance>

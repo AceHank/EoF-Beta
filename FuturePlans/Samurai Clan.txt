@@ -1,0 +1,35 @@
+Arata Takemura of Arata Clan
+
+Lore: Basic sengoku jidai Samurai/Bushido clan, nothing deep here.
+
+Start Bias: Plains
+Victory: Domination
+
+NA Indomitable Resolve
+-No damage penalty for wounded units
+-Free [Archer Maiden] appears upon gaining a Great Person unit before Industrial Era
+-Gain 10 Culture per era number upon expending a Great Person unit
+
+UB Yamajiro
+-Replaces Castle
+-[+2 Culture] <after discovering [Flight]>
+-Enemy units within 1-tile radius of this city has its Movement set to 1
+
+UU Bushi
+-Replaces Longswordsman
+-STR +3 vs normal
+-Upgrades to [Rifleman] vs [Musketman]
+-Promosi:
+ Shock I
+ Unyielding: Gain [Debuff Immune] for 1 turn upon reaching 50 HP and 25 HP.
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+UU Archer Maiden
+-Strength scales with the highest available Archery-line unit
+-UpgradesTo Gatling
+-Archery-line
+-Skill:
+ Rain of Arrows: Activate to gain +25% Strength and can attack over obstacle until the end of this turn. Cooldown: 7 turns.
+-Promosi:
+ Shock I
+ Extended Range

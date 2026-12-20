@@ -1,0 +1,23 @@
+Remia of Merfolk Council
+
+NA Song of the Seas
+-[+2] Culture for cities on Water tiles
+-[+2] Culture for cities with owned Coastal tiles after discovering Civil Service
+-All units may enter Ocean tiles
+-Land units gain the Water creature promotion
+
+UU Sea Warden
+-Replaces Pikemen
+-Ability:
+ Ensnare: Attack applies Ensnared to enemy Land, Embarked, and pre-Renaissance era Water units for 1 turn. Ensnared units can't move and can't Melee attack. Cooldown: 8 turns.
+-Promosi:
+ Sentry
+ Water Creature
+
+UI Seastead
+-Unlocked at Engineering
+-[+1] Production
+-[+1] Production after discovering Electricity
+-[+1] Food on Ocean
+-[+2] Culture on Ocean after discovering Flight
+-[+1] Culture for each adjacent Water resource, doubled after discovering Archaeology

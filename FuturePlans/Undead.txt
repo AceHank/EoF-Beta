@@ -1,0 +1,21 @@
+Withermoore of Necrontia
+
+Start Bias: None
+Victory: Domination
+
+NA Necropoleis
+-Receive free Settler in capital after discovering Calendar
+-Free strongest available Sword-type or Gunpowder-type units after you build Courthouse
+
+UB Throne of the Dead
+-Replaces National Epic
+-Civilian units gain the Sacrifice promotion (Gain 25 Culture by consuming this unit)
+-[+4] Faith
+
+UU Lich
+-Replaces Crossbowman
+-Research Theology
+-STR 13
+-Ranged STR 19
+-Range 2
+-Move 2

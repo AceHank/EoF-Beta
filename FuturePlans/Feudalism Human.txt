@@ -1,0 +1,21 @@
+Argeon of Lyrian Kingdom
+
+Start Bias: None
+Victory: Cultural
+
+NA Federated Sun
+-[+2 Gold] per [2] social policies adopted
+-[-10]% Culture cost of adopting new Policies
+
+UB Bulwark
+-Replaces Walls
+-[+1] Culture every 2 eras
+-City Health 150 vs 50
+-City Strength 0 vs 5
+
+UU Paladin
+-Replaces Swordsman
+-STR +2 vs normal
+-Promosi: Healer (Adajcent unit heal 10 HP when healing)
+
+Color Lyonar duelyst

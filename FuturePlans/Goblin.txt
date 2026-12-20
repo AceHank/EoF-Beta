@@ -1,0 +1,23 @@
+Ragzlin of Goblin Horde
+
+Start Bias: Forest
+Victory: Domination
+
+NA Greenskins' Raid
+-[+15]% Strength within 2 tiles of Enemy City center
+-May steal a Luxury resource in unimproved Enemy Land tiles, removing and gaining them for yourself (up to 3 times)							//Same logic as Ice Age, use upon gaining status and stockpiled stuff
+-Gain 25% damage done to City as Gold for Melee units
+-All units heal 1 HP upon turn end
+
+UU Hobgoblin
+-Replaces Swordsman
+-STR +2 vs normal
+-Ability: 
+ Mend (Activate to instantly heal 25 HP. Only available when below 50 HP. Cooldown: 10 turns.)
+
+UU Wolfrider
+-Replaces Horseman
+-Horse not required
+-Movement 3 vs 4
+-Ability: 
+ Ensnare (Attack applies Ensnared to enemy Land units for 1 turn. Ensnared units can't move and can't Melee attack. Cooldown: 8 turns.)

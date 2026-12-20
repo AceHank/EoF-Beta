@@ -1,0 +1,39 @@
+Neferaset of Kemetian Dynasty
+
+Start Bias: Flood Plains, Desert
+Victory: Cultural
+
+NA Black Land, My River
+-Gain a free Pantheon belief upon completing the first Sphinx and World Wonder
+-Gain access to exclusive Pantheon belief
+
+UI Sphinx
+-Tech Masonry
+-Can't be adjacent to one another
+-Must be adjacent to City Center
+-[+1] Great Artist Point if adjacent to your first 4 cities
+-[+1] Culture
+-[+1] Culture if on Desert or River
+-[+1] Faith for every 2 adjacent Improvement
+
+UU Medjay Chariot
+-Replaces Chariot Archer
+-Lost ability: No defensive terrain bonus, Rough terrain penalty
+-Ability:
+ Kheru Hebet: Attack applies Judgement to target unit, 											//If applied after damage is done, change to 15 or 20 HP maybe?
+			  Instantly kills Judgement unit that is below 25 HP											
+ 
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+New Religion name: Ma'ati
+
+Pantheon:																						//This list is sequenced with:
+ Ra's Guidance:	[+3] Faith in cities following this religion									//Ra
+ Osiris' Flourishment: [+1] Food from every Desert												//Osiris
+ Horus' Protection:	[+15]% Strength for cities, [+15]% Strength when defending					//Horus
+
+ "cities": ["Ra-Hetep", "Anlakhotep", "Aket-Sekhmet", "Rahotef", "Sensedjem", "Men-Neferu", "Duat-Ka", "Kha-Horus", "Nebnebiankh",
+			"Nebethis", "Heka-Sunu", "Shen-Ma'at", "Takhathap", "Waset-Ra", "Takhathap", "Sa-Khepri", "Iah-Mut", "KNubkhecris"],
+			
+"outerColor": [178, 147, 87],
+"innerColor": [0, 123, 58]
+

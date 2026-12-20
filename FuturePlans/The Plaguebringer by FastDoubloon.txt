@@ -1,0 +1,78 @@
+Baldwin of The Blighted
+
+Lore:
+They are a group of infected people with what is now called 'The Blight'. This disease made those who are infected with it absorb much more mana than usual, making most people died from mana overflow.
+But some people, with high mana capacity, can survive this ordeal, not without its downside. Those people, who manage to withstand The Blight, have now mutated, they don't appear human anymore, 
+even if their body can store much mana, their bodies can't handle the fast & sudden changes. They now carry The Blight with them, having not died but acts as carrier of The Blight made them shunned by others.
+They are forced to go into an exile, and if they are to survive, they will need to unite and fight against the oppresor, and maybe someday, return to the peaceful days.
+
+UA Per Morbus Arcanorum Vivemus
+-[+25]% Production when constructing [Settler] in all cities
+-[-10]% Growth in all cities with 5 or less population
+-Mana Tainted: 
+ Land units has a 15% chance to gain [Bleeding] for 2 turns and [Crippled] for 1 turn upon taking damage.
+ Land units attack has a 30% chance to apply [Bleeding] for 2 turns and [Crippled] for 1 turn.
+
+UB Mana Vat
+-Replaces Aqueduct
+-[+1] Science and [-1]% Growth per 2 Population in this city (up to 15 times)
+-[+15]% Production in this city after discovering [Electricity]
+
+UU Blightsayers
+-Replaces Great General
+-Adjacent units may sacrifice themselves to become a Blight Spores																				//Use transform and resource as counter
+-Can only create 1 Blight Spores every 5 turns																									//Back end - Can carry up to 1 Blight Spores
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+UU Blight Spores
+-Ranged
+-Self destruct when attacking
+-Limited to 1 per Civilization
+-Promotion
+ Pandemy: Attack applies [Infected] for 3 turns. [Infected] unit has -10% Strength, takes 10 damage at turn start and is spread to adjacent unit at turn start.
+
+Old UU
+UU Blightsayers
+-Replaces Great General
+-Gain 1 Blight Spores upon gaining Blightsayers
+-Can carry up to 1 Blight Spores
+
+
+-----The plague-----
+
+UA: contagious expansion
+
+
++15% production when constructing settler units in all cities
+
++3 food +2 science +1 culture in all cities
+
+Gain a free evolved immune system in all cities
+
+Enemy military units may get the "infected" promotion for 3 turns when adjacent to your units, for 5 turns after attacking your military units and for 7 turns after getting attacked by your military units
+
+(Chance of 10%)
+
+UB: evolved immune system
+
+-100% unhappiness in this city
+-75% happiness in this city
++1 science per 3 population in this city
+
+-100% growth in this city with at least 3 population during the ancient era
+-100% growth in this city with at least 5 population during the classical era
+-100% growth in this city with at least 7 population during the medieval era
+-100% growth in this city with at least 9 population during the renaissance era
+-100% growth in this city with at least 11 population during the industrial era
+
+
+UU: plague doctor
+
+Replaces great general
+
+Enemy infected units in a 2 tile radius get -15% strenght when attacking and -10% when defending
+
+Can apply the "infected: promotion to 1 enemy military unit in a 3 tiles radius for 10 turns with 100% chance every 5 turns 
+
+
+

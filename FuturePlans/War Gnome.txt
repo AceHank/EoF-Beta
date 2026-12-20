@@ -1,0 +1,20 @@
+Ironcrank of Gnome Alliance
+
+Start Bias: Mountain
+Victory: Scientific
+
+NA Tink Master
+-[+2] Production from every Mountain tile in all cities
+-[+1] Great Scientist Point from production buildings in all cities
+
+UB Inventor's Assembly
+-Replaces Ironworks
+-[+1] Science from every Mountain tile all cities
+
+UU Gnomish Flyer
+-Replaces Great War Bomber
+-Research Steam Power vs Flight
+
+"cities": ["Ironforge","Tinkertown","Techno City","Gnomenia","Cogfrenzy","Mekatorque","Steelgrill","Mechastation","Raceway","Gadgetstan","New Tinkertown",
+			"Clockwerk City","Steeltown","Thermacog","Gears City","Windforge","Area Zero","Shocktek City"],
+			

@@ -1,0 +1,60 @@
+Tlacotzimec of Icztalatl Enclave
+
+Start Bias: Jungle
+Victory: Domination, medium Faith
+
+NA Obsidian Blood
+-[Great General] is replaced with [Obsidian Serpent] but with -33% generation rate
+-Free [Worker] appears upon defeating a non-Barbarian unit. Workers gained this way can be sacrificed to gain 25 [Faith], and every 10th sacrifice summons an [Obsidian Serpent]
+-[Worker] gain +50% faster improvement build time when stacked with a Military unit
+
+UB Incubation Chamber
+-Replaces Garden
+-Can also be built next to Jungle
+-[+1 Faith] from [Jungle] tiles [in this city] 
+-Free [Tezcatl Reaver] appears <before discovering [Steel]>
+
+UU Tezcatl Reaver
+-Replaces Swordsman
+-Cost +15 vs normal
+-[+1] STR vs normal
+-Promosi:
+ Macuahuitl: Attack applies [Crushed] for 1 turn. [Crushed] unit has -15% Strength.
+ Poisonous Scales: Melee unit attacking this unit receives [Poisoned] for 2 turns. [Poisoned] unit takes 5 damage at turn end and -5 HP when healing.
+ Slave Driver: Provides 50% faster improvement build time to stacked [Worker] unit
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+UU Obsidian Serpent
+-Sword-type
+-Strength scales with strongest available Sword/Gunpowder unit
+-GG Aura
+-[+10] HP when healing 
+-[+1]% Strength for every 100 [Faith] stockpiled
+-Promosi:
+ Drill I
+ Shock I
+ Poisonous Scales: Melee unit attacking this unit receives [Poisoned] for 2 turns. [Poisoned] unit takes 5 damage at turn end and -5 HP when healing.
+ 
+
+
+
+
+Color scheme
+"outerColor": [45, 45, 45],      // Dark Obsidian Gray
+"innerColor": [0, 120, 110],     // Muted Teal
+
+"outerColor": [34, 120, 60],     // Dark Green (not too dark)
+"innerColor": [170, 255, 80],    // Light Lime Green
+
+Cities list
+"cities": ["Itzcalan", "Tlacozin", "Tezcatlan", "Ixcoatl", "Tlapozca", "Chimalco", "Acatzin", "Metztolan", "Xolotec", "Yolotlan", "Zacatla", "Oztocan", "Cozamal", "Tepozco", "Mazatla"],
+
+Spies list
+"spyNames": ["Itzyaotl","Tezcatl","Cuauhtli","Ocelotl","Tlilpochtli"],
+
+
+
+
+
+
+

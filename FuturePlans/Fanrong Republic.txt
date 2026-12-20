@@ -1,0 +1,18 @@
+Zhu Xi of Fanrong Republic
+
+Start Bias: Coast
+Victory: None
+
+NA Abundance of Wealth
+-[+1] Gold from Coast
+-[+1] Culture from Lighthouse, Harbor, and Seaport
+
+UB Qingbai Wares
+-Replaces National Treasury
+-Research Guilds
+-Provides [3] [Porcelain]
+
+UU Junk Ship
+-Replaces Galleass
+-Ranged STR +2 vs normal
+-Promosi: Targeting I

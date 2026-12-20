@@ -1,0 +1,33 @@
+Zorgorath of Hellbourne
+
+Start Bias: None
+Victory: Dominasi
+
+NA From the Depths of Hell
+-Receive free Archdemon Azakroth after discovering Theology (can be revived at an increasing price of 250 Faith)
+-[+25]% Production when constructing [Military] units [in all cities] <when not at war>
+
+UB Monolith
+-Replaces Monument
+-[+1] Production
+-[+1] Faith
+-Cost 30 vs 40
+
+UU Bloodfiend
+-Replaces Swordsman
+-STR +2 vs normal
+-Promosi: Bloodbath
+
+Archdemon Azakroth
+-STR 20
+-Promosi: Bloodbath, Intimidation
+-[+75]% Strength <during the [Renaissance era]> (around 30)
+-[+100]% Strength <during the [Industrial era]> (50)
+-[+300]% Strength <during the [Modern era]> (75)
+-[+375]% Strength <during the [Atomic era]> (around 90)
+-[+450]% Strength <during the [Information era]> (112)
+
+Color Hellbourne HoN
+
+"cities": ["Xaphempunzu","Baalakibu","Gothi","Sovil","Xellaym","Muratzo","Kragoch","Pazunatas","Xaphirou","Zothra","Vasso",
+			"Sucorei","Xgorgon"],

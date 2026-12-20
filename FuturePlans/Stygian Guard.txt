@@ -1,0 +1,55 @@
+Vo'arathun of Stygian Wardens
+
+Short lore:
+Ras kuno yg hidup di bawah Frozen Lake of Kem'aleth, merupakan danau yg selalu beku dan kedalamannya tidak diketahui. Mereka ikut terpenjara di kedalaman Kem'aleth, untuk menjadi 'warden'
+yg menjaga The Frozen Leviathan dari bangkit. Danau tsb beku sebagai lapisan yg membantu mengatur suhu dingin, sehingga Leviathan berada dalam state of eternal hybernation.
+Tp karena keadaan dunia berubah, lapisan beku danau Kem'aleth mulai mencair....
+
+Start bias: Tundra
+Victory: Scientific, medium Faith gain, also good at war
+
+NA Warden of the Slumbering Beast
+-Capital is founded with [Frozen Lake of Kem'aleth]. It has [+1] Science, [+1] Faith for every 2 [Permafrost] tiles globally.
+-[Speaker of Cold Embrace] appears upon constructing [Science] building in Capital (once per building).
+-All units gain the [Abyssal] and [Frostborne] promotion. [Abyssal] units may also setup ambush in [Lake] tiles.
+
+UU Speaker of Cold Embrace
+-Replaces Missionary
+-Is also Inquisitor with one time use																							//Not consumed
+-Cannot be captured
+-Promosi:
+ Frostborne: Double movement in Tundra and Snow tiles
+ Everwinter: Can transform a tile into [Permafrost] with 4 Movement (up to twice).												//Not consumed
+ Abyssal
+ Elusive
+
+UU Cryo Golem
+-Replaces Musketman
+-STR +2 vs normal
+-Promosi:
+ Frostborne
+ Abyssal																														//Old Water Creature
+ Cold Snap: Attack has 25% chance to applies [Frozen] for 1 turn. 
+			[Frozen] unit is [Stunned] and has -50% Strength. [Frozen] is removed upon taking damage.
+ 
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+UT Permafrost
+-No yield
+-Stygian Wardens gain all the effects below in this tile:
+ Counted as Ocean, Ice, Snow, and Tundra
+ [+1] Food, [+1] Production, [+1] Faith
+ Road is built instantly in this tile
+ [+50]% Yield for Improvement in this tile
+ 
+Color
+"outerColor": [25, 40, 60],
+"innerColor": [120, 180, 220],
+
+"outerColor": [15, 25, 35],
+"innerColor": [180, 220, 255],
+
+"outerColor": [40, 60, 70],
+"innerColor": [140, 255, 200],
+
+"cities": ["Kemaleth", "Thalvoryx", "Krysaleth", "Morvethul", "Zhalmora", "Orkhaleth", "Velkryss", "Thryzeth", "Kelmoryn", "Vokthalas", "Xalvoryn", "Drelketh", "Nyvorith", "Krythalor", "Ulzareth"],
+"spyNames": ["Vekral","Thyrix","Khalzen","Morik","Zyrel"],

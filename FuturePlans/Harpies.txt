@@ -1,0 +1,20 @@
+Zephyr of Harpies Commonality
+
+Start Bias: Mountain
+Victory: Cultural
+
+NA Valley of Rejuvenation
+-[+1] Production for tiles adjacent to Mountain after discovering Civil Service
+-[+1] Food from unimproved Hill tile after discovering Trapping
+-Civilian units can pass through impassable tiles
+
+UI Mountain Settlement
+-Can be built on Mountain
+-Research Civil Service
+-[+1] Culture for each unique adjacent Land Improvement					Use 'with 1 to 6 neighboring'
+
+UU Stormwing
+-Replaces Crossbowman
+-Promosi: Stormwing ability
+ Can see over obstacle
+ Ranged attacks may be performed over obstacles

@@ -1,0 +1,49 @@
+Mythria Moonshade of Night Elven Enclave
+
+Inspirasi: Night Elf Warcraft III
+
+Start Bias: Forest
+Victory: Cultural? Diplomacy?
+
+NA Sanctuary of Elune
+-All units gain 15% chance to gain [Sanctuary] for 2 turns when attacked in Friendly land after building the first National Wonder
+-100% chance instead for Wisp and Civilian units
+-Unit receiving Sanctuary cannot receive [Sanctuary] again for 8 turns
+-Apply [Rooted] to enemy units entering [Enchanted Forest] in Friendly land for 1 turn											//Rooted = same as Ensnared, Can't Move, can't melee attack
+
+UU Wisp
+-Replaces Worker
+-Uncaptureable
+-Cost 40 vs 70																								
+-May self destructs to deals 25 damage to an enemy unit
+-Ability:
+ Cannot build Improvement, but may instantly construct Improvement 2 times after which the unit is consumed					//Faster improvement, movement, and damage, but cost more long run
+ May transform Forest into Enchanted Forest by consuming this unit
+-Promotion:
+ Hovering: Ignores terrain cost, Flying
+
+UU Night Huntress																							
+-Replaces Knight																							
+-Lost ability: No defensive terrain bonus
+-Range 1 vs 0																													//Alternatives: no range, no Sentry, gain Woodsman?
+-Promotion:
+ Sentry
+ Night Sentinel: Invisible to others if it hasn't used other actions yet in Forest and Jungle tile, Invisibility
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+UI (or Terrain?) Enchanted Forest																								//Doesn't transform base land, might be Terrain instead of Improvement
+-Is Forest but:
+ Doesn't overwrite base terrain	
+ [+1] Faith, [+1] Culture 
+ [+1] Culture for every Natural Wonder you control in your empire
+
+	"outerColor": [72, 0, 96],
+	"innerColor": [85, 130, 60],
+	
+	"outerColor": [72, 61, 139], 
+	"innerColor": [173, 216, 230],
+
+"cities": ["Darnassus", "Moonshade", "Starfall", "Shalazzar", "Twilightglade", "Astra'thar", "Eldersong", "Teldrassil", "Gloomspire", "Nightvale", "Moonglade", "Silvergrove", "Dreamsong", 
+	"Lunaris", "Sylvarian", "Feywood", "Auxitalis", "Starwhisper", "Velanas", "Aeloria"]
+
+

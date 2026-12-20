@@ -1,0 +1,23 @@
+Aran of Precursor
+
+Start bias: None
+Victory: Scientific
+
+NA We Who Came First
+-[+1 Food] from every specialist [in all cities]
+-Gain a free [Arcanum] [in capital]
+
+UB Arcanum
+-Replaces Shrine
+-Cost +10 vs normal
+-[+1] Science
+-[+1] Culture
+-[+1] Scientist slot
+
+UU Seer
+-Replaces Scout
+-Promosi: Scouting I, Ignores terrain cost
+-May upgrade to Composite Bowman through ancient ruins
+
+"cities": ["Erathon","Oramath","Jinnir","Kornas","Veriban","Valdus","Nith","Nathka","Pishar","Makora","Kathon",
+			"Sarish","Iribla"],

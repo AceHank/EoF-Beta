@@ -1,0 +1,28 @@
+Lavrence of Vigilo Order
+
+UA Lavrence's Opus
+-Free Great Alchemist appears upon discovering Chemistry technology
+-Gain [+2] Great Alchemist points from National Wonder
+
+UB Athanor
+-Renamed Alchemical Society
+
+UU Great Alchemist
+-Replaces Great Scientist
+-May construct Alchemical Lab by consuming
+-Uncaptureable
+-Lost ability: Construct Academy
+-Ability:
+ Potionist: Adjacent Vigilo Order units are immune to bodily harming negative statuses.
+-Promotion:
+ Healer I
+ Healer II
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+UU Alchemical Lab
+-[+5] Science
+-[+3] Gold
+-[+15]% Production in this city (Doesn't stack)
+-Has same Science increases as Academy
+-Great Improvement
+

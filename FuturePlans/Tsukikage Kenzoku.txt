@@ -1,0 +1,99 @@
+Mikohime of Tsukikage Kenzoku
+
+Start Bias: Coast, Mountain
+Victory: Science/Faith
+
+NA Getsumei Bansho
+-Cycle between Waxing and Waning every 25 turns after discovering [Calendar]
+-You may force [Waxing] or [Waning] state earlier once per era												//Use new 'Set to' unique?
+ Waxing: 
+ • Gain control over [5] tiles [in this city] <upon founding a city>
+ • 
+ • Melee Military units gain new toggleable ability depending on their type
+ Waning: 
+ • Gain 5 Golden Age point per era number upon constructing any building
+ • [Faith] cost of purchasing units and buildings [-25]%,
+ • Ranged Military units gain new toggleable ability depending on their type
+
+UB Moonlit Altar
+-Replaces nothing
+-Unlocked at [Theology]
+-[+2] Faith
+-Only available with owned [Mountain] or [Coast] tile
+-[+1 Science] for every Mountain/Coast in this city during Waxing											//On the building not the tile
+-[+1 Faith] for every Mountain/Coast in this city during Waning												//On the building not the tile
+
+UU Moonbeam Caller
+-Replaces Cannon
+-Lost ability: Set up to attack
+-Ability:
+ Upcast Beam: Activate to charge up Moonbeam attack for next turn, gaining +1 Range, +300% Strength when attacking and applying Blinded for 3 turns.
+			  This unit is then Disarmed for 1 turn.
+			  Only one unit may [Upcast Beam] during a turn.
+			  Cost: 2 Move. Cooldown: 12 turns.
+-Promosi:
+ Sentry
+
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Melee unitType (Waxing)
+-Sword/Gunpowder
+ Moonshield: Activate to gain +25% Strength when defending, but -15% Strength when attacking. This ability can be toggled on/off.
+-Mounted
+ 
+-Melee Water
+ : Activate to 
+
+Ranged unitType (Waning)
+-Archery/Ranged Gunpowder
+ Arcane Missile: Activate to always deal 20 damage when attacking, regardless of Strength. This ability can be toggled on/off.
+-Siege
+ Haymaker: Activate to . This ability can be toggled on/off.
+-Ranged Water
+ Hyperreach: Activate to gain +1 Range, but -66% Strength when attacking. This ability can be toggled on/off.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Old NA
+ Waxing: 
+ • [+1 Faith, +1 Science] from [Moonlit Altar], +1 more to each every 2 eras
+ • [+15]% Strength <when defending>
+ Waning: 
+ • [Faith] cost of purchasing units and buildings [-33]%,
+ • All units gain [Unobstructed Vision]
+
+
+
+
+Color Schemes
+"outerColor": [75, 0, 130],  // Indigo, representing the mystical and celestial connection to the moon
+"innerColor": [211, 211, 211]  // Light gray, symbolizing moonlight and purity
+
+"outerColor": [63, 42, 94],  // Dark purple, representing mysticism and the moonlit night
+"innerColor": [220, 220, 220]  // Off-white, symbolizing moonlight
+
+"outerColor": [50, 20, 70],  // Deep violet, embodying a mystical and ethereal aura
+"innerColor": [200, 200, 255]  // Light blue, symbolizing calm moonlit nights
+
+"outerColor": [54, 54, 117],  // Midnight blue, reflecting the night sky
+"innerColor": [189, 208, 153]  // Pale green, symbolizing nature and fertility
+
+"outerColor": [89, 89, 140],  // Soft blue-purple, representing the moon’s calming presence
+"innerColor": [180, 225, 150]  // Light green, connecting to growth and nature
+
+"outerColor": [40, 60, 40],  // Deep forest green, representing nature
+"innerColor": [240, 240, 255]  // Silvery white, capturing the essence of moonlight
+
+

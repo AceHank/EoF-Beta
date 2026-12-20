@@ -1,0 +1,24 @@
+Remia of Merfolk Council
+
+Start Bias: Coast
+Victory: Culture
+
+NA Song of the Seas
+-[+2] Culture for cities settled on coast after discovering Drama and Poetry
+-[+1] Faith from every Atoll
+-Hidden Effect: Work Boats gain Floating City Builder Promotion: Can construct Floating City
+
+UI Floating City
+-Built by Work Boat
+-Built on Ocean or Coast
+-[+1] Production
+-[+1] Culture if adjacent to Water Resource
+
+UU Naga
+-Replaces Galleas
+-STR 16
+-Ranged STR 15 vs 17
+-Range 2
+-Cost 85 vs 100
+-Move 3
+-Can enter ocean tile

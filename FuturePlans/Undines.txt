@@ -1,0 +1,40 @@
+Vieya of Undines
+
+Start Bias: Flood Plains
+Victory: Cultural
+
+NA The Mana Flows
+-Free [Worker] appears <upon founding a city> <in [River] tiles>
+-May dows for Manaline adjacent to City Center, the Manaline can provide yields without assigned population and gain +1 Culture every 2 eras
+ May dows for one more Manaline after city reached 10 populations
+
+UB Pensubur
+-Replaces Granary
+-Lost ability: [+1] Food from Wheat, Banana, Deer
+-[+1] Food from Fresh Water tiles in this city
+
+UU Water Elemental
+-Replaces Composite Bowman
+-Research Trapping vs Construction
+-Ranged STR +1 vs normal
+-Promosi: Water Creature
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+UB Manaline Dowsing I
+-Creates a [Manaline] improvement on a specific tile
+
+UB Manaline Dowsing II
+-Only available <in cities with at least [10] [population]>
+-Creates a [Manaline] improvement on a specific tile
+
+UI Manaline
+-Tile provides yield without assigned population
+-Great Improvement
+-Irremovable
+-Unpillagable
+-Does not need removal of [Forest], Does not need removal of [Jungle]
+-[+1 Culture] <starting from the [Classical era]>
+-[+1 Culture] <starting from the [Renaissance era]>
+-[+1 Culture] <starting from the [Modern era]>
+-[+1 Culture] <starting from the [Information era]>

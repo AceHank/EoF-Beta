@@ -1,0 +1,62 @@
+Lotal of The Psionian
+
+Start Bias: Mountain, Hill
+Victory: Science
+
+NA Stellar Origin
+-Starts with a [Derelict Vessel] in Capital
+-Land Melee units has 34% chance to apply [Disoriented] for 2 turns upon attacking an enemy.
+-Land Ranged units has 34% chance to withdraws before Melee 
+
+UB Floating Observatory
+-Replaces Observatory
+-[+75]% Science in this city vs [+50]% Science
+
+UU Nebula Knight
+-Replaces Longswordsman
+-STR +3 vs normal
+-Obsolete at [Rifling] vs [Gunpowder]
+-Promosi:
+ Emergency Recall: Activate to teleport to [Derelict Vessel] when at 50 HP or below. Only useable as first action.
+ Mind Spike: Damaging an enemy applies [Disoriented] for 2 turns. [Disoriented] unit has -1 Range if Ranged and will miss 50% of its attack if Melee.
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+UI Derelict Vessel
+-[+1] Science after expending first [Great Scientist]
+-[+1] Production after expending first [Great Engineer]
+-Adjacent enemy units ending their turn take [15] damage <after discovering [Dynamite]>
+-Unit in this tile can see over obstacle and gain +10 Sight <after discovering [Radio]>
+-After discovering [Nuclear Fission], you may activate [Derelict Vessel] by consuming 2 [Uranium] and 4 [Aluminum]
+
+UU The Ark
+-STR 75
+-RangedSTR 75
+-Range 2
+-Flying
+-UnitType: Airship
+-Gain 15 XP
+-Promotion tree
+ 
+ Conquer Planet -> Death from Above	-> Omniscanner
+				   Hangar Bay		-> ICBM Factory
+ 
+ Leave Planet	-> Restore Ark Booster
+				   Restore Ark Engine
+				   Restore Ark Stasis Chamber
+				   Restore Ark Cockpit
+				
+T1 Promotion 
+Conquer Planet: +25% Strength; Only available for non-Leave Planet																							
+Leave Planet: Gain 5 XP at turn end; Gain 10 XP upon discovering Technology and completing a Wonder; Only available for non-Conquer Planet	
+
+T2 Promotion
+Death from Above: +2 Move; +1 additional attack; Can move after attacking
+Hangar Bay: Can carry up to 6 Air units
+
+Restore Ark Booster: Consumes 1 [Aluminum]. SS Booster appears after/upon discovering Advanced Ballistics.
+Restore Ark ....   : Same as above for each SS part.
+
+T3 Promotion
+Omniscanner: +20 Sight; +1 Range; Can see and shoot over obstacle
+ICBM Factory: Can carry up to 1 Missile units; Free Guided Missile appears every 2 turns.
+

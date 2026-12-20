@@ -1,0 +1,18 @@
+Goldsnuffle of The Kobolds
+
+Start Bias: Mountain
+Victory: None
+
+NA Dig, Dig, Dig!
+-[-25]% tile improvement construction time <in [Hill] tiles>
+-[+2] Gold from any resource improved with Mine
+
+UI Lodepit
+-Same as Mine
+-[+1 Culture] <with [1] to [6] neighboring [Mountain] tiles> 
+-[+1 Culture] <with [1] to [6] neighboring [Lodepit] tiles>
+
+UU Kobold Taskamster
+-Replaces Swordsman
+-Iron not required
+-Promosi: Drill I

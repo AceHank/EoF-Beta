@@ -1,0 +1,58 @@
+Mordraugr of Thanatos Theocracy
+
+Start Bias: Tundra
+Victory: War/Science
+
+NA Most Profane Throne
+-Perform an Unholy Ritual once every Era, consuming Souls for powerful empire-wide effects
+-Gain 1 Soul upon defeating a non-Barbarian unit
+-Gain 5 Soul constructing each unique type of Faith building (once per building type per city) 					//Use stockpiled so it doesn't repeat when a building is sold & rebuild
+
+UB Black Citadel
+-Replaces Castle
+-Unlocked at Civil Service
+-[+2] Faith
+-Enemy units within 2-tile radius of this city suffer -5% Strength and -5 HP when healing, doubled if adjacent
+
+UU Dreadguard
+-Replaces Knight
+-Cost +20 vs normal
+-STR +1 vs normal
+-Promosi: 
+ Disturbing Presence: Units attacking this unit receive [Baned] for 1 turn.
+ Cover I
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+UA Unholy Ritual																				//All are events, triggered upon entering era
+-Forbidden Knowledge
+ [+25]% Science for 10 turns. Cost 20 Souls.
+ [+1] Science in all cities for every time you've chosen this
+-Thanatos' Oath
+ [+25]% Strength and [+1] Movement for 10 (+Thanatos' Oath count x 2) turns. Cost 20 Souls.
+ +2 turns of duration for every time you've chosen this
+-Enlightenment
+ Empire enters golden age. Cost 25 Souls.
+ +3 Golden Age points in all cities for every time you've chosen this
+-Ascension Rite
+ Gain a free Great Person. Cost 40 Souls.
+ +5% Great Person generation in all cities for every time you've chosen this
+-Soul Harvest
+ Gain Faith & Gold equal to 10 (+Soul Harvest count) times stockpiled Souls. Consumes all Souls.							//Gain 10 Faith/Gold for every 1 Soul, Instanly gain -1 Soul for every 1 Soul, urutan unique matters
+ [+5] Souls multiplier for the next Soul Harvest
+ 
+ SHELVED
+ Corrupting Rebuke: Enemy defeating this unit receives Corrupted for 3 turns. Corrupted units has its range set to 1 and -25% Strength
+ 
+ Civilopedia
+ 
+ UB 
+ Forged of obsidian and bone, these grim bastions channel death’s aura into unholy fortitude and relentless defense.
+ 
+ UU
+ These soulless enforcers of the Imperium’s will exude a psychic miasma of dread that weakens all who dare strike them.
+ 
+"cities": ["Mordheim", "Thanora", "Erevos", "Blackspire", "Necropolis Prime", "Gravemarch", "Soulforge", "Obsidian Reach", "Deathwatch", "Morvath", "Vespera", "Doomgate", "Tenebris", "Ravencrown", "Cryptveil"],
+"spyNames": ["Undertaker", "Reaper", "Whisper", "Pale Shade", "Soulstalker"],
+
+ 
+ 

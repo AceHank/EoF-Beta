@@ -1,0 +1,22 @@
+Vaath II of Magnar Empire
+
+Start Bias: None
+Victory: Domination
+
+NA Forced Levy
+-May purchase strongest Melee units with population once per city
+-[+2 Production, +2 Gold] [in annexed cities]
+
+UB Proving Ground
+-Replaces Colosseum
+-Free Worker appears
+
+UU Wrecker Maceman
+-Replaces Swordsman
+-Starts with extra 15 experience
+-Promosi: Besiege
+
+Color Magnar duelyst
+
+"cities": ["Drogon","Taygete","Grimrock","Haruspex","Hatena","Kujata","Makantor","Moloki","Rizen","Thulu","Isenmaar",
+			"Knosph","Squelor","Atabury","Golonac","Ototh"],

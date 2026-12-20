@@ -1,0 +1,24 @@
+Juris Neglectia of Justfolk
+
+NA Justice Against the Oppresor
+-[+100]% Yield and effectiveness of [Fortified Farm] for 5 turns upon entering a War (doesn't stack, update to latest), doubled if defensive war			//Provides xRes for 10 turns upon entering war, blablabla with xRes
+-Enemy Civilizations gain [-5]% Strength against our units for every 20 Military units they own
+-Starts with Liberty adopted
+
+UU Frontman
+-Replaces Swordsman
+-Skill:
+ Man-at-Arms: May build Fortified Farm, Road, and removes Forest/Jungle/Marsh
+-Promosi:
+ Unity in Misery: [+10]% Strength when adjacent to Wounded units;
+				  [+10]% Strength when Wounded
+
+UI Fortified Farm
+-Replaces Farm
+-[+25]% Defensive bonus
+-Ally units heal 5 HP when ending a turn in this tile
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Cities:Thulu,Isenmaar,Ototh,Tihnas,Tulihmek,Usimbar,Shur,Peromar,Sundavey,Yuruk,Ziruk,Sermith
+
+Spies:Dah,Dihmeth,Asmiz,Asai

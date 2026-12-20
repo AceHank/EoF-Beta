@@ -1,0 +1,32 @@
+Ibn al-Haya of Khassiya Dynasty
+
+Start bias: Desert, Oasis
+Victory: Science, Domination
+
+NA Timeless Legacy
+-Your first Golden Age lasts 3x longer																		
+-[+20]% Science during a Golden Age
+
+UB Abode of Wisdom
+-Replaces University	
+-[+1] Golden Age point for every specialist in this city (up to 10)												//Instantly gain [1] [Golden Age points] <upon turn end> <in cities with a [Abode of Wisdom]> <in cities with at least [1-10] [Specialists]>
+																												//If above doesn't work, use <for every> and City level resource instead
+UU Fahrazan
+-Replaces Knight
+-STR +1 vs normal
+-Can immediately move after bought
+-Ability:
+ Relentless: Turns into Dismounted Fahrazan upon defeated and may gain its Mount back in City Center for 500 Gold			//Only for Mounted units, after Armored its lost
+-Promotion:
+ Outmaneuver: +50% Flanking bonus if Mounted, Ignores ZOC if Dismounted
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+UU Dismounted Fahrazan
+-Stats ~Pikeman and ~Lancer (Scales with Tech)																				//Why Pikeman? Because weapon used is spear
+-[-15]% Strength
+-HP only 50																													//Take 50 damage
+-Promosi persist
+-Can transform back into Fahrazan/Cavalry for 500 Gold in City Center														//Modified by game speed, and for Cavalry, turns back into Cavalry instead
+
+"cities": ["Azharaq", "Dhamir", "Qassiya", "Tanmur", "Halimun", "Sufaya", "Zanqir", "Bahraja", "Jundari", "Kasradan", "Tahrun", "Lamayah", "Mirzala", "Qudrah", "Nasaraq"],
+"spyNames": ["Samir", "Khalid", "Zahra", "Nawfal", "Rami"]

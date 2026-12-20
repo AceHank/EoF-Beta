@@ -1,0 +1,25 @@
+Hyghmane of Leonin Kingdom
+
+Start Bias: Plains
+Victory: Cultural
+
+NA Unbroken Accord
+-Receive a free Social Policy upon completing a National Wonder
+
+UU Tyrian's Pride
+-Replaces Privateer
+-Promosi:
+ Boarding Party I
+ Chain Shot: Reduces Target Unit's movement by 3 for 2 turns. Cooldown: 5 turns.
+
+UU Vanguard
+-Replaces Knight
+-Consume 1 Iron and 1 Horse
+-Move 3 vs 4
+-STR +2 vs normal
+-Cost +20 vs normal
+-Lost ability: -33% str vs cities, no defensive terrain bonus
+-Promosi: 
+ Sturdy: Resist half of anti-cav bonus STR to mounted
+ Overwhelming Charge: Attack stuns non-Wounded Land units for 1 turn. Cooldown: 5 turns.							//[Target Unit] gains the [Stunned] status for [2] turn(s) <upon damaging a [{non-[Wounded]} {Land}] unit>
+ 

@@ -1,0 +1,22 @@
+Midas of Phyrgian Kingdom
+
+Start Bias: None
+Victory: Fleksibel
+
+NA Midas' Curse
+-[+50]% Yield from every [Luxury resource]
+-[+5]% Strength for every 1000 Gold in treasury (up to +15%)
+
+UB Jewelry Smith
+-Replaces Workshop
+-[+1 Gold] from Mine over Luxury resources in this city
+-[+1 Culture] from Gold Ore, Silver in this city
+
+UU Paragon
+-Replaces Swordsman
+-STR +2 vs normal
+-Promosi: 
+ Mountainborn: Double movement in Hill tile
+ Gordian Knot: Unit attacking this unit receives Binded for 2 turns, reducing their movement into 1.
+ 
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~

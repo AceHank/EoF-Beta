@@ -1,0 +1,18 @@
+Lord Kemm of Inquisitorial Illuminate
+
+Start Bias: None
+Victory: Domination
+
+NA Heresy Watch
+-[+34]% Religion natural Spread and Strength
+-May buy [{Military} {Land}] units with [Faith] for [2] times their normal Production cost
+
+UB Covenant Temple
+-Replaces Temple
+-[+2] Faith vs normal
+-Maintenance 0
+
+UU Templar
+-Replaces Swordsman
+-STR +3 vs normal
+-Promosi: Divine Right (Prevents spreading of religion to the city it is next to)

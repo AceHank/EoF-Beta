@@ -1,0 +1,18 @@
+Aellerin of High Elf Concordat
+
+Start Bias: None
+Victory: Fleksibel
+
+NA Wild Magic
+-Receive free Pantheon belief after completing a Policy Tree
+-[+2] Culture, [+1] Production for cities with more than 5 population
+
+UB Arcane Spire
+-Replaces Temple
+-[+1] Science for every 5 population in this city
+
+UU Zealot
+-Replaces Swordsman
+-STR +3 vs normal
+-Promosi: Zealotry (Earn 50% of damage done as Faith)
+

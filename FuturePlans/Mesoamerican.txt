@@ -1,0 +1,53 @@
+Tʼaan of Ekkimil Empire
+
+Start Bias: Jungle
+Victory: Scientific
+
+NA Heirs of the Dying Star
+-A [Herald] appears upon ending a Golden Age and upon losing a city
+-After ending a Golden Age, all units gain +1 Movement for 5 turns
+-The first time a Major Civilization declares war on you, a Great Scientist appears
+
+UB Floating Pyramid
+-Replaces Temple
+-Create a Patlani Witz improvement
+
+UU Balam Champion
+-Replaces Pikeman
+-STR +2 vs normal
+-Promosi:
+ Blood Rite: +5% Strength for every 15 HP missing from the enemy. 
+			 Earn [25]% of killed [all] unit's [Strength] as [Faith]
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+UU Herald
+-Inquisitor + Missionary uniques (but don't lose Religious STR inside foreign tile)									//Maksud e ndue ability ne both
+-[+2] Science, [+2] Faith when ending a turn adjacent to a Friendly or Allies City-States' city center
+
+UI Patlani Witz
+-Destroyed when Pillaged							
+-[+2] Gold
+-[+1] Science and Faith to adjacent Jungle tiles
+
+Color scheme
+"outerColor": [20, 30, 60],      // Deep Night Blue
+"innerColor": [120, 180, 140],   // Soft Jade Green
+
+"outerColor": [60, 20, 90],     // Deep Purple (night sky / mystic)
+"innerColor": [200, 220, 255],  // Pale Star Blue
+
+Cities list
+"cities": ["Ekʼbalamtuun", "Kʼinichnal", "Yaxkʼulha", "Tzʼikinhaab", "Saknikteʼ", "Chakmolha", "Itzamkʼan", "Bʼalamha", "Nojwitz", "Kʼuhulchan", "Ixmutal", "Ahaukin", "Tuunilnah", "Kʼabnal", "Uxlajchan"],
+
+Spies list
+"spyNames": ["Ajk'in","Chak Tok","Balam","Ikal","K'an Ek"],
+
+
+
+
+
+
+
+
+
+

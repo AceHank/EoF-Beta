@@ -1,0 +1,46 @@
+Viktor von Stahlburg of Teutonica Imperium
+
+Konsep: WWI era German Empire + anime Youjo Senki. Arcane-punk themed, good spy network.
+
+Start Bias: None
+Victory: Domination
+
+NA The Grand Strategem
+-All Military units gain the Magitek promotion
+-Gain Spy one era sooner and New spies start with [+1] level(s)														//Medieval
+-[+50]% effectiveness from Spy buildings in all cities
+
+//Scrapped
+-Enemy Civilizations gain only half the effectiveness of Spy buildings												//Using <if [buildingFilter] is constructed by anybody> & Global Unique shenanigans
+
+UU Magitek Landship
+-Replaces Landship
+-Unlocked at Railroads vs Combustion
+-May use 2 Coal instead of 1 Oil																					//2 version of units, Coal version or Oil version
+-Coal version only available in cities with Factory
+-Lost ability: No defensive terrain bonus
+-Ability:
+ Force Field: Activate to gain Ranged immunity for 2 turns. Cooldown: 12 turns.										//Includes City attack, if too op remove vs City OR change to 1 turn ??? Otak-atik CD ???
+-Promosi:
+ Magitek
+
+UU Shock Trooper
+-Replaces Infantry
+-Cost 325 vs 375
+-Ability:
+ Shocknade: Attack applies Shocked for 2 turn, Stunned for 1 turn instead if Armored/Construct units. Shocked units has its movement reduced by 1 and lose all Movement after attacking. Cooldown: 12 turns.
+-Promosi: 
+ Magitek
+ Armor Hunter: Can move after attacking vs Armored/Construct, +1 Movement after attacking Armored/Construct unit,				//Or just Ambush III ???
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+"outerColor": [45, 45, 45],
+"innerColor": [185, 0, 0],
+
+Magitek:
+"Reduces all damage taken by 3. Increased by 1 every new era", 
+"Earn [50]% of killed [{non-[Barbarian]} {Military}] unit's [Strength] as [Science]"								//If 50% too much, change to 25%
+
+ "cities": ["Stahlburg", "Dampfstadt", "Eisenholm", "Kriegshaven", "Blitzwerk", "Schraubenheim", "Himmelsrad", "Verschleierburg", "Geheimnisheim",
+			"Funkendorf", "Kraftwerkstadt", "Kupferheim", "Zahnradstadt", "Glaslicht", "Kolbenwald", "Sturmgard"],

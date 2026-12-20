@@ -1,0 +1,23 @@
+Zalash of Salamander Empire
+
+Start Bias: Desert
+Victory: None
+
+NA Death from Above
+-Free Sun Obelisk in all cities on Desert tiles
+-[+1] Food [+1] Faith in city center for each adjacent desert
+
+UB Everburning Temple
+-Replaces Temple
+-City Strength 5 vs 0
+-City Health 50 vs 0
+
+UU Scorcher
+-Replaces Crossbowman
+-Promosi: Scorcher ability ([+50]% Strength when fighting in Desert tiles)
+
+Color Outer Reddish Orange Inner White
+
+
+"cities": ["Ra'Bothnor","Ka'Tanab","Ata'Podossa","Pan'Kischa","Na'Valus","Bid'Tarakii","Shil'Tanask","Fal'Kaboss","Gal'Suposk","Ro'Essek","Nas'Simmir",
+			"Shi'Poltan","Ira'Monosk"],

@@ -1,0 +1,19 @@
+Goroth of Pyre Clan
+
+Start bias: None
+Victory: Domination
+
+NA Crimson Sky
+-[+1] Happiness from every military building in all cities
+-Starts with Honor adopted
+
+UB Demonic Portal
+-Replaces Heroic Epic
+-"[+50]% Production when constructing [{Military} {Land}] units [in this city]"
+-[+1] Movement and [+1] Sight for Military Land units during a golden age
+
+UU Lord of the Pit
+-Replaces Knight
+-STR 24 vs 20
+-Promosi: Decaying Aura (same as Intimidation)
+

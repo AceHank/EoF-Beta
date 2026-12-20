@@ -1,0 +1,18 @@
+Celeste of Holy Lunar Theocracy
+
+Start Bias: None
+Victory: Scientific
+
+NA Lunar's Revelation
+-Receive free Great Scientist when you first complete Aspect of the Moon in Capital
+-Receive free Great Prophet when you first complete a World Wonder in Capital
+
+UB Aspect of the Moon
+-Replaces Temple
+-[+1 Faith, +1 Science] from every specialist [in this city]
+
+UU Arbiter
+-Replaces Pikeman
+-Promosi: Elusive, Conqueror of Realm (+15% STR in foreign land), Divine Watch
+
+Color Lunari LOR

@@ -1,0 +1,18 @@
+Grimhorn of Tauren Clan
+
+Start Bias: Grassland
+Victory: Domination
+
+NA Bloodhoof's Nemesis
+-[+1] Gold, [+1] Faith from Farm in Grassland
+-[+3] XP gained from combat
+
+UB Rite of Strength
+-Replaces Shrine
+-All newly-trained [{Melee} {Land}] units [in this city] receive the [Strength] promotion
+-Promosi Strength: [+10]% STR when attacking
+
+UU Tauren Totemwielder
+-Replaces Longswordsman
+-STR +3 vs normal
+-Promosi: Medic II

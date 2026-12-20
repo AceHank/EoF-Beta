@@ -1,0 +1,20 @@
+Solaris of Sacred Sun Theocracy
+
+Start Bias: None
+Victory: Cultural
+
+NA Inward Perfection
+-Provides a [Shrine] in your first [4] cities for free
+-[100]% of excess happiness converted to [Culture] <during a Golden Age>
+
+UB Holy Tribunal
+-Replaces Courthouse
+-Remove can only be built in annexed cities
+-[+2] Faith
+-[+2] Happiness
+-Maintenance 0 vs 4
+
+UU Devotee
+-Replaces Swordsman
+-STR +2 vs normal
+-Promosi: Protector of Realm ("[+15]% <when fighting in [Friendly Land] tiles>")

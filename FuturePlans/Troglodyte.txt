@@ -1,0 +1,20 @@
+Khuldak of Troglodyte
+
+Start Bias: Mountain
+Victory: None
+
+NA We Withstand All
+-[+100]% Yield from every [Land] <in [Fort] tiles> <with [0] to [0] neighboring [Fort] tiles>
+-[+200]% Yield from every [Land] <in [Citadel] tiles>
+
+UB Cavernhold
+-Replaces Castle
+-Provides [2] [Iron]
+-[+1] Production for each adjacent Mountain
+
+UU Juggernaut
+-Replaces Longswordsman
+-Cost 130 vs 120
+-Consumes 2 Iron
+-STR +1 vs normal
+-Promosi: [Juggernaut] ability ([+34]% Strength <vs [Melee] units>), Great Generals I

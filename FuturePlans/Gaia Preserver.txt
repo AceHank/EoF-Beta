@@ -1,0 +1,26 @@
+Oakenfir of Nature's Keeper
+
+Start Bias: Forest
+Victory: Cultural
+
+NA Mother Tree Takes Root
+-[+15]% [Culture] [in all cities connected to capital]
+-Replaces Palace with Mother Tree
+
+UB Dryad's Hut
+-Replaces Garden
+-No need Fresh Water
+-Must be next to Forest
+-[+25]% Great People Generation in this city
+-[+2] Artist slot
+
+UU Treant Worker
+-Replaces Worker
+-Cost 55 vs 70
+-Ignores terrain cost <in [Forest] tiles>
+-Ignores terrain cost <in [Jungle] tiles>
+
+UB Mother Tree
+-Replaces Palace
+-[+1] Output vs normal
+-[+15]% Faith, Culture, Science in this city

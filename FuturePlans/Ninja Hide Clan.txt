@@ -1,0 +1,38 @@
+Hide Kageyoshi of Hide Clan
+
+Lore: Basic Ninja clan, nothing deep here.
+
+Start Bias: Mountain
+Victory: Fleksibel
+
+NA Veiled Network
+-Starts with [Shinobi] instead of [Warrior]
+-[+1] Sight
+-Military units can see over obstacles in Enemy territory
+-[+100]% spy effectiveness for 10 turns upon entering a war with Major Civ
+ --Backend--
+ [+100]% spy effectiveness [in all cities] <for [10] turns> <upon entering a war with [Major] Civilizations>					
+ [+100]% spy effectiveness [in enemy cities] <for [10] turns> <upon entering a war with [Major] Civilizations>							//Need this to include enemy cities
+
+UB Hidden Village
+-Replaces Barracks
+-All newly-trained [Military] units [in this city] receive the [Kizuna] promotion
+
+UU Shinobi
+-Replaces Scout
+-Invisibility																															//Tag
+-Skill:
+ Shadow Exit: Activate to gain Invisibility for 2 turn and may teleport 3-tiles away. Must be used as first action. Can only be used once.
+-Promosi:
+ Phantom Unit: May enter foreign tiles without open border. Invisible to non-adjacent units in non-Enemy territory. Gain double the bonus and limit of [Kizuna] starting from the renaissance era.
+ Kizuna: +1 Strength for every 2 Shinobi owned (up to +15).
+ 
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+"outerColor": [45, 45, 45],
+"innerColor": [0, 100, 90],
+
+
+
+
+

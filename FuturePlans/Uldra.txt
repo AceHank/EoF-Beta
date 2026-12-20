@@ -1,0 +1,19 @@
+Undwyck of Uldra
+
+Start Bias: Tundra
+Victory: Fleksibel
+
+NA Chilling Touch
+-[+1] Food, [+1] Production, [+1] Culture, [+1] Science from Snow tiles
+-[+1] Population for cities settled on Tundra tile
+
+UB Iceygloo
+-Replaces Aqueduct
+-[+1] Production from Tundra tile
+
+UU Frost Giant
+-Replaces nothing
+-Riset Trapping
+-STR 13
+-Move 2
+-[+25]% when fighting in Tundra and Snow tiles, Promosi: Snowmen

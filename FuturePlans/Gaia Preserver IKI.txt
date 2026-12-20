@@ -1,0 +1,22 @@
+Redleaf of Gaia Preserver
+
+NA Gaia's Gift
+-May build Land Improvement on Forest and Jungle tile without removing them
+-[+1] Culture from Improved Forest and Jungle tile
+
+UB Eco-Foundry
+-Replaces Forge
+-Doesn't require Iron
+-Maintenance 0
+-[+2] Production
+-"[+15]% Production when constructing [Spaceship part] units [in this city]"
+-"[+15]% Production when constructing [Land] units [in this city]"
+
+UU Grovetender
+-Replaces Pikemen
+-Promosi: Grovetender ability
+ Invisible to non-adjacent unit
+
+"cities": ["Redleaf's Retreat","Gravenwoods","Snakeroot","Greenstream","Timberland","Ashengrove","Forlondbranch","Wildwoods","Cloverforest","Overgrowth","Redleaf",
+			"Nightbush","Entanglingroot"],
+			

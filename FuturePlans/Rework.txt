@@ -1,0 +1,147 @@
+Argonautian: DONE
+Agathinus: Medic -> heal adj unit for 15 HP, Can Hurry Research -> Manufactory by consuming
+
+Basalt: DONE
+UB: +2 Faith from City Ruins
+
+Beastmen: DONE
++2 Happiness in annexed cities
+
+Celestials Being: DONE
+Volatile Core: Deal 40 damage to Melee unit killing this unit (UnitType)
+
+Centaur Tribe: DONE
+Mounted units Gain the Centaurian promotions: Negating 50% of Anti-cav damage for mounted units
+
+Deep Dweller: DONE
+50% defeated unit's STR as Faith and Science, Old God Monument: +1 Science, +1 Faith, +1 Culture
+
+Clockwerk Church: DONE
+Bio-regenerative Steel: Heal by 5 always +15% STR when defending, 
+Clockwerk Temple: +1 Faith, +3 Culture after Piety complete, +1 Faith, +3 Science Rationalism Complete
+
+Dragonborn Union: DONE -> NOT TESTED 
+UA from Military to Flight units and +20 influence
+UA: Remove STR from mountain, Sword/Gunpowder gains Flight promotion: "Flying", Double move from Mountain + can pass impassable + can see over obstacle, 
+UU: remove ignore terrain cost+impassable, UU gain another new promotion
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~PENDING~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~	Drow Village: 																															~~
+~~	Gain 25% current era's Tech cost as Science upon founding a city within 2 tile of Enemy Land											~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+Drow:
+UA: Vengeful: Defeating unit with Vengeful will give Vengeance Target promotion. +25% STR vs Vengeance Target units
+
+Dwarven Kingdom: DONE
+UB: remove +1 Science from Mine && Prod bonus && remove Mountain requirement
+
+Elven Kingdom: DONE
+UB: Ancestor Tree: +1 Faith & Culture, +1 Faith & Culture in Capital for every AT you own
+
+Fanrong Republic: DONE
+Culture UA remove, gain 3 Porcelain upon constructing National Treasury, 
+UB Sea Trade Hub: Replaces Harbor: No need Coast, [+1] Culture from Luxury Resource in this city
+
+Gaia Preserver: DONE
+UU: Invisible to others 25% chance, in Forest/Jungle 50% into promotion, Woodsman to uniques
+
+Gnoll Warband: DONE
+Change UA: Enter 4-turn GA upon conquering a city
+UB: +1 Gold, +1 Culture during GA, +1 Gold, +1 Culture during war
+UU: Fervor: +25% Str during GA
+
+Gnome Alliance: DONE
+Inventor's Assembly doesn't need Workshop in all cities
+
+Harpies Tribe: DONE -> NOT TESTED 
+UA: Gain the Flight Promotion (same as Dragonborn), remove +1 Prod UA, 
+Mountain Settlement: +1 Culture for each adjacen improvement
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~PENDING~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~	Hellbourne: 																															~~
+~~	UU: Enemy units ending their turn adjacent to Azaniroth take 20 damage, revived 400 Faith, buff str scale maybe?						~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+Inquisitorial Illuminate: DONE
+UU: remove religion to 1, can spread religion, takes your religion
+
+Lyrian Kingdom: DONE
+Paladin: Healer: Heal for 5 always, gain access to Healer II
+
+Magnar Empire: DONE
+UB: +2 Culture, Cost +25
+
+Merfolk Council: DONE -> NOT TESTED 
+Workboats can build Floating City once without consuming, 
+UA: change faith from Atoll->Enable Embarkation for Land units + Enables all units to enter ocean tiles after Compass
+
+Nature's Keeper: DONE
+UA: Reveal up to [All] [Forest & Jungle] within a [10] tile radius <upon founding a city>, +1 GAP for cities adj to Forest, +1 GSP if Jungle instead, remove connection bonus and Forest bonus
+UB: Must have an owned Forest in this city
+
+Necrontia: DONE
+UA: Free units upon conquering cities OR +50% Production to Courthouse
+UU: Capture into promotion, 75% -> 50%
+
+Nerubian: DONE
+UB: Flat +2 Production, Cost 130
+
+Orc: DONE 
+UA: +Prod only with Barracks, Prod && Flank to 15%, all melee units can build UI, 
+UU: remove build fort and UI, -4 STR, add +20% when attacking and -10% defend to promotion, 
+UI: Mini-citadel and can be built in foreign
+
+Pyre Clan: DONE
+UB: Only need Barracks in target city 
+UA: Free Honor -> Free 2 Pitlord upon completing first Policy tree
+
+Salamander Empire: DONE
+UA: Sun Obelisk no Desert requirement, 
+UU: Scorcher ability: 25% Desert, 25% Friendly land
+
+Shinso: DONE -> NOT TESTED
+UA: Same as Fantasia, 5 Pillars and reduce cost, Prosperity when all complete
+
+Tauren Clan: DONE -> NOT TESTED 
+Same as Lyrian (Healer changes)
+
+Amazons: DONE
+UA: Next to -> within 2 tiles of Jungle
+
+The Chronicler: DONE
+Desert requirement -> Desert within 2 tiles after Writing
+
+The Titans: DONE
+UA: 33% to 40%
+
+Wizard Council: DONE
+UU: Warlock -> Sorcerer, Besiege -> Mana Shield + Dome of Protection
+Mana Shield: Negate first ranged damage when 100 HP
+Dome of Protection: +15% when defend vs ranged adjacent to UU
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~PENDING~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~	Troglodyte: 																															~~
+~~	Start Bias: None																														~~
+~~	UB: Change into -> +1 Prod from Iron, Coal, Alumunium, Uranium																			~~
+~~	UU: Juggernaut ability -> Spiked Carapace: Deals 10 damage to Melee units attacking this unit											~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+Troll: DONE
+UA: Receive a free Melee footman units upon discovering the technology that unlocks them
+UB: +2 Prod -> +1 Prod
+
+Uldra: DONE
+On Tundra/Snow -> within 2 tiles
+UU: No need Iron
+
+Vigilo Order: DONE
+UA: Buff Science gain
+UB: +3 specialist -> +2 but +5 GSP, 
+Potionist: Healer I, Healer II

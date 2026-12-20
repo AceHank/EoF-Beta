@@ -1,0 +1,21 @@
+Malachai of Mortis Cabal
+
+Start Bias: None
+Victory: Domination
+
+NA Awaken, My Master!
+-Gain a free Overlord unit upon defeating 15 non-Barbarian Land units
+
+UB Silent Mausoleum
+-Replaces 
+-
+
+UU Lamenter
+-Replaces 
+-
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+UU Overlord
+-May summon an Undead up to 3 times																				//Once each turn, Undead = Strongest available melee infantry, but with Undead promotion: -30% STR
+-After summoning 3 Skeleton Warrior, may summon a Death Knight													//Once each turn
+-

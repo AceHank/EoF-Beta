@@ -1,0 +1,21 @@
+Anub'arak of Nerubian Kingdom
+
+Start Bias: Tundra
+Victory: Domination
+
+NA Azjol-Nerub
+-[+25]% Production when constructing Ranged units
+-[+10]% Strength for Ranged units
+
+UB Ziggurat Fortress
+-Replaces Castle
+-[+1] Science from Tundra tile in this city
+
+UU Nerubian Weaver
+-Replaces Archer
+-Cost 46 vs 40
+-STR 8 vs 5
+-Ranged STR 8 vs 7
+-Promosi: Accuracy I, Barrage I
+
+Color Dwargon diwalik

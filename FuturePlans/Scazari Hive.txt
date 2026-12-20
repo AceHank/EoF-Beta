@@ -1,0 +1,20 @@
+Silithar of Scazari Hive
+
+Start Bias: None
+Victory: None
+
+NA We Are Billions
+-[+2 Production, +1 Happiness] [in all cities]
+-[+5]% Culture from Food buildings
+
+UB Spawning Pool
+-Replaces Barracks
+-[+2] Spawner Drone specialist
+ Spawner Drone: [+2] Food, [+1] Culture
+
+UU Motaari
+-Replaces Pikemen
+-STR +2 vs normal
+-Promosi: Motaari ability
+ +25% str when defending, +10 hp when healing
+ 

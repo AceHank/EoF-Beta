@@ -1,0 +1,21 @@
+Eleanor of The Wizard Council
+
+Start Bias: None
+Victory: Scientific
+
+NA Peacemaker Project
+-Free Peacemaker Spell in capital every era (same as Fury)
+-[+1] Science from every Shrine and Temple
+
+UB Magic Sanctuary
+-Unique
+-Research Theology
+-[+2] Faith
+-[+2] Science
+-Require Temple and Library
+-Maintenance 2
+
+UU Warlock
+-Replaces Crossbowman
+-Ranged STR +2 vs normal
+-Promosi: Besiege

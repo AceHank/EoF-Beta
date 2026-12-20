@@ -1,0 +1,82 @@
+[
+	//Civilization 1
+	{
+		"name": "Civilization 1",
+		"leaderName": "Leader 1",
+		"adjective": ["Adjc 1"],
+		"startBias": ["Fill it with Terran"],
+		"preferredVictoryType":"VictoryType",																//Scientific, Cultural, Domination
+		
+		//Start of fluff things
+		"startIntroPart1": ".",																				//Change . into anything (or not, it's not crucial)
+		"startIntroPart2": ".",
+
+		"declaringWar": ".",
+		"attacked": ".",
+		"defeated": ".",
+		"introduction": ".",
+
+		"neutralHello": ".",
+		"neutralLetsHearIt": ".",
+		"neutralNo": ".",
+		"neutralYes": ".",
+
+		"hateHello": ".",
+		"hateLetsHearIt": ".",
+		"hateNo": ".",
+		"hateYes": ".",
+		
+		"afterPeace": ".",
+		"tradeRequest": ".",
+		//End of fluff things
+		
+		"outerColor": [0, 0, 0],																			//Change into your desired color
+		"innerColor": [0,0,0],																				
+		"favoredReligion": ".",																				//Change into religion name, or just comment it out using //
+		"uniqueName": ".",																					//Change . into any name
+		"uniques": ["Changes it to something", "Changes it to something", "etc"],							//If you want to add more, make sure to follow the rules ("x", "y", "z", "and so on")
+		"cities": ["City 1", "City 2", "City 3", "etc"],
+    },
+	 
+	//Civilization 2
+	{
+		"name": "Civilization 2",
+		"leaderName": "Leader 2",
+		"adjective": ["Adjc 2"],
+		"startBias": ["Fill it with Terran"],
+		"preferredVictoryType":"VictoryType",																
+		
+		//Start of fluff things
+		"startIntroPart1": ".",																				
+		"startIntroPart2": ".",
+
+		"declaringWar": ".",
+		"attacked": ".",
+		"defeated": ".",
+		"introduction": ".",
+
+		"neutralHello": ".",
+		"neutralLetsHearIt": ".",
+		"neutralNo": ".",
+		"neutralYes": ".",
+
+		"hateHello": ".",
+		"hateLetsHearIt": ".",
+		"hateNo": ".",
+		"hateYes": ".",
+		
+		"afterPeace": ".",
+		"tradeRequest": ".",
+		//End of fluff things
+		
+		"outerColor": [0, 0, 0],																			
+		"innerColor": [0,0,0],																				
+		"favoredReligion": ".",																				
+		"uniqueName": ".",																					
+		"uniques": ["Changes it to something", "Changes it to something", "etc"],							
+		"cities": ["City 1", "City 2", "City 3", "etc"],
+    },
+	
+	
+	//And so on and so forth, as long as it's inside this ] bracket below
+]
