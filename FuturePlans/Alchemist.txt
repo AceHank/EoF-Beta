@@ -1,0 +1,18 @@
+Lavrence of Vigilo Order
+
+Start Bias: None
+Victory: Science
+
+NA Lavrence's Opus
+-Receive free Great Engineer after discovering Chemistry
+-[+50] Gold and [+25] Science whenever a Great Person is expended
+
+UB Alchemical Society
+-Replaces University
+-Specialist: 3
+ Alchemist ~ [+6] GPP Scientist, [+3] Science
+
+UU Potionist
+-Research Guilds
+-Civilian
+-Promosi: Medic I, Medic II

@@ -1,0 +1,43 @@
+Keish Lightbringer of Aellenari Empire
+
+Lore: inspired by Unseen Society from SOC
+	Jaman dahulu ada kerajaan sangat maju dan makmur yg namun hancur, menjadi legenda turun temurun, dan terbukti, karena banyak ruins dengan teknologi magic yg sangat maju, relic, text/scroll/prasasti, dsb nya.
+Unseen Society berusahan mengembalikan masa kejayaan kerajan tsb, ternyata, bisa maju karena seseorang ratu pada zaman tsb, dan ratu tsb menciptakan Plan B, jika kerajaan dia runtuh dan dia mati
+Yaitu, semua pengikutnya yg loyal di ikat dg sumpah, yg dimana dalam kematian pun mereka harus mentaati nya, ratu tsb kemudian mati karena para Faey yg menyadari ambisi dia yg terlalu tinggi dan di segel jiwa nya.
+Mengapa di segel? Karena sangat kuat tidak bisa dibunuh secara normal, namun Unseen Society melawan Faey untuk membangkitkan Ratu tsb kembali, dan dibantu dengan semua Undead yg bangkit karena terikat sumpah.
+	Btw walau tentu saja Necromancy, undead, dsb nya terkesan Dark, bagi civ ini merupakan suatu tujuan yg noble. Mereka sama sekali tidak menganggap hal ini tabu, namun dianggap sbg kemajuan teknologi magic demi mengembalikan 
+masa keemasan. Selain itu, juga karena yg mereka bangkitkan hanyalah mereka yg terikat dengan sumpah, jadi dg persetujuan mereka jauh di zaman kuno, i.e. ethical necromancy
+
+Start Bias: None
+Victory: Science/Domination
+
+NA Together for Her
+-Gain 1 Golden Age Point upon discovering Ancient era technology, increased by 1 per subsequent era	the technology belongs to					//1 for Ancient tech, 2 for Classical, 3 for Medieval, etc
+-25% chance for Land units to be spawned as [Undead]
+-For every 10 Undead lost, a free strongest available Melee footman unit spawns as Undead
+
+UB Aellenarian Sanctum
+-Replaces University
+-Gain 10% of 'Together for Her' Undead requirement upon entering Golden Age																		//Dadi yen 10 kota ndue Sanctum, entuk 1 unit upon GA
+-Convert Scientist specialist into Aellenarian Scholars																							//+2 Scholars instead of Scientist
+-Aellenarian Scholars:
+ Same as Scientist but, [+2] Science & -100% Unhappiness from them																				//Why? Because they are pursuing a noble cause consentually, so happy to serve
+
+UU Oathbound
+-Replaces Swordsman
+-STR +3 vs normal																													
+-Ability:
+ Restless: Attack applies Fatigued for 2 turns. Fatigued unit has -10 HP when healing and cannot attack & move in the same turn.				//Reason: Mergo Undead, raiso kesel, bakal menang yen perang berkelanjutan
+ *Restless: Defeating unit reduces their stockpiled Golden Age Point by 1, increased by 1 per era the unit belongs to 							//Reason: Same as above, but on much larger scale (as in war weariness)
+-Promosi:
+ Undead: Ignores penalty from terrains and HP lost																									
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+UU Undead Footman
+-Varian dari Warrior hingga Mechanized Infantry, same as normal Sword/Gunpowder but with Undead promotion										//Same concept as EoF Mages Shape Golem & Faey Shape Golem
+
+"cities": ["Merkoth", "Tsabrabek","Yukasim","Lilytye","Afiq","Abytia","Zamata","Atharta","Eshmounbek","Maleka","Baionbek","Tipata",
+			"Qartha","Irqata"],
+
+Inner: [75, 0, 130]
+Outer: [255, 223, 0]

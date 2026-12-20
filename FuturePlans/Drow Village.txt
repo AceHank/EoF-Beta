@@ -1,0 +1,18 @@
+Fasthur of Drow Village
+
+Start Bias: Desert
+Victory: Domination
+
+NA Revenge of the Fallen
+-[+1] Food, [+1] Production for Desert tile adjacent to City Center
+-All Land Military units gain the Vengeful Promotion (+100% STR when below 15 HP)
+
+UU Bladedancer
+-Replaces Swordsman
+-STR +3 vs normal
+-[+66]% chance to withdraw melee, Promosi: Elusive
+
+UB Training Ground
+-Replaces Barrack
+-Cost +10 vs normal
+-XP +10 vs normal

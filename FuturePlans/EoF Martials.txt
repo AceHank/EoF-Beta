@@ -1,0 +1,102 @@
+Martials in EOF
+
+	• Martial Schools
+	  Simple straightforward upgrades, I -> II -> III
+	  Always one Passive and one Active.
+	  Gain one new ability when combined with other lower tier Martial school, for example: 
+	  -Huntsmanship III and Roguery II will give Deadly Ambush (Deal 40 damage when attacking from Invisibility)
+	  -Battlemaster II and Roguery I will give Disarming Strike (same as EoF)
+	  -Roguery III and Battlemaster II will give Overpower (Deal 30 extra damage and Apply Stunned to enemy above 75 HP)
+	  
+	  T1 Martial
+	  -Battlemaster I
+	   Punisher: Passive. Deal 7 damage to attacker when defending.
+	   *Breaking Charge: Passive. Apply Broken (No defensive terrain bonus, Can only heal by pillaging, Unable to Pillage) for 2 turn. Cooldown: 8 turns.
+	   *Riposte: Passive. Next Melee unit attacking this unit receives 20 damage. Cooldown: 10 turns.
+	   Adrenaline Surge: Gain +1 Movement and 1 additional attack for this turn, but can't attack next turn. Cooldown: 10 turns.
+	  -Roguery I
+	   Venom Coating: Passive. Apply Poisoned for 5 turns.				//Mirip Bleeding but 5 damage only
+	   *Disarming Strike: Passive. Apply Disarmed for 1 turn. Cooldown: 10 turns.											//Same as EoF's Amazonnes Chainmaster
+	   Throw Dust: Apply Blinded for 2 turns. Cooldown: 10 turns.
+	  -Huntsmanship I
+	   Prepared Shot: Passive. Deal 15 extra damage. Must be outside of battle in the last 3 turns.							
+	   *Snipe: Passive. Gain +1 Range. Cooldown: 5 turns.																	//Active or Passive version for Snipe
+	   Snipe: Gain +1 Range for this turn. Cooldown: 5 turns.
+	   *Sky Shot: Deal 15 extra damage and can attack over obstacles. Cooldown: 8 turns. Cost: 1 Move.
+	  -Siegecraft I
+	   Extra Padding: Passive. +20% Strength when defending vs cities
+	   
+	   
+	  T2 Martial
+	  -Battlemaster II
+	   Vitality Rush: Passive. Heals 50 HP upon reaching 25 HP or less. One time only.
+	   Taunt: Apply Taunted for 2 turns and gain +25% Strength when defending vs Taunted units. Cooldown: 8 turns. 															//Taunted: Can only attack Taunting unit
+	  
+	  Combined:
+	    Roguery I: 
+		
+	  -Roguery II
+	   Backstab: Passive. +50% Flank Attack bonus.
+	   *Evasive Maneuver: Passive. Evade the next Ranged attack. Cooldown: 8 turns.											//Mirip Deflect is Easier than mirip Frost Armour
+	   Cloak and Dagger: Gain Invisibility. Deal 20 extra damage upon attacking from Invisibility. Status is lost upon dealing damage. Duration: 3 turns. Cooldown: 14 turns.
+	   *Rupture Tendon: Apply Ruptured (Takes 10 damage upon attacking or upon defending) for 2 turns. Cooldown: 12 turns. Cost: 1 Move.
+	   
+	   Combined:
+	    Battlemaster I: 
+		Huntsmanship I: 
+		
+	  -Huntsmanship II
+	   
+	   *Double Tap: Passive. Gain +1 additional attack. Cooldown: 10 turns.													//If Double Tap, then no Multishot (T3 Hunts)
+	   *Double Tap: Passive. Gain +1 additional attack, but at 75% Strength.												//No CD version, ketokke elek, mergo kalkulasi Strength ≠ damage
+	   Crippling Shot: Deal 25 extra damage and Apply Crippled for 2 turns. Cooldown: 12 turns. Cost: 1 Move.			//Crippled: Set Movement to 1
+	   *Hit and Run: Gain +1 Movement and can move after attacking for 2 turns. Cooldown: 10 turns.							//Might also wants Ignores ZOC/terrain cost?
+	   
+	   Combined:
+	    Roguery I: 
+		
+	  -Siegecraft II
+	   Quick Deployment: Passive. This Unit doesn't need to set up for ranged attack.
+	   Grapeshot: Gain +100% Strength vs Land units for this turn. Cooldown: 12 turns. Cost: 1 Move.
+	   
+	  T3 Martial
+	  -Battlemaster III
+	   Avatar of Battle: Passive. 
+						 Flank Immune, No wounded damage penalty
+						 +15% Strength when below 75 HP,
+						 Debuff Immune when below 50 HP, 
+						 Heals 10 HP upon receiving damage when below 25 HP
+	   Onslaught: Gain unlimited attack against one unit for this turn. Can't attack any other units for this turn. Cooldown: 16 turns.
+	   *Menacing Attack: Deal 20 extra damage and apply Demoralized (-15% Strength for units within 2 tiles) for 2 turns.
+	   
+	   Combined:
+	    Roguery II: 
+		
+	  -Roguery III
+	   One with Shadow: Passive. Gain Invisibility when standing still.
+	   *One with Shadow: Passive. Invisible to non-adjacent units.
+	   *Coup de Grace: Passive. Instantly kills enemy below 25 HP.
+	   Incapacitate: Deal 20 extra damage and Apply Disarmed, Blinded, and Crippled for 2 turns. Cooldown: 16 turns.
+	   
+	   Combined:
+	    Battlemaster II: 
+		Huntsmanship II: 
+		
+	  -Huntsmanship III
+	   *Multishot: Passive. Gain +2 additional attack at 80% Strength and can't target the same unit.
+	   *Executioner: Passive. Gain +25% Strength and +1 additional attack upon defeating a unit.												//Same as EoF's Dragon Knight
+	   Assasinate: Gain +1 Range and Deal 40 extra damage. Cooldown: 16 turns. Cost: 1 Move.
+	   *Arrow Storm: Gain +4 additional attack but can't target same unit. Cooldown: 14 turns.
+	   
+	   Combined:
+	    Roguery II:
+		
+	  -Siegecraft III
+	   Ballistic Expertise: Passive. Can attack over obstacles.
+	   
+	  
+	
+	
+	
+	  Abilities Dump: List below is for maybe useful abilities
+	  -Taunt!: Attack Apply Taunted (Can only attack Taunting unit) for 1 turns.															//also Apply 'Taunting' to self

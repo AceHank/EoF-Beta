@@ -1,0 +1,67 @@
+Menedaius of Argonautian States
+
+Lore: bila Ancient Greece bersatu, mekanik terinspirasi Colombia Civ VI
+Bangsa yang sangat menyakini bahwa mereka adalah keturunan dewa (demigod), dan selalu memunculkan orang-orang hebat dan heroic sepanjang masa yg mungkin disebabkan krn paham Meritocracy mereka.
+Namun walau begitu, mereka tidak merendahkan bangsa lain dan justru malah merasa tanggung jawab mereka sebagai ras superior untuk membawa peradaban lain menjadi lebih maju dan makmur.
+Memiliki tradisi militer seperti Sparta, dimana kelas Petarung itu ditinggikan. Mereka menganggap perang sebagai suatu kehormatan.
+
+Victory Type:
+Domination
+
+Keunggulan:
+Perang, Great Person, moderat Culture
+
+NA Heroic Tales
+-Can't gain normal Great General (-100% Great General generation), but receive free Heroic General every Era starting from Classical Era in Capital
+
+UU Peltast
+-Replaces Spearmen
+-Upgrades to Pikemen
+-Research Bronze Working
+-STR 11 vs 11
+-Ranged STR 11 vs 0
+-Range 1 vs 0
+-[+50%] STR vs Mounted
+-Promosi: Agoge (15% STR when adj Military, 50% killed unit STR as Culture)
+
+UU Sarissa Hippeus
+-Replaces Horseman
+-Upgrades to Knight
+-STR 14 vs 12
+-Promosi: Agoge, Impetus
+
+Daftar Heroic General
+All Heroic Generals have traits:
+-Great Person
+-Can construct Citadel
+-Promosi: Agoge, Heroic General (Great General Aura)
+-No Civilopedia
+
+Achilles (Classical) 1st			| Agathinus (Renaissance) 3rd			 | Theopompus (Modern) 5th											| Isagoras (Information) 7th
+-UnitType Sword						| -Civilian								 | -UnitType Gunpowder												| -UnitType Ranged Gunpowder
+-Upgrades to Longswordsman			| -Promosi: Medic, Medic II				 | -Upgrades to Infantry											| -STR 90
+-STR 16								| -Can construct Academy				 | -STR 60															| -Ranged STR 90
+-Promosi: Bloodbath					| -Hurry Research						 | -Promosi: Blitz, Ignore ZOC										| -Range 2
+-Can Start 8 turn Golden Age		| -Uncaptureable						 | -Can construct Landmark											| -Promosi: Logistics
+-Gain 250 Gold by consuming			|										 | -Can Start 8 turn Golden Age										| -Move 2
+									|										 |																	| -Free Great Person by consuming
+									|										 |																	| 
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Orion (Medieval) 2nd				| Daedalus (Industrial) 4th				 | Castor & Pollux (Atomic) 6th {Kembar, jadi 2 Great Person}
+-UnitType Archery					| -UnitType Mounted						 | -Civilian
+-Upgrades to Gatling Gun			| -Upgrades to Landship					 | -Castor: Free Tech by consuming
+-Move 2								| -Move 4								 | -Pollux: Free Social Policy by consuming
+-STR 16								| -STR 38								 |
+-Ranged STR 20						| -Promosi: Intimidation				 |
+-Range 2							| -Can speed construction				 |
+-Promosi: Accuracy I, Barrage I		| -Can construct Basilikoi Paides		 |
+-Can move after attacking			| 										 |
+-Can construct Orion's Monument		|										 |
+-Gain 100 Culture by consuming
+
+Orion's Monument					  Basilikoi Paides
+-[+2] Culture					 	  -[+3] Production
+-[+2] Faith							  -[+3] Science
+-[+2] Gold							  
+
+

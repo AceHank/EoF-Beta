@@ -1,0 +1,56 @@
+Gu Yunxu of Cloud Sword Sect
+
+Start Bias: Mountain
+Victory: Faith/Culture/Domination
+
+NA Path of the Immortal Sword
+-May buy [Pagoda] buildings with [Faith] [in all cities] <after discovering [Philosophy]>
+-Land units heals 34 HP and gain [Debuff Immune] for 1 turn upon reaching 34 HP or less, once per unit
+
+UB Meditation Terrace
+-Replaces Garden
+-Does not need Fresh Water
+-[+2] Faith
+-[+25]% Great Person generation when adjacent to Mountain
+
+UU Flying Sword Adept
+-Replaces Swordsman
+-STR +2 vs normal
+-Promosi: 
+ Sword Flight: Activate to gain [Flying] for 1 turn. Cooldown: 5 turns.
+ Sword Control: [Flying Sword] appears upon attacking an enemy. Cooldown: 3 turns.
+ 
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+UU Flying Sword
+-Type Sword
+-STR scales with strongest available Sword/Gunpowder-type unit
+-Self-destructs when attacking and upon turn end
+
+
+
+
+T4 Promotion list
+-Scout: Medic II
+-Sword/Gunpowder: Blitz, March, Formation II
+-Mounted/Armored: 
+-Water
+-Archery/Ranged Gunpowder:
+
+Alternative concept
+
+UB Meditation Terrace
+-Replaces Garden
+-[+1] Faith
+-Can also be built next to Mountain
+-[+100]% Yield from Religious buildings in this city
+
+UB Meditation Terrace
+-Replaces Garden
+-Can also be built next to Mountain
+-[+100]% effectiveness from Religious buildings in this city
+
+UB Meditation Terrace
+-Replaces Garden
+-[+1] Faith
+-[+100]% effectiveness from Religious buildings in this city
+

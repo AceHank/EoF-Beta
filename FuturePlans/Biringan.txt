@@ -1,0 +1,27 @@
+Carolina of The Enkantos
+
+Start Bias: Coastal
+Victory: Scientific
+
+NA The Enchanted Ones
+-Gain Science upon constructing Happiness building in all cities (25% Production cost)
+ Gain [amount] [Science] <upon constructing [buildingFilter] [in all cities]>
+-[+1] Population in a random city upon entering new era
+
+UB Dreamweaver Theatre
+-Replaces Theatre
+-[+1] Culture
+-[+1] Science from every Water resource
+
+UU Illusionist
+-Replaces Musketman
+-Promosi: Afterimage
+ 
+UU Illusion
+-Same as Illusionist but [-99% STR when defending] && Unbuildable
+
+Afterimage: Heal this unit by [25] HP <upon losing at least [20] HP in a single attack> <with [25]% chance> 
+			Gain a free Illusion <upon losing at least [20] HP in a single attack> <with [25]% chance>
+
+"cities": ["Biringan","Catbalogan","Tarangnan","Motiong","Pinabacdao","Jiabong","Basey","Marabut","Matuguinao","Villareal","Daram",
+	"Laoang","Pagsanghan"],

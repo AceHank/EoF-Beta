@@ -1,0 +1,69 @@
+Ylaga of Bakunawa's Chosen
+
+Lore:
+Bakunawa was a deity that is punished for her greed then she became a mere beast swallowing the Moon. Her essences scattered and are sealed around the world.... Or so they said.
+The loyal worshipper of Bakunawa strongly believe this isn't the case. The benevolent Bakunawa couldn't have been blinded by greed for power. 
+They believe Bakunawa is wrongly accused and wrongly punished. And so they set forth to find all the missing Essence of Bakunawa spread accross the land.
+These cultist managed to channel Bakunawa's power to gain control of the scattered mythical beast of the land as army to help fulfil their purpose.
+They aim to offer her Essence back so she can regain her power and so take it back to those who dare to unjustly punish her!
+
+Ylaga of Bakunawa's Chosen
+
+Start Bias: Coast
+
+UA The Untimely Return
+-Land units retrieve 1 Divine Essence upon entering tile next to a Natural Wonder
+ Each Divine Essence retrieved provides +2 Faith and different empire-wide effect
+-Starts with up to 2 Natural Wonders revealed
+
+UU Naga
+-Replaces Pikeman
+-Ability:
+ Mind Spike: Attack apply [Disoriented] for 2 turns. [Disoriented] unit has -1 Range and will miss 50% of its Melee attack.
+-Promotion:
+ Water Creature
+ Boarding Party I
+ 
+UU Aswang
+-Replaces Musketman
+-Cost +20 vs normal
+-STR +1 vs normal
+-Ability:
+ Vampiric: Attack deals 10 extra damage and heals 10 HP. Cooldown: 5 turns.
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Divine Essences
+
+Great Barrier Reef
+-[+5]% Growth in all cities, [+1] Science from every Ocean
+Old Faithful
+-[-25]% Unhappiness from every Specialist
+El Dorado
+-[+1] Culture per 5 population in all cities
+Fountain of Youth
+-All units heals 5 HP at turn end
+Grand Mesa
+-Great Engineer gained +25% faster
+Mount Fuji
+-[+4] Happiness
+Krakatoa
+-[+15]% Science in all cities
+Rock of Gibraltar
+-[+10]% Strength when defending
+Cerro de Potosi
+-Provides 1 Silver
+Barringer Crater
+-All units attack deal 5 extra damage
+Mount Kailash
+-Gain a Pantheon belief
+Mount Sinai
+-[+25]% Natural religion spread [in all cities] if you found religion
+-[+4] Faith if you didn't find religion
+Sri Pada
+-[+6] Golden Age point per turn
+Uluru
+-[+1] Movement in Desert and No defensive terrain penalty
+
+
+
+

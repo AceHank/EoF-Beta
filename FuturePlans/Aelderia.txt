@@ -1,0 +1,36 @@
+Kaelle of Voydian Kingdom
+
+Start Bias: None
+Victory: None
+
+NA Into the Unknown
+-Empire enters a Golden Age upon entering a new era, but lasts 50% shorter
+-Gain access to unique project, Breach the Veil during Golden Age
+ After it's finished, 
+
+UB Manumem
+-Replaces Monument
+-[+1] Science
+-
+
+UU Vorg Rider
+-Replaces Chariot Archer
+-Horse not required
+-Ranged STR 12
+-Lost ability: "No defensive terrain bonus", "Rough terrain penalty"
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+NW Breach the Veil
+-Only avaialble <during a Golden Age> <in cities with a [Palace]>
+-Gain Tear in the Veil in capital
+-Cost 750
+
+NW Tear in the Veil
+-Golden Age lasts 50% longer
+-Gain Science upon adopting each policy
+-Gain Culture upon discovering each tech
+
+"cities": ["Tsabrabek","Yukasim","Lilytye","Afiq","Abytia","Zamata","Atharta","Eshmounbek","Maleka","Baionbek","Tipata",
+			"Qartha","Irqata"],
+			

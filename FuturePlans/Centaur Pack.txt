@@ -1,0 +1,19 @@
+Bloodhoof of Centaur Tribes
+
+Start Bias: Plains
+Victory: None
+
+NA Running with the Pack
+-[+1] Movement for Land units
+
+UB Posha
+-Replaces Stable
+-[+1] Food from every Plains in this city
+
+UU Centaur Warchief
+-Replaces Horseman
+-Horse not required
+-STR +2 vs normal
+-Lost ability: -33% str vs cities
+-Promosi:
+ Charge

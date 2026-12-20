@@ -1,0 +1,23 @@
+Thaldor Goldvein of Gold Dwarven Collective
+
+Start Bias: Hill
+Victory: Culture/Diplomacy
+
+NA Gilded Vault of Balgrim
+-May buy [National Wonder] buildings with [Gold] for [5] times their normal Production cost, bypassing its building requirements
+-[+3] Culture from every [Customs house]
+-[-5]% Unhappiness in cities with [Wine]
+
+UU Gilded Envoy
+-Replaces Great Merchant
+-Gaining [Gilded Envoy] doesn't increase the cost of other Great Person
+-Gain +5 Influence per era when undertaking a trade mission to City-State
+
+UU Custodian
+-Replaces Lancer
+-Cost +20 vs normal
+-STR +3 vs normal
+-Promosi: 
+ Caravan Escort: Transfer movement to Civilian units, +15% Strength when stacked with a Civilian unit
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~

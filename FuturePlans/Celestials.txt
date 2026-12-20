@@ -1,0 +1,29 @@
+Tarqiel of Celestial Beings
+
+Start Bias: None
+Victory: Cultural
+
+NA Enlightenment
+-[+1 Faith] from every defensive buildings
+-When spreading religion to a city, gain [10] times the amount of followers of other religions as [Culture]
+
+UB Curative Spire
+-Replaces nothing
+-Riset Agriculture
+-Cost 30
+-City STR 3
+-City Health 25
+-[Land] Units adjacent to this city heal [15] HP per turn when healing
+-Maintenance 0
+
+UU Archon
+-Replaces Crossbowman
+-Construct
+-Cost 140 vs 120
+-STR 21 vs 13
+-Promosi: Volatile Core ("[+400]% Strength <when attacking> <when below [15] HP>", "[-95]% Strength <vs [cities]> <when attacking> <when below [15] HP>", "Self-destructs when attacking <when below [15] HP>")
+
+Color Louvargia
+
+"cities": ["Thraemeus","Oriel","Jazriul","Melevon","Zachriel","Jophiel","Dumah","Edelbart","Ruhiel","Zagzagel","Sealtiel",
+			"Halalia","Serradus"],

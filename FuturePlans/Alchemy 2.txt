@@ -1,0 +1,74 @@
+Gloria of Aureignis Dominium
+
+Lore: Basically old First Order from FantasiaExpansion
+
+Start Bias: avoid Tundra
+Victory: Domination
+
+UA Aeternus Dominus
+-May build [Aurelionite Obelisk] in Capital after discovering [Chemistry]
+ During Golden Age, you may upgrade the Obelisk from Capital with various enhancements 
+-[+25]% Science while researching [Chemistry] and all of its requirements
+
+UB Transmuter
+-Replaces Windmill
+-Lost ability: Must not be on [Hill], [+10]% Production when constructing [All] buildings [in this city]
+-[+1] Happiness
+-[+4] Gold, [-1] Prod from Iron, Coal, Aluminum, Uranium in this city
+-[-10]% Gold cost of purchasing buildings in this city																					//[Gold] cost of purchasing [All] buildings [-10]% <in this city>
+
+UU Homunculus Legion
+-Replaces Musketman
+-Unlocked at [Chemistry] vs [Gunpowder]
+-Ability:
+ Polymorphic: This unit can morph parts of its body into those of other creatures for 2 turns. Cooldown: 5 turns.						//Cooldown is shared
+ Aspect of Tiger: Attack applies Bleeding for 2 turns							
+ Aspect of Spider: Attack applies Slowed for 2 turns																					//-1 Move, -1 more for Mounted/Armored
+ Aspect of Bull: Attack applies Disoriented for 1 turn																					//Same as Fantasia
+ Aspect of Eagle: Gain Flying
+ Aspect of Tortoise: Reduces damage taken by 10
+ Aspect of Horse: +1 Movement
+ Aspect of Owl: +1 Sight, Can see over obstacle and invis unit
+ Aspect of Seal: Same as Water Creature
+-Promotion:
+ Panacea: +50% HP gained from the Heal Instantly promotion																				//Basically dadi 75 heal
+ 
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+UB Eternal Glory Project
+-National Wonder
+-Only in Capital
+-Cost 750
+-Cannot be hurried
+-Global alert
+
+UU Aurelionite Obelisk
+-Land																																	//Can only be purchased, so it always spawns in the City Center
+-Cannot Move
+-Limited to 1
+-Strength scales with era
+-No promotions and no XP
+-Debuff Immune
+-No wound penalty
+-Can attack over obstacle
+-March
+-Range 8
+-Enhancements: Each enhancements building has 1 Maintenance	for T1 and 2 Maintenance for T2																														
+ Tier I																																	//T1 enhancements cost 100-200-300 Prod and is a building in Capital after X tech
+ Obelisk Height I: +4 Range		 																										//Enhancements can also be bought with Gold
+ Obelisk Height II: +4 Range 
+ Obelisk Height III: +4 Range 
+ 
+ Focusing Crystal I: Attack deals 5 extra damage 
+ Focusing Crystal II: Attack deals 5 extra damage 
+ Focusing Crystal III: Attack deals 5 extra damage 
+ 
+ Tier II																																//T2 enhancements cost 300 Prod and is a building in Capital after X tech
+ Cryonite Radiator: +1 Additional attack		 																						//T2 enhancements onnly available after Height II AND Crystal II			
+ Homing Beam: May intercept air units 
+ Heated Ray: Destroys tile improvements when attacking and applies Burning for 2 turns 
+ Arcane Eye: Gain unobstructed vision equal to half of its range 
+ Paralyzing Ray: Attack applies Stunned for 1 turn	 													
+ Mindwarping Ray: Attack applies Disoriented for 2 turns
+ 
+ 
+ 

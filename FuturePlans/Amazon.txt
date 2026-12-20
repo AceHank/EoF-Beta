@@ -1,0 +1,18 @@
+Eonara of The Amazons
+
+Start Bias: Jungle
+Victory: Domination
+
+NA Fierce and Courageous 
+-Land units gain +7% Strength for every promotion gained
+-Gain free Palisade for cities next to Jungle
+
+UB Palisade
+-Replaces Walls
+-[+1] Culture
+-[+1] Production
+
+UU Amazoness Chainmaster
+-Replaces Swordsman
+-STR +2 vs normal
+-Cost 50 vs 70

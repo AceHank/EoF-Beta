@@ -1,0 +1,30 @@
+David of Clockwerk Church
+
+Start Bias: None
+Victory: Science
+
+NA Broken God
+-Gain access to Cyborg Priest instead of Great Prophet that can construct Clockwerk Temple instead of Holy Site
+-[-15]% Faith cost of generating Great Prophet equivalents
+
+UB Church of Gears
+-Replaces Temple
+-"percentStatBonus": {"faith": 25
+-[+2] Production
+
+UU Mechanite
+-Replaces Musketman
+-Cost +15 vs normal
+-Promosi: 
+ Cover I
+ Survivalism I
+
+UU Cyborg Priest
+-Replaces Great Prophet
+-Can construct Clockwerk Temple
+
+UI Clockwerk Temple
+-[+4] Faith
+-[+2] Science
+-[+2] Production
+-Pillaging gain approx 20 Science 20 Gold

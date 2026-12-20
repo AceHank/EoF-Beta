@@ -1,0 +1,28 @@
+
+
+
+
+
+Deer Horned Legionary revision
+cost +60 vs normal
+STR +1 vs normal
+
+Horns of Humility: This unit gain access to unique promotions to study the spells of the Divine Deers. May only cast one spell every turn.
+
+Arcane Ward: Passive. This unit is immune from elemental effects and heals for 5 HP at turn end
+
+Promotion list:
+Warden I
+Superior Defense: Active. Gain 10 damage reduction for 3 turns. Cooldown: 10 turns.
+Warden II
+Armour of Frost: Passive. Block the next attack. Cooldown: 8 turns.
+
+Punisher I
+Negate Hostility: Active. Next attack applies Pacified for 3 turns. Pacified units can't attack or be attacked. Cooldown: 10 turns.
+Punisher II
+Ice Prison: Active. Next attack applies Frozen for 1 turn. Cooldown: 15 turns.
+
+Benediction I
+Mend Wounds: Active. Adjacent units heals 10 HP at turn end. Cooldown: 15 turns. Cost: 2 move.
+Benediction II
+Aura of Protection: Passive. This and adjacent units gain 5 damage reduction.

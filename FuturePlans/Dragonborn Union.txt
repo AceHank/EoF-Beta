@@ -1,0 +1,18 @@
+Baradul of Dragonborn Union
+
+Start Bias: Mountain
+Victory: None
+
+NA Draconic Wisdom
+-Can spend Gold to annex or puppet a City-State that has been your ally for [5] turns.
+-Gain [+20] Influence with a [Military] gift to a City-State
+
+UU Dragon Knight
+-Replaces Longswordsman
+-STR 24 vs 21
+-Can pass through impassable tile
+
+UU Gryphon Rider
+-Replaces Horseman
+-STR 14 vs 12
+-Can pass through impassable tile

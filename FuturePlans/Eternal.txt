@@ -1,0 +1,23 @@
+Aetera of The Eternals
+
+Start Bias: None
+Victory: Domination
+
+NA Necrophages
+-[{Military} {Land}] units gain the [Eternal] promotion (Heals [20] damage if it kills a unit)
+-[+1 Happiness, +2 Food] per [5] population [in all cities]
+
+UB Aethenaeum
+-Replaces University
+-[+20]% [Science] [in this city] <while the empire is happy>
+-[+50]% Great Person generation [in this city] <during a Golden Age>
+
+UU Summoned Undead
+-Replaces Warrior
+-Cost 30 vs 40
+-Promosi: Ignores terrain cost
+
+Color Outer Blue-whitish inner deep purple
+
+"cities": ["Cloctii","Xulzenoca","Icti","Tect","Nuitz","Mezactii","Aquetoc","Aeqantzi","Eopt","Huctl","Auiza",
+			"Eluqec","Inqotl"],

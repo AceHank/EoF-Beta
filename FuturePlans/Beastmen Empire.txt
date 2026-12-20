@@ -1,0 +1,19 @@
+Rozagh of Beastmen Empire
+
+Start Bias: None
+Victory: Domination
+
+NA Roar of Victory
+-Upon capturing a city, receive [1] times its [Production] production as [Culture] immediately
+-[+2] Happiness from every Courthouse
+
+UU Wardrummer
+-Replaces Great General
+-[-15]% STR for enemy adjacent unit, Promosi Intimidation
+-Move 4 vs 2
+
+UU Wyvern Rider
+-Replaces Horseman
+-Ranged STR 13 vs 0
+-Range 1
+-Can move after attacking, no defensive terrain bonus, -33% str vs cities

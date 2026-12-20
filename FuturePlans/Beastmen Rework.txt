@@ -1,0 +1,91 @@
+Beastmen Empire rework
+
+NA Unlikely Alliance
+-Reduce the penalties of negative [Happiness] by half
+-Gain different effect depending on the House currently in power.
+-House of Law:
+ Is in power upon entering a Golden Age
+ [+1] Movement for All units during Golden Age
+ [+100]% Yield from [City center] tiles in Capital, +50% Yield from all other City center after discovering [Archaeology]
+ 
+-House of War: 
+ Is in power upon entering a war
+ Upon capturing a city, receive [5] times its [Production] production as [Culture] immediately
+ Gain access to [Wyvern Rider] before discovering [Chivalry] or [+15]% Strength when attacking after discovering [Chivalry]
+ 
+-House of Progress:
+ Is in power upon entering a new era
+ [+2] Science, [+1] Food from every Specialist
+ [+25]% Production when constructing non-Wonder buildings
+ 
+-House of Vision:
+ Is in power for 10 turns upon adopting a Belief and may stack with other faction																	//If Founding/Enhancing religion counts as twice, then only 5 backend
+ [+50]% Natural religion spread [in all cities]
+ Religion naturally spreads to cities [+3] tiles away
+ [+25]% Spread Religion Strength
+ 
+UB Hall of Unity
+-New building
+-Tech Civil Service
+-Cost 125
+-Only available in cities with at least 6 Population
+-May choose a governor for this city. Once chosen, you can only chose again after 20 turns.
+-Law Governor: [+5] Golden Age points per turn, [+2] Gold
+ War Governor: [+15]% Production constructing Military, [+1] Production
+ Progress Governor: [+15]% Great Person generation, [+1] Science
+ Vision Governor: [+1] Faith from Improvement in Grassland/Plains
+
+UU Wardrummer
+-Same as current
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+VERSION II
+
+NA Unlikely Alliance
+-Gain a free [Hall of Unity] in cities with at least 14 Population
+-May appoint a Governor from a Beastman faction in cities with [Hall of Unity]
+-Lion Governor: [+5] Golden Age points, [+2] Gold
+ Wolf Governor: [+10] XP for newly-trained Military, [+1] Production
+ Fox Governor: [+15]% Great Person generation, [+1] Science
+ Goat Governor: [+1] Faith from Improvement in Grassland/Plains
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+OLD REWORK VERSION III
+
+NA Unlikely Alliance
+-Reduce the penalties of negative [Happiness] by half
+-Gain different effect depending on the House currently in power.
+-House of Law:
+ Is in power upon entering a Golden Age
+ [+1] Movement for All units during Golden Age
+ [+100]% Yield from [City center] tiles in Capital, +50% Yield from all other City center after discovering [Archaeology]
+ 
+-House of War: 
+ Is in power upon entering a war
+ Upon capturing a city, receive [5] times its [Production] production as [Culture] immediately
+ Gain access to [Wyvern Rider] before discovering [Chivalry] or [+15]% Strength when attacking after discovering [Chivalry]
+ 
+-House of Progress:
+ Is in power upon entering a new era
+ [+2] Science, [-1] Food from every Specialist
+ [+15]% Production when constructing non-Wonder buildings
+ 
+-House of Vision:
+ Is in power for 10 turns upon adopting a Belief and may stack with other faction																	//If Founding/Enhancing religion counts as twice, then only 5 backend
+ [+50]% Natural religion spread [in all cities]
+ Religion naturally spreads to cities [+3] tiles away
+ [+25]% Spread Religion Strength
+ 
+UB Hall of Unity
+-New building
+-Tech Civil Service
+-Cost 125
+-Only available in cities with at least 6 Population
+-May choose a governor for this city. Once chosen, you can only chose again after 20 turns.
+-Law Governor: [+5] Golden Age points, [+2] Gold
+ War Governor: [+10]% Production constructing Military, [+1] Production
+ Progress Governor: [+15]% Great Person generation, [+1] Science
+ Vision Governor: [+1] Faith from Improvement in Grassland/Plains
+
+UU Wardrummer
+-Same as current

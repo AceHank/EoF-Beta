@@ -1,0 +1,34 @@
+Zhou Heng of Taoyuan Dynasty
+
+Start Bias: River
+Victory: Culture/Domination
+
+NA Mandate of Heaven
+-[+1]% Production when constructing World Wonder for every World Wonder constructed by other Civilizations
+-Free Great Person appears for every 2nd Golden Age entered
+-Military units gain +15% Strength and can build [Farm] when not in Golden Age
+
+UB Wen Pavilion
+-Replaces Library
+-[+1] Scientist slot
+-[+1] Culture from every Scientist in this city
+
+UU Iron Tiger
+-Replaces Swordsman
+-STR +2 vs normal
+-Promosi:
+ Heavily Armored: 25% damage reduction, up to 10 damage
+ Relentless Advance: Can move after attacking
+ 
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+
+
+
+
+
+
+
+

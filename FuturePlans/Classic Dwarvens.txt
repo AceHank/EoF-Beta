@@ -1,0 +1,47 @@
+Birundar of Shield Dwarven Kingdom
+
+Start Bias: Mountain
+Victory: Domination/Scientific
+
+NA Of Anvil and Hammer
+-[+1 Science] from all [Forge] buildings
+-Gain a free secondary [Forge] in cities with at least 3 resources improved with [Mine] and/or [Quarry]
+-Units trained in cities with two [Forge] gain the [Runic Armament] promotion
+-[-5]% Unhappiness from Population in cities with [Wine]
+-Runic Armament:
+ Doubles the combat bonus from Great General
+
+UU Bear Cavalier
+-Replaces Cavalry
+-STR +4 vs normal
+-Ability:
+ Charger: Attack applies [Broken] for 1 turn. [Broken] unit has no defensive terrain bonus and can't Fortify.
+-Promosi:
+ Sturdy
+
+UU Hammerguard
+-Replaces Swordsman
+-Cost +10 vs normal
+-STR +2 vs normal
+-Ability:
+ Bonebreaker: 15% chance to apply Stunned
+-Promosi:
+ Heavily Armored: Reduces damage taken by 25% (up to 15 damage)
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Alt UU and NA
+
+-Runic Armament:
+ [+10]% Strength for every debuff this unit has
+
+UU Cryo Golem
+-Replaces Lancer
+-Cost +25 vs normal
+-Move 2 vs 4
+-STR +5 vs normal
+-Lost: -STR vs cities, No defensive terrain bonus
+-Ability: 
+ Sprint Drive: Activate to gain +2 Movement for 3 turns. Cooldown: 10 turns.
+-Promosi: 
+ Ice Skin: May apply [Frozen] (10%, 1 turn), Brittle (25%, 2 turns), and [Frostbitten] (50%, 2 turns) to self and target upon entering combat
+		   This unit is immune to the negative effects of Cold related debuffs

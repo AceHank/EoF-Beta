@@ -1,0 +1,74 @@
+Atlas of The Atlanteans
+
+Start bias: Coast
+Victory: Fleksibel
+
+NA Nesos Atlantikos
+-Starts with [Sailing]
+-[Great Person] is earned 50% faster in cities during We Love the King Day
+-[All] units gain the [Thalassic Affinity] promotion
+
+UB Porthmos
+-Replaces Lighthouse
+-Can be built anywhere
+-[+1] Production from Land Coastal tiles in this city
+
+UU Epibates
+-Replaces Pikeman
+-STR +2 vs normal
+-Promosi: 
+ Thalassic Affinity
+ Sea Champion: [+30]% Strength when fighting in Water tiles
+ 
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+ Thalassic Affinity Land: 
+ [1] Movement point cost to embark																				
+ [1] Movement point cost to disembark
+ May attack when embarked
+ 
+ Thalassic Affinity Water:
+ Ignores ZOC
+ [+50]% Flank Attack bonus
+ 
+ Thalassic Affinity Air:
+ [+2] Range within 1-tile of Water
+ 
+ 
+ "cities": ["Atlantis", "Erytheia", "Gadeiros", "Aegirhia", "Pelagion", "Tartessos", "Thalasson",
+			"Helike", "Aurionis", "Oceanis", "Thera", "Celestara", "Aquarion", "Laviathos", "Marineris", "Poseidonia"],
+
+"spyNames": ["Aeson","Theron","Alkaios","Damon","Leandros"],
+
+Mormyros sprite
+-Pike + shield, Chalcidian helmet base with Murmillo helmet face plate
+
+
+Color
+
+"outerColor": [15, 42, 68],
+"innerColor": [190, 160, 85],
+
+"outerColor": [25, 55, 115],
+"innerColor": [120, 205, 185],
+
+"outerColor": [12, 38, 65],
+"innerColor": [65, 190, 180],
+
+"outerColor": [15, 75, 78],
+"innerColor": [135, 210, 205],
+
+
+*Before rework*
+
+NA
+-Work boats may resurface Sunken City once
+
+UI Surfaced Sunken City
+-Coast
+-Great Improvement
+-Can't be adj to one another
+-[+2] Culture
+-[+1] Culture for each adj Water resource
+-[+1] Gold for each adj Land tile
+
+UU

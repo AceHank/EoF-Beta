@@ -1,0 +1,242 @@
+MAGE IN EOF
+
+Daftar School (potensial):
+Hydromancy
+Pyromancy
+Geomancy
+Aeromancy
+Kinemancy
+Divination
+Abjuration
+Theurgy
+Enhancement
+Necromancy
+Witchcraft
+Battlemaster
+Roguecraft
+
+etc
+
+	Element Cycle:
+	Pyro -> Aero -> Hydro -> Geo
+	T2 needs T1 of the next cycle
+	T3 needs T1 of the previous cycle
+	Example: T2 Aero needs T1 Hydro in addition to T1 Aero
+			 T3 Pyro needs T1 Geo in addition to T2 Pyro
+	So to achieve T3, you need total of 5 promotions, (3 of T1, 1 of T2, 1 of T3)
+
+	Non-element T2 can also be achieved after any T3 of Elements
+	
+	NOTES:
+	1. Some abilities can't stack because of code limitation, so please make sure before using some abilities.
+
+	• Melee Mage
+	  Nek sido, hilangi Healer, atau Melee Mage jadikan Healer saja namanya.
+      Usulan Progression:
+	  Mirip AC ae??
+	  Priest -> Cleric -> Magister -> Templar -> Warden -> Guardian -> Cavalier 								//Khusus Priest Civilian dan minim abilities? atau bahkan non-abilities.
+	  Theology -> Education -> Architecture -> Scientific Theory ->
+	  Refrigeration -> Pharma -> Mobile Tactics
+	  
+	  Semua Melee Mage punya at least Healer I
+	  Starting from Magister, gain Healer II
+	  Starting from Warden, gain Restorative Barrier (Adjacent units heal by 5 upon taking damage)
+	  Cavalier movespeed 4 vs 2
+	  
+	  Daftar Abilities (for Melee Mage): 
+	  Abilities e Melee Mage okeh support e dibanding Range Mage.
+	  Melee Mage apik ng Theurgy, Hydro, dan Geo. Entuk 2 abilities instead of 1
+	  ♦ Abilities that need to be casted/prepared using resources will be specified.
+	  ♦ Abilities that effect enemies will most likely requires 'Next attack'
+	  ♦ 'Next attack' abilities should mostly only last for the turns it is casted, thus be careful with costing 2 or more movements (if cost >1 move, should have +duration so can do next turn)
+	  ♦ All T2 promotion require: The same school T1; OR 2 of any T1, UNLESS specified otherwise								//Seh ra ngerti cara implement e pie, tp kudune iso
+	    Example: Aeromancy II can be picked if you have an Aeromancy I; OR Pyromancy I + Hydromancy I
+	  ♦ All T3 promotion require: 2 of the same school + 1 of any school; OR 2 of any T2, UNLESS specified otherwise	
+	    Example: Aeromancy III require: Aeromancy I + Aeromancy II + Pyromancy I; OR Pyromancy II + Geomancy II
+	  T1 Abilities
+	  -Pyromancy I
+	   Scorch: Next attack Apply Burning (10 dpt) for 2 turns. Cooldown: 5 turns.							//DPT = damage per turn
+	  -Aeromancy I
+	   Favorable Wind: +1 Movement for this and adjacent units. Duration: 2 turns. Cooldown: 15 turns. Cost: 1 move.
+	  -Hydromancy I
+	   Cleanse: This unit and adjacent units gain Debuff Immune for 1 turn upon turn end. Cooldown: 8 turns. Cost: 1 move.
+	   Ice Blast: Next attack Deal 15 extra damage and Apply Chilled (-15% STR) for 3 turns. Cooldown: 8 turns. Cost 1 move.
+	  -Geomancy I
+	   Stoneskin: +25% when defending. Duration: 3 turns. Cooldown: 12 turns. Cost: 1 move.
+	   Boulder Toss: Next attack Deal 20 extra damage and Apply Crushed for 2 turns, 10 more vs Armored/Construct. Cooldown: 10 turns. Cost 1 move.
+	  -Theurgy I
+	   Prayer of Healing: Adjacent units heals 10 HP more when healing. Duration: 2 turns. Cooldown: 12 turns. Cost: 2 move.					//Basically Medic, tp berdurasi
+	   Holy Rebukes: Gain Holy Rebuke (Melee attacker takes 10 damage, 5 for ranged) for 3 turns. Cooldown: 8 turns. Cost: 1 Move.
+	  -Enhancement I
+	   Aura of Protection: Adjacent units (and self) gain +25% Strength when defending vs Ranged. Duration: 2 turns. Cooldown: 10 turns. Cost: 1 move.
+	   Sharpen Weapon: Passive. +15% Strength when attacking
+	  -Divination I
+	   Third Eye: Passive. Immunity from Blinded. Can see Invisibility units.
+	   Detect Enemy: Reveal all Enemy within 5 tiles. Cooldown: 5 turns. Cost: 1 move.												//Only enemy, jadi yen ora musuh ora
+	  -Battlemaster I
+	   Heavy Blow: Passive. Apply Ataxia (Can't attack, -2 Move) for 1 turn. Cooldown: 10 turns.
+	   Adrenaline Surge: Gain +1 Movement and 1 additional attack for this turn. Cooldown: 10 turns.
+	   
+	  T2 Abilities
+	  -Pyromancy II 
+	   Fireball: Next attack Deal 30 extra damage and Apply Burning for 1 turns. Cooldown: 10 turns. Cost: 1 move.
+	  -Aeromancy II 
+	   Thunderclap: Next attack Deal 20 extra damage and Apply Deafened (can't cast abilities, can't flank, and easier to flank) for 2 turns. Cooldown: 10 turns. Cost: 1 move.				//alesan Flank: Budek dadi awareness berkurang, alesan can't cast: budeg dadi ra iso krungu deknen ngomong/nge cast opo
+	  -Hydromancy II 
+	   Frost Armour: Passive. Block the next attack. Cooldown: 6 turns.
+	   Steam Cloud: Deal 15 damage, Apply Wet and Blinded for 2 turns. Cooldown: 14 turns. Cost: 1 Move.
+	  -Geomancy II
+	   *Form Hill: Turn this tile into Hill. Cooldown: 18 turns. Cost: 2 move.
+	   Earthen Grasp: Apply Oiled and Rooted (Can't move for ALL, can't attack for Melee) for 2 turns. Cooldown: 12 turns. Cost: 1 move.
+	  -Kinemancy I
+	   
+	  -Theurgy II
+	   Brave Smite: Passive. Attack Deal 15 extra damage and heals you for 15 HP. Cooldown: 6 turns.
+	   Cure Wounds: Adjacent units heals 25 HP upon turn end. Cooldown: 15 turns. Cost: 2 move.
+	   *Sanctuary: Gain Invulnerability, removed after dealing damage. Duration: 5 turns (or until lost). Cooldown: 15 turns.					//Invulnerability: Can't be attacked
+	  -Enhancement II
+	   Superior Defense: Reduces damage taken by 15. Duration: 3 turns. Cooldown: 10 turns.
+	   Aura of Enmity: Passive. Adjacent enemy units receive -15% Strength
+	  -Divination II (Req: Divination I)
+	   Scry All: Reveal ALL within 8 tiles. Cooldown: 20 turns. Cost: 2 move.
+	  -Abjuration I (Req: Theurgy I)
+	   Counterspell: Adjacent units gain Debuff Immune. Duration: 2 turns. Cooldown: 14 turns. Cost: 1 move.										//ora self, only adjacent
+	   Undo Curse: Passive. Negates the next negative status applied. Cooldown: 8 turns.
+	  -Battlemaster II
+	   Comeback Kid: Passive. Heals 50 HP upon reaching 25 HP or less. One time only.
+	   
+	  
+	  T3 Abilities
+	  -Pyromancy III
+	   Everburning Flame: Next attack Apply Holy Flame (15 dpt) permanently. Cooldown: 18 turns. Cost: 1 move.
+	  -Aeromancy III
+	   Chain Lightning: Next attack Deal 25 damage, spread as long as there are units adjacent to target. Cooldown: 12. Cost: 1 move.
+	   *Disruptive Storm: Deal 15 damage and Apply Shocking Feedback (Takes 15 damage upon attacking, Can't move, also Apply to adjacent attacking units) for 3 turns. Cooldown: 18 turns. Cost: 1 Move.
+	  -Hydromancy III
+	   Arcane Stitch: Adjacent units heals 50 HP upon turn end, also gives Debuff Immune. Cooldown: 18 turns. Cost: 2 Move.
+	   Blizzard: Next attack Apply Chilled and 50% Frostbitten (-1 Move & 10 dpt) for 3 turns. Radius: 2. Cooldown: 15 turns. Cost: 1 move.
+	   *Glacier Fan: Attack Deal 20 extra damage, Apply Chilled, and 50% chance to apply Frozen. Can attack 3 times, but cannot target the same target twice. Cooldown: 18 turns. Cost: 1 Move.
+	  -Geomancy III
+	   Create Fortress: Instantly construct Fortress: Fort but adjacent enemy takes 15 damage. Cooldown: 15 turns. Cost: 2 move.		
+	   Tectonic Drill: Deal 15 extra damage and apply Mass Panic (-15% Strength for units within 2 tiles). Recast next turn. Cooldown: 16 turns. Cost: 1 Move.
+	  -Kinemancy II
+	   
+	  -Theurgy III
+	   Holy Weapon: Attack Deal 15 extra damage.
+	   Divine Intervention: Usable once. Choose 1 boon from 3 options.				//uses events?
+							Arms Thy Servant!: Gain Divine Armaments: +15% Strength when attacking and Apply Blinded (Set move to 1 & takes +50% Flank bonus) for 1 turns.
+							Divine Punishment: Next attack Deal 100 extra damage									//instakill
+							Protection from Harm: Gain Divine Protection: +15% Strength when defending, +15% Strength when defending vs Ranged, and heals 15 HP upon taking damage
+	  -Enhancement III
+	   Nullify Projectile: Gain immunity from Ranged attacks. Duration: 3 turns. Cooldown: 10 turns. Cost: 1 move.					//Should includes Cities
+	   
+	  -Abjuration II
+	   Mythril Shell: Passive. Heals 10 HP upon taking spell damage and upon receiving negative statuses.
+	   Anti-Magic Barrier: This and adjacent units can't be targeted with spells. Duration: 3 turns. Cooldown: 15 turns. Cost: 2 Move.
+	   *Anti-Magic Barrier: Passive. This and adjacent units negate the next enemy spell. Cooldown: 10 turns.						//CD is independent
+	  -Battlemaster III
+	   Avatar of Battle: Flank Immune, no Wounded damage penalty
+						 +25% Strength when below 75 HP,
+						 Debuff Immune when below 50 HP, 
+						 Heals 15 HP upon receiving damage when below 25 HP
+	   
+	• Ranged Mage
+	  Ranged Mage apik ng elemental school
+	  
+	  Elementalist -> Mage -> Wizard -> Archwizard -> Sage -> Magus -> Grand Magus
+	  Thaumaturgy -> Magical Battlemaster -> Arcane Studies -> Technomancy -> Thaumaturgic Mastery -> Nuclear Fission -> Apotheosis
+	  
+	  Daftar Abilities:
+	  T1 Abilities
+	  -Pyromancy I
+	   Fireball: Next attack Deal 30 extra damage and Apply Burning for 1 turns. Cooldown: 10 turns. Cost: 1 move.
+	   Scorch: Next attack Apply Burning (10 dpt) for 2 turns. Cooldown: 5 turns.																					//DPT = damage per turn	   
+	  -Aeromancy I
+	   Conduit: Next attack is free & Apply Conductive (Takes 10 more damage from Aeromancy spell) for 3 turns. Cooldown: 10 turns.							
+	   *Thunderclap: Next attack Deal 20 extra damage and Apply Deafened for 2 turns. Cooldown: 10 turns. Cost: 1 move.
+	  -Hydromancy I
+	   Frost Armour: Passive. Block the next attack. Cooldown: 8 turns.
+	   Water Whip: Deal 15 extra damage and Apply Disarmed for 1 turn. Cooldown: 8 turns. Cost: 1 Move.
+	   *Cryogenic Stasis: Target self, Can't move, Can't attack, Invulnerability, +25 HP on turn end, removed when 100 HP. Cooldown: 20 turns. Cost: 2 move.
+	  -Geomancy I
+	   *Basilisk's Gaze: Apply Petrified (Can't do anything, almost same as Stunned, but no minus STR) for 1 turn. Cooldown: 10 turns. Cost: 1 move.
+	   *Armor Crush: Next attack Deal 25 damage, 25 more vs Armored/Construct and Apply Crushed (-20% Strength) for 4 turns. Cooldown: 12 turns. Cost: 1 move.
+	   Geospike: Next attack Deal 25 extra damage and Apply Crippled (Movement set to 1) for 2 turns. Cooldown: 8 turns. Cost: 1 move.
+	  -Kinemancy I
+	   
+	  -Necromancy I
+	   Negative Energy Wave: Next attack Deal 15 extra damage and Apply Withered (Same as EoF) for 2 turns. Cooldown: 8 turns. Cost: 1 move.
+	   Sunder: Next attack is free & Apply Sundered (-25% STR when defend, Can't fortify) for 2 turns. Cooldown: 5 turns.							//'for free': -99% STR when attack (one time only), then +1 extra attack
+	  -Divination I
+	   Third Eye: Passive. Immunity from Blinded. Can see Invisibility units.
+	   Detect Enemy: Reveal all Enemy within 8 tiles. Cooldown: 5 turns. Cost: 1 move.
+	   *Detect Monster: Reveal all Monster within 10 tiles. Cooldown: 8 turns. Cost: 1 move.
+	   
+	  T2 Abilities
+	  -Pyromancy II
+	   Epidemic of Fire: Next attack Apply Hellfire (15 dpt) for 3 turns, spread to adjacent units on turn end. Cooldown: 15 turns. Cost: 1 move.
+	   Magic Missile: Attack Deal 15 extra damage. Duration: 3 turns. Cooldown: 10 turns.
+	  -Aeromancy II
+	   Vacuum Implosion: Deal 25 extra damage and Apply Deafened for 2 turns. Radius: 1. Cooldown: 12 turns. Cost: 1 move.								//Mechanic mirip Epidemic
+	   *Uncanny Evasion: Withdraws from Melee combat. Duration: 2 turns. Cooldown: 15 turns.
+	   *Misty Step: Teleport to 5 tiles away from Friendly land. Cooldown: 12 turns.
+	   Superconductor: Deal 10 damage and Apply Electrified (10 damage, -1 Move, 5 dpt, doubled if Mechanical, spread to adjacent units whos taking damage) for 3 turns. Cooldown: 12 turns. Cost: 1 move.		//damage also spreads
+	  -Hydromancy II
+	   Winter Blast: Next attack Deal 25 damage and Apply Brittle (Takes 20 damage upon losing at least 20 HP) for 2 turns and 50% chance to apply Frozen (Same as EoF's Frozen) for 1 turn. Cooldown: 15 turns. Cost: 1 move.
+	   Blizzard: Next attack Apply Chilled and 50% Frostbitten (-1 Move & 10 dpt) for 3 turns. Radius: 2. Cooldown: 15 turns. Cost: 1 move.
+	   *Steam Cloud: Deal 15 damage, Apply Wet and Blinded for 2 turns. Cooldown: 14 turns. Cost: 1 Move.
+	   *Ice Lance: Deal 20 damage Apply Bleeding and Crippled for 2 turns. Cooldown: 10 turns. Cost: 1 Move.
+	   *Blood Rupture: Deal 20 damage, Apply Bleeding (10 dpt, removed on turn end when adjacent to Healer or Medic) and Ruptured (-10% Strength, takes 10 damage when damaged or dealing damage) for 2 turns. Cooldown: 14 turns. Cost: 1 Move.
+	  -Geomancy II
+	   *Form Hill: Turn this tile into Hill. Cooldown: 10 turns. Cost: 2 move.
+	   Corrosive Spray: Deal 15 extra damage and Apply Corrosion (-25% Strength when defending) for 2 turns, Deal 15 more damage vs Armored/Construct. Cooldown: 12 turns. Cost: 1 Move.
+	   Oil Torrent: Apply Oiled (-1 Movement, -15% Strength, extra 25 damage when attacked with Fire based spells or statues then remove Oiled) for 3 turns. Cooldown: 8 turns.
+	  -Kinemancy II
+	   
+	  -Necromancy II
+	   
+	  -Abjuration I (Req: Divination I)
+	   Entropic Warding: The next enemy attacking this unit takes 50 damage. Duration: 3 turns. Cooldown: 12 turns. Cost: 1 move				//only once, should have +1% STR so player knows when attacking it
+	   Mana Shield: Passive. Negates the next debuff applied to this unit Cooldown: 4 turns.												//Soale egois, dadi +++ timbang Counterspell, debuff immune only for one attack
+	  -Divination II
+	   Obscure Self: Gain Invisibility for 3 turns. Status is lost upon dealing damage. Cooldwon: 12 turns.
+	   Scry All: Reveal ALL within 8 tiles. Cooldown: 20 turns. Cost: 2 move.
+	  
+	  T3 Abilities
+	  -Pyromancy III
+	   Disintegration: Deal 75 damage. Cooldown: 20 turns. Cost: 2 Move.
+	   Lava Surge: Attack turns tile into Lava (Unit ending turn in this tile takes 50 damage, can be removed by Worker). Cooldown: 18 turns. Cost: 1 Move.
+	  -Aeromancy III
+	   Chain Lightning: Next attack Deal 30 damage, chaining to other units as long as adjacent enemies remain. Doesn't damage same target twice. Cooldown: 12. Cost: 1 move.
+	   *Heavy Thunderstorm: Deal 20 damage, Apply Wet, Chilled, and Electrified for 3 turns. Cooldown: 14 turns. Cost: 1 Move.
+	   *Electrodebilitation: Apply Conductive and Electrified. Cooldown: 10 turns. Cost: 1 Move.
+	  -Hydromancy III
+	   Flash Freeze: Next attack Apply Frozen for 1 turn. Radius: 1. Cooldown: 15 turns. Cost: 1 move.
+	   *Freezing Touch: Passive. Apply Frozen for 1 turn. Cooldown: 8 turns.
+	   *Chilling Touch: Passive. Apply Chilled and Frostbitten for 1 turn.
+	   *Winter's Curse: 
+	   Ice Age: Apply Permafrost, and turns attacked tile into Frozen Wasteland. Cooldown: 18 turns. Cost: 1 Move.
+	  -Geomancy III
+	   *Create Fortress: Instantly construct Fortress: Fort but adjacent enemy takes 15 damage. Cooldown: 15 turns. Cost: 2 move.								//read: Half Citadel, Nek terlalu ngrusak tambahi non-Enemy tile
+	   Earthquake: Gain +500% STR vs Cities for this turn. Or Deal extra 60 damage and destroy improvement vs units. Cooldown: 18 turns. Cost: 1 move.
+	   Shape Golem: Create a strongest available Footman unit as Construct. Cooldown: 16 turns. Cost: 2 Move; Mana Charge
+	  -Kinemancy III
+	   
+	  -Necromancy III
+	   Raise Dead: Passive. 75% chance to capture killed enemy units.
+	   Pandemy: Next attack Apply Infected (-20% STR, Set move to 1, 20 dpt, spread to adjacent units upon turn end) for 5 turns. Cooldown: 15 turns. Cost: 1 move.				//Add non-Infected to prevent reapply
+	  -Abjuration II
+	   
+	   
+	  -Divination III
+	   Detect Magic: Passive. Reveal Mage within 8 tiles upon turn start.
+	   Summon Arcane Eye: Passive. Summon Arcane Eye to this Mage.																						 //Arcane Eye: Air unit mirip Watchtower.
+	   
+	  
+	  Strategic ketokke pikir-pikir atau rasah, soale setara Nuke
+	  -Strategic Spell (Req: 2 of T2 OR 1 of T3)
+	   The Goal of All Life is Death: Next attack instantly kills enemy at their turn end. Radius: 1. Cost: 1 Move; Mana Charge
+	   
+	Idea dump:
+	Disrtupt something: Prevents enemy from creating new of targeted unit.												//Use Limited to X per civ, so they can't build more for a certain x time
+	

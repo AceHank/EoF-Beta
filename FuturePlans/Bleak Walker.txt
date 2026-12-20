@@ -1,0 +1,58 @@
+Vanir of Bleak Walker
+
+Lore: Inspriation - Vanir, Songs of Conquest
+If Einherjar Legion represents the Nordic belief of Honor in war, Bleak Walker represents the wildness, frenzy, and the bleakness of war.
+The land of up North are harsh, bleak and unforgiving, the wild beasts, Vildra, roam around the cold Forest threatening human life.
+Years went by and the Bleak Walkers start to embrace the Wildness within and without. They start to communicate and understands the Vildra more and more. 
+Until finally, they embraced The Beast Withinn.
+
+Start Bias: Tundra/Forest
+Victory: Domination
+
+NA The Beast Within
+-Land Military units may transform into Vildra after reaching level 3 or by paying 500 Faith												//Gain [The Beast Within] upon gaining T3 promo. Otherwise, needs 500 Faith
+-Bestial Heart: 																															
+ Wounded Military units gain +10% Strength when attacking and -5% Strength when defending for every 20 HP lost								//+10% & -10% below 81, 61, etc, up to +25% & -25% when below 21
+ The penalty isn't applied to Vildra
+
+UB Meadhall
+-Replaces Opera House
+-Lost: 2 Artist slot
+-[+2] Skald specialist slot
+-Skald: +1 Happiness, +2 Culture, +1 Faith, +3 Great Artist points
+
+UU Berzerkir
+-Replaces Swordsman
+-STR +2 vs normal
+-Ability:
+ Fimbul: Activate to gain 50% damage reduction for 2 turns at the cost of 20 HP. Cooldown: 10 turns.																		//Check pinned message in faw's
+-Promosi:
+ Bestial Heart: Wounded Military units gain +10% Strength when attacking and -5% Strength when defending. Stacking at every 20 HP threshold 								//Is NA's promotion															
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+UU Vildra (Melee)
+-Type Sword
+-Strength scales with era													//STR is same as strongest available Melee Footman
+-Move 2					
+ 
+-Promosi:
+ Beastial Heart
+ Beast of War: May change into Ranged version
+			   Gain 1 XP at turn end when at war
+ Frightening: -10% Strength for enemy fighting this unit
+ Rage of the Wilds: Doubles the effect of Frightening & Ignores terrain cost when in Melee form
+					1 Additional attack, but all Ranged [Vildra] can't attack the same unit for this turn when in Ranged form
+
+UU Vildra (Ranged)
+-Type Sword
+-Strength scales with era													//STR is same as strongest available Ranged Footman
+-Move 2																		//+1 Move in Information era (to somewhat match Mechanized Infantry)
+-Range 2
+-Promosi:
+ Beastial Heart
+ Beast of War
+ Frightening
+ Rage of the Wilds
+ 
+ 
+ 

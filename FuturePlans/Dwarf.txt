@@ -1,0 +1,18 @@
+Higba of Dwarven Kingdom
+
+Start Bias: Hill
+Victory: Scientific
+
+NA Dwarven Engineering
+-[+1] Production every 2 age for cities settled on Hill
+-[+1] Science from every Strategic Resource
+
+UB Tinkerer's Depot
+-Replaces Observatory
+-[+1] Science from every Mine
+
+UU Orichalcum Golem
+-Replaces Longswordsman
+-STR +3 vs normal
+-[+25]% STR when defending, Promosi: Construct
+-Promosi: Exposed Core

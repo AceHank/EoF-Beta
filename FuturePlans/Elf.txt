@@ -1,0 +1,20 @@
+Sylvanna of Elven Kingdom
+
+Start Bias: Forest
+Victory: Culture
+
+NA One With Nature
+-[+1] Culture from every Forest with 1 to 6 neighboring Jungle tile after discovering Calendar
+-[+1] Faith from every Jungle with 1 to 6 neighboring Forest tile after discovering Calendar
+
+UB Ancestor Tree
+-Replaces nothing
+-Research Civil Service
+-National Wonder
+-[+2] Culture, [+1] Faith from every trade route
+
+UU Elven Ranger
+-Replaces Composite Bowman
+-STR +3 vs normal
+-Ranged STR +3 vs normal
+-Promosi: Woodsman

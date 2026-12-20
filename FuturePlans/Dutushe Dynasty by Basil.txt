@@ -1,0 +1,36 @@
+Yasminar IV of Dutushe Dynasty
+
+Lore:
+
+
+Start Bias: Desert, Oasis
+Victory: Diplomatic
+
+UA Farr-e Dutushe
+-Golden Age [Production] and [Culture] bonuses are increased by 50%												//Totalling +30% during GA
+-[Asha]: [+10]% Great Person generation [in all cities]
+ [Mihir]: [+15]% Strength for all units, is earned upon declaring a defensive pact for the first time
+-[Asha] and [Mihir] will be reset if this Civilization declares war with a major Civilization					//No reset in defensive war
+
+UB Nabardgah-e Takshakh
+-Replaces Amphitheater
+-[+2] Great Artist point in Capital
+-[+3] Golden Age point in the first 5 cities 
+-[+1] Happiness in all other cities
+
+UU Unicorn Rider
+-Replaces Horseman
+-[+2] Strength vs normal
+-Ability:
+ Purity: This unit has [Sanctuary] until it attacks. [Sanctuary] is regained after being outside of combat in the last 15 turns.
+-Promotion:
+ Radiant Rider: Gain 10 Golden Age point upon gaining this unit
+ 
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Old Asha
+-[Asha]: [+10]% growth [in all cities], is earned upon declaring friendship for the first time
+-[Asha]: [+15]% Gold and [-50]% Maintenance on Buildings
+-[Asha]: [Great Merchant] is earned [+50]% faster
+
+Old Ability:
+ Fly: Activate to gain [Flying] for 2 turns. Cooldown: 10 turns.										//This is together with Flying changes, which now Melee units can't attack them

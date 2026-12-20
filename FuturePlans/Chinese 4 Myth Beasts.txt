@@ -1,0 +1,53 @@
+Yu Lian of Yujiang Dynasty
+
+Start Bias: River
+Victory: Culture/Science
+
+NA The Four Divine Beasts
+-Cities may build 1 of 4 available Four Symbols Court after discovering [Philosophy]. This choice cannot be changed unless the Court is destroyed.
+ Qinglong Court: +2 [Food], +1 [Science]. +5% Yield from River tiles in all cities for every [Qinglong Court] owned (up to +50%).
+ Zhuque Court: +2 [Culture], +2 [Gold]. -1% [Culture] cost of adopting new Policies for every [Zhuque Court] owned (up to -10%).
+ Baihu Court: +2 [Production]. Military units start with +1 XP for every [Baihu Court] owned (up to +15 XP).
+ Xuanwu Court: +2 [Faith], +1 [Happiness]. +2% Strength for all cities for every [Xuanwu Court] owned (up to +50%).
+ 
+UU Qilin Rider
+-Replaces Horseman
+-Promosi:
+ Fire Punisher: Attacking an enemy that has damaged an ally will deal an extra 10 damage and apply [Burning] for 2 turns
+ Regeneration: Heals 10 HP at turn end when outside combat in the last 2 turns
+
+UU Fire Lancer
+-Replaces Pikeman
+-STR +2 vs normal
+-Promosi:
+ Huoqiang: Before engaging in combat performs an extra ranged attack with [100]% of melee combat strength
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+OLD CONCEPT
+
+NA The Three Great Houses
+-Cities may build 1 of 3 available Great House buildings after discovering [Guilds]. This choice cannot be changed unless the House is destroyed.
+ House of War: +2 Production. +1 Engineer slot. Military units start with [+1] XP for every [House of War] owned (up to 15).
+ House of Law: +2 Gold, +2 Culture. +1 Merchant slot, +1 Artist slot. [-1]% Culture cost of adopting new Policies for every [House of Law] owned (up to 10).
+ House of Sages: +2 Faith, +1 Science. +1 Scientist slot. [+1]% Great Person generation in all cities for every [House of Prophecy] owned (up to 15).
+
+
+OLD CONCEPT v2
+-[+1]% Production when constructing Wonder for every World Wonder constructed by other Civilizations
+
+
+
+UB Wen Pavilion
+-Replaces Library
+-[+1] Science
+-[+25]% Production when constructing [National Wonder] buildings [in this city]
+-[+25]% Production when constructing [Four Symbols Court] buildings [in this city]
+
+
+
+
+
+
+
