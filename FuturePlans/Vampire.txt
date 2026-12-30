@@ -1,23 +1,122 @@
-Vlad of Morlovia
+Dragomir of Vampiric Dominion
 
-Start Bias: None
-Victory: Domination
+Start Bias: Mountain, Avoid Desert
+Victory: Domination/Flex
 
-NA Nightstalker
--Gain a free Vampire every era starting at Classical era
+NA Nightstalker Lineage
+-Free [Vampire Lord] appears upon entering a new era
+-[+10]% Strength <when fighting in [non-[Desert]] tiles> <for [Land] units>
 
-UI Vampire Castle
--Limited to 4 per civilization
--Gain yield based on nearby improvement
+UI Dread Manor
+-Can only be built on Hill tile
+-Limited to 5 per Civilization
+-Copy the base yield of adjacent improvements
+-Unbuildable <in tiles within [6] tiles of [Dread Manor]>
+-Will not be replaced by automated units
+-Pillaging this improvement yields [+250 Gold]
+-Destroyed when pillaged
 
-UU Damphyr
+UU Gargoyles
 -Replaces Swordsman
--STR +2 vs normal
--[+40%] STR when defending in Vampire Castle
--[-25]% STR in Desert
-		  
-UU Vampire
--STR 20
--[+50]% STR every era starting from Medieval era
- [-25]% STR in Desert
+-STR +1 vs normal
+-Promotion:
+ Stone Form: Activate to gain [Sanctuary] but cannot move and cannot attack. Can only be activated in [Dread Manor] tiles. This ability can be toggled on/off. Cooldown: 1 turn.
+ Stone Skin: +15% Strength when defending. Immune to [Burning], [Bleeding], and [Poisoned].
  
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+UU Vampire Lord
+-Type Sword
+-Strength scales with strongest available Sword/Gunpowder-type units and +5% Strength per Era it has lived
+-Promotions:
+ Master of the Manor: Can build [Dread Manor] on [Hill] and +10 HP when healing in [Dread Manor] tile.
+ Mirror Walker: Activate to Teleport between [Dread Manor]. Can only be activated as first action. Cooldown: 8 turns.
+ True Vampire: Damaging an enemy deals an extra 10 damage and heals 10 HP. Cannot heal naturally in non-[Dread Manor] tile.
+ Sanguine Legacy: Can be expended to gain a free Great Person starting from the Industrial era (Up to 3 times).
+
+
+
+"outerColor": [120, 0, 70],
+"innerColor": [232, 214, 196],
+
+"outerColor": [115, 35, 48],
+"innerColor": [195, 155, 85],
+
+"outerColor": [105, 40, 65],
+"innerColor": [190, 195, 205],
+
+"outerColor": [100, 65, 145],
+"innerColor": [190, 65, 80],
+
+"outerColor": [40, 55, 105],
+"innerColor": [185, 55, 75],
+
+"outerColor": [65, 65, 70],
+"innerColor": [195, 95, 65],
+
+"outerColor": [105, 65, 110],
+"innerColor": [205, 175, 115],
+
+"outerColor": [165, 45, 55],
+"innerColor": [225, 215, 195],
+
+"outerColor": [45, 95, 95],
+"innerColor": [195, 135, 115],
+
+"outerColor": [55, 80, 145],
+"innerColor": [195, 205, 220],
+
+"outerColor": [75, 30, 50],
+"innerColor": [180, 115, 85],
+
+
+
+"cities": ["Dragomere", "Karnhold", "Vrykos", "Morvane", "Nachtburg", "Sanguinar", "Vesperin", "Kravenhold",
+		"Blackmere", "Ravenholt", "Umbrafel", "Carpathos", "Valkaris", "Noctis", "Corvinar", "Draskov"],
+
+"spyNames": ["Radu", "Mircea", "Lucian", "Sorin", "Casimir"],
+
+
+backend
+For Vamp Lord Age, Classical VampLord gain Born: Classical promo, and every promo only include born and after
+
+//GnK Improvement
+"[+1 Food] for each adjacent [Farm] <hidden from users>",
+"[+1 Production] for each adjacent [Lumber mill] <hidden from users>",
+"[+1 Production] for each adjacent [Mine] <hidden from users>",
+"[+1 Gold] for each adjacent [Trading post] <hidden from users>",
+"[+1 Gold] for each adjacent [Plantation] <hidden from users>",
+"[+1 Food] for each adjacent [Fishing Boats] <hidden from users>",
+"[+8 Science] for each adjacent [Academy] <hidden from users>",
+"[+6 Culture] for each adjacent [Landmark] <hidden from users>",
+"[+4 Production] for each adjacent [Manufactory] <hidden from users>",
+"[+4 Gold] for each adjacent [Customs house] <hidden from users>",
+"[+6 Faith] for each adjacent [Holy site] <hidden from users>",
+"[+1 Culture] for each adjacent [Moai] <hidden from users>",
+"[+1 Food] for each adjacent [Terrace farm] <hidden from users>",
+"[+3 Food] for each adjacent [Polder] <hidden from users>",
+			
+			//EoF Improvement
+"[+1 Production] for each adjacent [Improved Barricade] <hidden from users>",
+"[+1 Production, +1 Gold] for each adjacent [Floating City] <hidden from users>",
+"[+4 Gold, +2 Culture, +2 Faith] for each adjacent [Orion's Monument] <hidden from users>",
+"[+4 Production, +4 Science] for each adjacent [Basilikoi Paides] <hidden from users>",
+"[+2 Production, +2 Science, +3 Faith] for each adjacent [Clockwerk Temple] <hidden from users>",
+"[+1 Food] for each adjacent [Gaia's Farm] <hidden from users>",
+"[+1 Production] for each adjacent [Gaia's Mine] <hidden from users>",
+"[+1 Gold] for each adjacent [Gaia's Plantation] <hidden from users>",
+"[+1 Production, +1 Culture] for each adjacent [Lodepit] <hidden from users>",
+"[+1 Culture] for each adjacent [Sphinx] <hidden from users>",
+"[+1 Faith] for each adjacent [Enchanted Forest] <hidden from users>",
+"[+3 Gold, +6 Science] for each adjacent [Alchemical Lab] <hidden from users>",
+"[+1 Production] for each adjacent [Dwarven Mine] <hidden from users>",
+"[+1 Food] for each adjacent [Fortified Farm] <hidden from users>",
+"[+2 Gold] for each adjacent [Patlani Witz] <hidden from users>",
+
+
+
+
+
+
+
+
