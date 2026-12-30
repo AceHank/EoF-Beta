@@ -1,0 +1,43 @@
+LeaderName of CivName
+
+Start Bias: Desert, Flood Plains
+Strong point: Culture, Faith
+
+NA Law of the Great Serpent of Rainbow
+-[+1] Faith to unimproved tiles after adopting Pantheon
+-
+
+UU Boomerang Thrower
+-Replaces Archer
+-Promosi:
+ Bonebreaker: Damaging an enemy has a 15% chance to apply [Stunned] target Land unit for 1 turn.
+
+UU UUName2
+-Replaces Knight
+-
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

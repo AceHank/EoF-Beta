@@ -1,31 +1,59 @@
 Yu Lian of Yujiang Dynasty
 
 Start Bias: River
-Victory: Culture/Science
+Victory: Culture/Domination
 
-NA The Four Divine Beasts
+NA Hundred Beasts Court
+-[+1]% Production when constructing World Wonder for every World Wonder constructed by other known Civilizations
+-Mounted units [Beast Rider] promotion 
+-Gain access to [Fire Lancer]
+
+UU Qilin Rider
+-Replaces Horseman
+-Cost +15 vs normal
+-STR +1 vs normal
+-Consumes 2 Horses
+-Promosi:
+ Fire Punisher: Applies [Burning] for 2 turns to enemy attacking this or adjacent units. [Burning] unit takes 10 damage at turn start.
+ Regeneration: Heals 10 HP at turn end when outside combat in the last 2 turns
+ Beast Rider: [+5]% Strength for 3 turns upon damaging an enemy. This ability can stack.
+ 
+UU Bixie Cataphract
+-Replaces Knight
+-Cost +30 vs normal
+-STR +1 vs normal
+-Obsolete at [Combustion] vs [Military Science]
+-[+9] Strength <after discovering [Military Science]>
+-Consumes 2 Horses
+-Promosi:
+ Sturdy: Resist half of Anti-Mounted units' bonus Strength
+ Heavily Armored: 25% damage reduction, up to 10 damage
+ Beast Rider: +5% Strength for 3 turns upon damaging an enemy. Triggers at most once during your turn and once during enemy turn.
+
+UU Fire Lancer
+-Replaces Pikeman
+-STR +1 vs normal
+-Promosi:
+ Huoqiang: Before engaging in combat performs an extra ranged attack with [100]% of melee combat strength
+ 
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+OLD CONCEPT v1
 -Cities may build 1 of 4 available Four Symbols Court after discovering [Philosophy]. This choice cannot be changed unless the Court is destroyed.
  Qinglong Court: +2 [Food], +1 [Science]. +5% Yield from River tiles in all cities for every [Qinglong Court] owned (up to +50%).
  Zhuque Court: +2 [Culture], +2 [Gold]. -1% [Culture] cost of adopting new Policies for every [Zhuque Court] owned (up to -10%).
  Baihu Court: +2 [Production]. Military units start with +1 XP for every [Baihu Court] owned (up to +15 XP).
  Xuanwu Court: +2 [Faith], +1 [Happiness]. +2% Strength for all cities for every [Xuanwu Court] owned (up to +50%).
- 
-UU Qilin Rider
--Replaces Horseman
--Promosi:
- Fire Punisher: Attacking an enemy that has damaged an ally will deal an extra 10 damage and apply [Burning] for 2 turns
- Regeneration: Heals 10 HP at turn end when outside combat in the last 2 turns
 
-UU Fire Lancer
--Replaces Pikeman
--STR +2 vs normal
--Promosi:
- Huoqiang: Before engaging in combat performs an extra ranged attack with [100]% of melee combat strength
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+UB Wen Pavilion
+-Replaces Library
+-[+1] Science
+-[+25]% Production when constructing [National Wonder] buildings [in this city]
+-[+25]% Production when constructing [Four Symbols Court] buildings [in this city]
 
-
-
-OLD CONCEPT
+OLD CONCEPT v2
 
 NA The Three Great Houses
 -Cities may build 1 of 3 available Great House buildings after discovering [Guilds]. This choice cannot be changed unless the House is destroyed.
@@ -34,16 +62,28 @@ NA The Three Great Houses
  House of Sages: +2 Faith, +1 Science. +1 Scientist slot. [+1]% Great Person generation in all cities for every [House of Prophecy] owned (up to 15).
 
 
-OLD CONCEPT v2
--[+1]% Production when constructing Wonder for every World Wonder constructed by other Civilizations
 
 
 
-UB Wen Pavilion
--Replaces Library
--[+1] Science
--[+25]% Production when constructing [National Wonder] buildings [in this city]
--[+25]% Production when constructing [Four Symbols Court] buildings [in this city]
+"cities": ["Yong'an", "Jinling", "Yunzhou", "Qinghe", "Longyuan", "Fengcheng", "Baiyuan", "Xuancheng", "Yunmeng", "Lingzhou", "Jiangling", "Tianjin", "Jingzhou", "Shouyang", "Changning", "Yuhang"]
+
+"spyNames": ["Wei Jian", "Zhao Ming", "Lin Yue", "Chen Rui", "Xu Wen"]
+
+"outerColor": [160, 48, 45],
+"innerColor": [105, 160, 125]
+
+"outerColor": [55, 100, 155],
+"innerColor": [195, 165, 95]
+
+"outerColor": [55, 125, 125],
+"innerColor": [225, 215, 185]
+
+"outerColor": [175, 65, 50],
+"innerColor": [215, 180, 115]
+
+"outerColor": [90, 75, 130],
+"innerColor": [195, 200, 210]
+
 
 
 

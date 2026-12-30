@@ -34,8 +34,8 @@ UU Epibates
  [+2] Range within 1-tile of Water
  
  
- "cities": ["Atlantis", "Erytheia", "Gadeiros", "Aegirhia", "Pelagion", "Tartessos", "Thalasson",
-			"Helike", "Aurionis", "Oceanis", "Thera", "Celestara", "Aquarion", "Laviathos", "Marineris", "Poseidonia"],
+"cities": ["Atlantis", "Erytheia", "Gadeiros", "Aegirhia", "Pelagion", "Tartessos", "Thalasson",
+		"Helike", "Aurionis", "Oceanis", "Thera", "Celestara", "Aquarion", "Laviathos", "Marineris", "Poseidonia"],
 
 "spyNames": ["Aeson","Theron","Alkaios","Damon","Leandros"],
 

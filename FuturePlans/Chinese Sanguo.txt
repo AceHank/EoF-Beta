@@ -4,9 +4,9 @@ Start Bias: River
 Victory: Culture/Domination
 
 NA Mandate of Heaven
--[+1]% Production when constructing World Wonder for every World Wonder constructed by other Civilizations
--Free Great Person appears for every 2nd Golden Age entered
+-Free Great Person appears for every 3rd Golden Age entered
 -Military units gain +15% Strength and can build [Farm] when not in Golden Age
+-Gain access to [Fire Lancer]
 
 UB Wen Pavilion
 -Replaces Library
@@ -20,12 +20,34 @@ UU Iron Tiger
  Heavily Armored: 25% damage reduction, up to 10 damage
  Relentless Advance: Can move after attacking
  
+UU Fire Lancer
+-Replaces Pikeman
+-STR +1 vs normal
+-Promosi:
+ Huoqiang: Before engaging in combat performs an extra ranged attack with [100]% of melee combat strength
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 
 
 
 
+"cities": ["Yong'an", "Jiangling", "Luoyang", "Xuchang", "Chengdu", "Hanzhong", "Xiangyang", "Jianye", "Hefei", "Chang'an", "Runan", "Nanyang", "Wuchang", "Baidi", "Fancheng", "Taoyuan"]
+"spyNames": ["Zhao Ren", "Wang Shu", "Chen Yu", "Liu Feng", "Sun Qian"],
+
+"outerColor": [155, 45, 50],
+"innerColor": [105, 165, 135],
+
+"outerColor": [175, 65, 45],
+"innerColor": [195, 160, 90],
+
+"outerColor": [45, 85, 145],
+"innerColor": [220, 210, 180],
+
+"outerColor": [55, 105, 75],
+"innerColor": [175, 145, 95],
+
+"outerColor": [145, 45, 60],
+"innerColor": [145, 195, 205],
 
 
 
