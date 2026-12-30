@@ -1,0 +1,33 @@
+Asgore of The Etherkin
+
+Start Bias: Mountain
+
+NA Born from Magic
+-May select a non-Annexed city as a second Capital after discovering Astronomy, after which gain a free Royal General
+-A [Royal General] appears upon constructing Wonder in second Capital
+-Capital cities gain [+1] Happiness, [+1] Food for every owned Mountain within 3 tiles
+-Military units gain the [Glass Soul] promotion
+
+UU Royal Guard
+-Replaces Pikeman
+-STR +2 vs normal
+-Promosi:
+ Glass Soul: +15% when attacking but -10% when defending
+ Royal Guard ability: [+25]% Strength within 3 tiles of Capital
+
+UU Parade of Etherkin
+-Replaces Warrior
+-Ability:
+ Surge: Activate to gain +1 Movement for this turn. Cooldown: 4 turns.
+-Promosi:
+ Glass Soul: +15% when attacking but -10% when defending
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+UU Royal General
+-Replaces nothing
+-Doubles the benefit of Glass Soul and removes its penalty to stacked and adjacent units
+
+Cities: New Home,Old Home,Snowdin,Dune City,Iceburg,Waterfalls,Ruined Home,Spider Webtown,Splashville,Mine
+
+Spies:Lesser Dog,Bigger Dog,Dogami,Dogoressa
+Color:5B5DF7

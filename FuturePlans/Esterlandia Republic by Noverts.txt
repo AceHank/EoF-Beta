@@ -1,0 +1,141 @@
+Rania Bella Ferthwicker of Esterlandia Republic
+
+Start bias: None
+Victory: Scientific/Diplomacy
+
+NA The Commonwealth of TitleRequired
+-Gain 250 [Gold] upon declaring defensive pact or peace treaty with Major Civilizations
+-[Worker] may dig to reveal [Ancient Ruins] with 20 turns of global cooldown
+-Gain 1 [Potential] for every 15 Population across all cities
+
+UB Arcane Foundry
+-Replaces Factory
+-[+5]% Science in this city for every 2 [Potential] stockpiled
+-May upgrades all [Arcanist] to gain various effects, each city may only provides one upgrade
+
+UU Arcanist
+-Replaces nothing
+-Move 3
+-Unlocked at Education
+-STR scales with strongest available Sword/Gunpowder-type unit
+-Consumes 1 Potential
+-Promotion:
+ Wielder of Arcanum: This unit gain access to various Magitech produced by the [Arcane Foundry].
+ Su-MN Engine: Activate to gain Flying for 2 turns. Cooldown: 8 turns.
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+Upgrades list: 
+ • Incendiary Rounds
+   Attack applies [Burning] for 2 turns. [Burning] unit takes 10 damage at turn start.
+ • Binding Sigil
+   Attack applies [Binded] for 1 turn. [Binded] unit has its Movement set to 1. Cooldown: 4 turns.
+ • Protective Barrier
+   Reduces damage taken when defending by 20. Cooldown: 3 turns.
+ • Aerial Rangefinder
+   +1 Sight and Range when Flying.
+ • Tuned Core
+   Reduces [Su-MN Engine] cooldown by 3 turns.
+ • Overclocked Turbine
+   +2 Movement when Flying.
+
+
+
+
+
+
+
+
+Simple alternative:
+NA 
+-Gain 250 [Gold] upon declaring defensive pact or peace treaty with Major Civilizations
+-[Worker] may dig to reveal Ancient Ruins with 10 turns of global cooldown
+
+UB Arcane Foundry
+-Replaces Factory
+-You may cho
+
+UU Arcanist
+-Replaces Rifleman
+-STR +4 vs normal
+-Promotion:
+ Su-MN Engine: Activate to gain Flying for 2 turns. Cooldown: 8 turns.
+ Protective Barrier: Reduces damage taken when defending by 20. Cooldown: 2 turns.
+ 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Caster Hero alternative:
+
+NA 
+-Gain 250 [Gold] upon declaring defensive pact or peace treaty with Major Civilizations
+-Free [Arcanist] appears upon entering Industrial era and upon being declared war on by Major Civilizations for the first time
+-Gain 1 [Potential] for every 10 Population across all cities
+
+UB Arcane Foundry
+-Replaces Factory
+-[+2] Science
+-[+5]% Science in this city for every 2 [Potential] stockpiled
+
+UU Arcanist
+-Replaces nothing
+-Unlocked at Education
+-STR scales with strongest available Sword/Gunpowder-type unit
+-Consumes 1 Potential
+-Promotion:
+ Wielder of Arcanum: Gain access to unique promotions by wielding the arcanum. May only cast one Active spell per turn.
+ Su-MN Engine: Activate to gain Flying for 2 turns. Cooldown: 8 turns.
+ 
+ 
+ 
+ Arcanum list: some passives some actives
+ • Arcane I
+   
+ • Arcane II
+ 
+ • Arcane III
+ 
+ • Aerial I
+ 
+ • Aerial II
+ 
+ • Aerial III
+ 
+ 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+bacekdn sutfff
+Free [Arcanist] appears <upon being declared war on by [Major] Civilizations> <starting from the [Industrial era]>
