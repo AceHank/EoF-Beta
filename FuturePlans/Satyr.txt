@@ -1,13 +1,15 @@
-Amon of Satyr
+Amon of Satyr Tribe
 
-Start Bias: 
-Victory:
+Start Bias: Forest
+Victory: 
 
-NA
+NA NAName
 -
 
-UB
+UB UBName
+-Replaces 
 -
 
-UU
+UU UUName
+-Replaces 
 -

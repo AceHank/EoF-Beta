@@ -1,0 +1,18 @@
+LeaderName of Siren Cove
+
+Start Bias: Coast
+Victory: 
+
+NA NAName
+-Land units gain [Aquatic] promotion
+-
+
+UB UBName
+-Replaces Harbor
+-
+
+UU UUName
+-Replaces Warrior
+-
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
