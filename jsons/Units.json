@@ -1268,7 +1268,7 @@
 					"Comment [[Hellstride]: Teleport up to 8 tiles away. Only useable as first action. Can attack after teleporting. Cost: 10 [Mana]. Cooldown: 8 turns.]", 
 					"Comment [[Infernal Regeneration]: Instantly heals 50 HP. Cost: 15 [Mana]. Cooldown: 10 turns.]",
 					"Comment [[Negative Energy Touch]: Until the start of your next turn, damaging an enemy deals an extra 30 damage for this turn and applies [Withered] for 1 turns. Cost: 15 [Mana]. Cooldown: 5 turns.]",
-					"Comment [[True Demon Form]: Heals 15 HP at turn end. Damaging an enemy deals an extra 15 damage. +1 Movement and gain Flying. All other abilities cost 0 [Mana]. Duration: 3 turns. Cost: 99 [Mana].]",	
+					"Comment [[True Demon Form]: Heals 15 HP at turn end; Damaging an enemy deals an extra 15 damage to target and units adjacent to it; Gain +1 Movement and Flying; All other abilities cost 0 [Mana]. Duration: 3 turns. Cost: 99 [Mana].]",	
 
 					//Hellstride
 					"[This Unit] gains the [Hellstride] status for [1] turn(s) <for [0] movement> <costs [10] [Azaniroth Mana]> <when above [9] [Azaniroth Mana]> <for units without [Hellstride Cooldown]> <for units without [True Demon Form]> <hidden from users>",
@@ -1574,7 +1574,7 @@
 					
 					//Abilities	
 					"Comment [[Indomitable]: Gain Immunity from all negative statuses. Cost: 100 [Faith]]", 
-					"Comment [[Aura of Valour]: +15% Strength for adjacent units, stacks with Great General. Cost: 150 [Faith]]",
+					"Comment [[Aura of Valour]: +15% Strength for adjacent units, stacks with [Great General]. Cost: 150 [Faith]]",
 					"Comment [[Call of Valhalla]: Summon 2 extra [Valkyrie]s for 4 turns or until [Valkyrie] expires. Cost: 300 [Faith]]",
 					"Comment [[Ride of the Valkyrie]: Teleport anywhere on the map. Only useable as first action. Can attack after teleporting. Cooldown: 5 turns.]",	
 					
@@ -1634,8 +1634,8 @@
 					"Comment [May travel on Water tiles without embarking\n]",
 					
 					//Abilities	
-					"Comment [[Indomitable]: Gain Immunity from ALL negative statuses. Cost: 100 [Faith]]", 
-					"Comment [[Aura of Valour]: +15% Strength for units adjacent to [Valkyrie]. Cost: 150 [Faith]]",
+					"Comment [[Indomitable]: Gain Immunity from all negative statuses. Cost: 100 [Faith]]", 
+					"Comment [[Aura of Valour]: +15% Strength for adjacent units, stacks with [Great General]. Cost: 150 [Faith]]",
 					"Comment [[Ride of the Valkyrie]: Teleport anywhere on the map from Friendly territory. Can attack after teleporting. Cooldown: 5 turns.]",	
 					
 					//Abilities
@@ -2015,7 +2015,7 @@
 					"Never appears as a Barbarian unit <hidden from users>",],
 		"attackSound": "metalhit",
         "civilopediaText": [
-			{"text": ""}
+			{"text": "Desc"}
 		]
 	},
 	{
@@ -2030,10 +2030,10 @@
 		"hurryCostModifier": 50,
 		"uniques": ["Comment [Strength scales with the tech required for Gunpowder and Siege units.\nMay transform between 4 protocols: Aegis, Havoc, Hunter, and Commander with 4 turns of cooldown.\n\nHavoc:]",
 					
-					"Comment [[Explosive Charge]:\nAttack deals 20 extra damage, then adjacent enemies at their turn start. Cooldown: 10 turns.\n\nLimited to 10 units of [Clockwerk Automata].]",
+					"Comment [[Explosive Charge]:\nAttack deals 20 extra damage to target and units adjacent to it. Cooldown: 10 turns.\n\nLimited to 10 units of [Clockwerk Automata].]",
 					
-					"[Target Unit] gains the [Explosive Charge] status for [2] turn(s) <upon entering combat> <when attacking> <vs [non-[Explosive Charge]] units> <for units without [Explosive Charge Cooldown]> <hidden from users>",
-					"[This Unit] gains the [Explosive Charge Cooldown] status for [10] turn(s) <upon entering combat> <when attacking> <vs [non-[Explosive Charge]] units> <for units without [Explosive Charge Cooldown]> <hidden from users>",
+					"[Target Unit] gains the [Explosive Charge] status for [1] turn(s) <upon entering combat> <when attacking> <for units without [Explosive Charge Cooldown]> <hidden from users>",
+					"[This Unit] gains the [Explosive Charge Cooldown] status for [10] turn(s) <upon entering combat> <when attacking> <for units without [Explosive Charge Cooldown]> <hidden from users>",
 					
 					//Stuffs
 					
@@ -2060,7 +2060,7 @@
 					],
 		"attackSound": "artillery",
         "civilopediaText": [
-			{"text": ""}
+			{"text": "Desc"}
 		]
 	},
 	{
@@ -2104,7 +2104,7 @@
 					],
 		"attackSound": "shot",
         "civilopediaText": [
-			{"text": ""}
+			{"text": "Desc"}
 		]
 	},
 	{
@@ -2142,7 +2142,7 @@
 					],
 		"attackSound": "shot",
         "civilopediaText": [
-			{"text": ""}
+			{"text": "Desc"}
 		]
 	},
 	
@@ -2168,7 +2168,7 @@
 		"hurryCostModifier": 20,
 		"attackSound": "horse",
         "civilopediaText": [
-			{"text": ""}
+			{"text": "Desc"}
 		]
 	},
 	
@@ -2190,7 +2190,7 @@
 			"Great Person - [War]", "Unbuildable", "Uncapturable"],
 		"movement": 2,
         "civilopediaText": [
-			{"text": ""}
+			{"text": "Desc"}
 		]
 	},
 	{
@@ -2202,7 +2202,7 @@
 		"rangedStrength": 5,
 		"range": 3,
 		"cost": 999,
-		"uniques": ["Comment [[Pandemy]: Attack applies [Infected] for 3 turns in a radius of 1-tile at their turn start. [Infected] unit has -10% Strength and takes 10 damage at turn start.\n[Blight Spores] are removed at turn end.]",
+		"uniques": ["Comment [[Pandemy]: Attack applies [Infected] for 3 turns to target and units adjacent to it. [Infected] unit has -10% Strength and takes 10 damage at turn start.\n[Blight Spores] are removed at turn end.]",
 					"Self-destructs when attacking",
 					
 					"Limited to [1] per Civilization",
@@ -2213,7 +2213,7 @@
 		"promotions": ["Pandemy"],
 		"attackSound": "shot",
         "civilopediaText": [
-			{"text": ""}
+			{"text": "Desc"}
 		]
 	},
 	
@@ -2233,7 +2233,7 @@
 		"obsoleteTech": "Metallurgy",
 		"attackSound": "metalhit",
         "civilopediaText": [
-			{"text": ""}
+			{"text": "Desc"}
 		]
 	},	
 	{
@@ -2250,7 +2250,7 @@
 		"obsoleteTech": "Rifling",
 		"attackSound": "shot",
         "civilopediaText": [
-			{"text": ""}
+			{"text": "Desc"}
 		]
 	},
 	
@@ -2270,7 +2270,10 @@
 		"promotions": ["Outmaneuver", "Relentless"],
 		"uniques": ["Can move immediately once bought", 
 					"Can move after attacking","No defensive terrain bonus","[-33]% Strength <vs cities> <when attacking>", "Never appears as a Barbarian unit"],
-		"attackSound": "horse"
+		"attackSound": "horse",
+		"civilopediaText": [
+			{"text": "Desc"},
+        ]
 	},
 	{
 		"name": "Dismounted Fahrazan",
@@ -2284,7 +2287,10 @@
 					"[+55]% Strength <after discovering [Metallurgy]> <hidden from users>",
 					"Unbuildable", "Cannot be purchased", "Will not be displayed in Civilopedia"
 		],
-		"attackSound": "metalhit"
+		"attackSound": "metalhit",
+		"civilopediaText": [
+			{"text": "Desc"},
+        ]
 	},
 	
 	//Aureignis Dominium
@@ -2305,7 +2311,7 @@
 		"obsoleteTech": "Rifling",
 		"attackSound": "shot",
         "civilopediaText": [
-			{"text": ""}
+			{"text": "Desc"}
 		]
 	},
 	{
@@ -2403,7 +2409,10 @@
 		"requiredResource": "Iron",
 		"promotions": ["Bonebreaker", "Heavily Armored"],
 		"hurryCostModifier": 20,
-		"attackSound": "metalhit"
+		"attackSound": "metalhit",
+		"civilopediaText": [
+			{"text": "Desc"},
+        ]
 	},
 	{
 		"name": "Bear Cavalier",
@@ -2419,7 +2428,10 @@
 		"upgradesTo": "Landship",
 		"promotions": ["Sturdy", "Charger"],
 		"uniques": ["Can move after attacking","No defensive terrain bonus","[-33]% Strength <vs cities> <when attacking>", "Never appears as a Barbarian unit"],
-		"attackSound": "horse"
+		"attackSound": "horse",
+		"civilopediaText": [
+			{"text": "Desc"},
+        ]
 	},
 	
 	//Gold Dwarven Collective
@@ -2437,7 +2449,10 @@
 		"promotions": ["Formation I", "Heavily Armored", "Caravan Escort"],
 		"upgradesTo": "Anti-Tank Gun",
 		"obsoleteTech": "Combined Arms",
-		"attackSound": "horse"
+		"attackSound": "horse",
+		"civilopediaText": [
+			{"text": "Desc"},
+        ]
 	},
 	{
 		"name": "Gilded Envoy",
@@ -2462,7 +2477,10 @@
             "Is part of Great Person group [Dwarven Merchant] <hidden from users>",
             "[This Unit] gets a name from the [Gilded Envoys] group",
 			"Great Person - [Gold]", "Unbuildable", "Uncapturable"],
-		"movement": 2
+		"movement": 2,
+		"civilopediaText": [
+			{"text": "Desc"},
+        ]
 	},
 	
 	//Thanatos Theocracy
@@ -2480,7 +2498,10 @@
 		"requiredResource": "Horses",
 		"promotions": ["Disturbing Presence"]
 		"uniques": ["Can move after attacking","No defensive terrain bonus","[-33]% Strength <vs cities> <when attacking>", "Never appears as a Barbarian unit"],
-		"attackSound": "horse"
+		"attackSound": "horse",
+		"civilopediaText": [
+			{"text": "Desc"},
+        ]
 	},
 	
 	//The Justfolk
@@ -2498,7 +2519,10 @@
 		"requiredResource": "Iron",
 		"promotions": ["Militia", "Unity in Misery"],
 		"hurryCostModifier": 20,
-		"attackSound": "metalhit"
+		"attackSound": "metalhit",
+		"civilopediaText": [
+			{"text": "Desc"},
+        ]
 	},
 	
 	//Goblin Horde
@@ -2516,7 +2540,10 @@
 		"requiredResource": "Iron",
 		"promotions": ["Mend"],
 		"hurryCostModifier": 20,
-		"attackSound": "metalhit"
+		"attackSound": "metalhit",
+		"civilopediaText": [
+			{"text": "Desc"},
+        ]
 	},
 	{
 		"name": "Wolfrider",
@@ -2532,7 +2559,10 @@
 		"uniques": ["Can move after attacking","No defensive terrain bonus","[-33]% Strength <vs cities> <when attacking>"],
 		"promotions": ["Ensnare"],
 		"hurryCostModifier": 20,
-		"attackSound": "horse"
+		"attackSound": "horse",
+		"civilopediaText": [
+			{"text": "Desc"},
+        ]
 	},
 	
 	//Arata Clan
@@ -2556,7 +2586,10 @@
 					"Unbuildable <hidden from users>", "Cannot be purchased <hidden from users>",
 		],
 		"promotions": ["Shock I", "Extended Range", "Rain of Arrows"],
-		"attackSound": "arrow"
+		"attackSound": "arrow",
+		"civilopediaText": [
+			{"text": "Desc"},
+        ]
 	},
 	{
 		"name": "Aragoto Blademaster",
@@ -2572,7 +2605,10 @@
 		"promotions": ["Shock I", "Unyielding"],
 		"obsoleteTech": "Rifling",
 		"requiredResource": "Iron",
-		"attackSound": "metalhit"
+		"attackSound": "metalhit",
+		"civilopediaText": [
+			{"text": "Desc"},
+        ]
 	},
 	
 	//Hide Clan
@@ -2590,7 +2626,10 @@
 					"ShinobiActive <in [{Enemy} {Major}] tiles> <hidden from users>",
 					"Never appears as a Barbarian unit"],
 		"promotions": ["Ignore terrain cost", "Shadow Exit", "Phantom Unit", "Kizuna"],
-		"attackSound": "nonmetalhit"
+		"attackSound": "nonmetalhit",
+		"civilopediaText": [
+			{"text": "Desc"},
+        ]
 	},
 	
 	//Ekkimil Empire
@@ -2608,7 +2647,10 @@
 			"Gain [2] [Faith] <upon turn end> <within [1] tiles of a [{Friendly} {CityStatesMarker}]> <hidden from users>",
 			"Unbuildable", "Cannot be purchased", "Will not be displayed in Civilopedia", "Religious Unit"],
 		"movement": 4,
-		"religiousStrength": 1000
+		"religiousStrength": 1000,
+		"civilopediaText": [
+			{"text": "Desc"},
+        ]
 	},
 	{
 		"name": "Balam Champion",
@@ -2623,7 +2665,10 @@
 		"promotions": ["Blood Rite"],
 		"upgradesTo": "Lancer",
 		"obsoleteTech": "Metallurgy",
-		"attackSound": "metalhit"
+		"attackSound": "metalhit",
+		"civilopediaText": [
+			{"text": "Desc"},
+        ]
 	},
 	
 	//Icztalatl Enclave
@@ -2656,7 +2701,10 @@
             "Is part of Great Person group [General]",
             "[This Unit] gets a name from the [Great Serpent] group",
 			"Great Person - [War]", "Unbuildable", "Uncapturable"],
-		"movement": 2
+		"movement": 2,
+		"civilopediaText": [
+			{"text": "Desc"},
+        ]
 	},
 	
 	{
@@ -2673,12 +2721,15 @@
 		"obsoleteTech": "Steel",
 		"requiredResource": "Iron",
 		"hurryCostModifier": 20,
-		"attackSound": "metalhit"
+		"attackSound": "metalhit",
+		"civilopediaText": [
+			{"text": "Desc"},
+        ]
 	},
 	
 	//The Atlanteans
 	{
-		"name": "Mormyros",
+		"name": "Epibates",
 		"uniqueTo": "The Atlanteans",
 		"replaces": "Pikeman",
 		"unitType": "Sword",
@@ -2690,7 +2741,10 @@
 		"uniques": ["[+50]% Strength <vs [Mounted] units>"],
 		"upgradesTo": "Lancer",
 		"obsoleteTech": "Metallurgy",
-		"attackSound": "metalhit"
+		"attackSound": "metalhit",
+		"civilopediaText": [
+			{"text": "Desc"},
+        ]
 	},
 	
 	//Cloud Sword Sect
@@ -2708,7 +2762,10 @@
 		"obsoleteTech": "Steel",
 		"requiredResource": "Iron",
 		"hurryCostModifier": 20,
-		"attackSound": "metalhit"
+		"attackSound": "metalhit",
+		"civilopediaText": [
+			{"text": "Desc"},
+        ]
 	},
 	{
 		"name": "Flying Sword",
@@ -2735,7 +2792,96 @@
 					"Unbuildable", "Cannot be purchased",
 		],
 		"requiredTech": "Iron Working",
-		"attackSound": "metalhit"
+		"attackSound": "metalhit",
+		"civilopediaText": [
+			{"text": "Desc"},
+        ]
+	},
+	
+	//Taoyuan Dynasty
+	{
+		"name": "Iron Tiger",
+		"uniqueTo": "Taoyuan Dynasty",
+		"replaces": "Swordsman",
+		"unitType": "Sword",
+		"movement": 2,
+		"strength": 16,
+		"cost": 75,
+		"requiredTech": "Iron Working",
+		"promotions": ["Heavily Armored", "Relentless Advance"],
+		"upgradesTo": "Longswordsman",
+		"obsoleteTech": "Steel",
+		"requiredResource": "Iron",
+		"hurryCostModifier": 20,
+		"attackSound": "metalhit",
+		"civilopediaText": [
+			{"text": "Desc"},
+        ]
+	},
+	
+	//Yujiang Dynasty
+	{
+		"name": "Qilin Rider",
+		"uniqueTo": "Yujiang Dynasty",
+		"replaces": "Horseman",
+		"unitType": "Mounted",
+		"movement": 4,
+		"strength": 13,
+		"cost": 90,
+		"requiredTech": "Horseback Riding",
+		"upgradesTo": "Knight",
+		"obsoleteTech": "Chivalry",
+	//	"requiredResource": "Horses",
+		"uniques": ["Consumes [2] [Horses]",
+					"Can move after attacking","No defensive terrain bonus","[-33]% Strength <vs cities> <when attacking>",
+		],
+		"promotions": ["Fire Punisher", "Regeneration", "Beast Rider"],
+		"hurryCostModifier": 20,
+		"attackSound": "nonmetalhit",
+		"civilopediaText": [
+			{"text": "Desc"},
+        ]
+	},
+	{
+		"name": "Longma Cataphract",
+		"replaces": "Knight",
+		"uniqueTo": "Yujiang Dynasty",
+		"unitType": "Mounted",
+		"movement": 4,
+		"strength": 21,
+		"cost": 150,
+		"requiredTech": "Chivalry",
+		"obsoleteTech": "Combustion",
+		"upgradesTo": "Cavalry",
+	//	"requiredResource": "Horses",
+		"promotions": ["Sturdy", "Heavily Armored", "Beast Rider"],
+		"uniques": ["Consumes [2] [Horses]", "Comment [Obsolete at [Combustion] vs [Military Science]]", "[+7] Strength <after discovering [Military Science]>",
+					"Can move after attacking","No defensive terrain bonus","[-33]% Strength <vs cities> <when attacking>","Never appears as a Barbarian unit",
+		],
+		"attackSound": "horse",
+		"civilopediaText": [
+			{"text": "Desc"},
+        ]
+	},
+	
+	//Shared
+	{
+		"name": "Fire Lancer",
+		"uniqueTo": "Chinese Dynasty",
+		"replaces": "Pikeman",
+		"unitType": "Sword",
+		"movement": 2,
+		"strength": 17,
+		"cost": 90,
+		"requiredTech": "Civil Service",
+		"promotions": ["Huoqiang"],
+		"uniques": ["[+50]% Strength <vs [Mounted] units>"],
+		"upgradesTo": "Lancer",
+		"obsoleteTech": "Metallurgy",
+		"attackSound": "metalhit",
+		"civilopediaText": [
+			{"text": "Desc"},
+        ]
 	},
 	
 	//Test Purpose
@@ -2748,7 +2894,7 @@
 			"strength": 10,
 			"cost": 1,
 			"hurryCostModifier": -90,
-			"promotions": ["Sturdy", "Thalassic Affinity"],
+			"promotions": ["Retribution", "Beast Rider"],
 			"uniques": ["Ignores terrain cost", "[This Unit] gains [100] XP <upon turn end>", "May travel on Water tiles without embarking",
 						"[+5] Sight", "Can move immediately once bought", "Can see over obstacles",
 						
@@ -2759,7 +2905,10 @@
 						
 			],
 			"attackSound": "nonmetalhit"
-			"religiousStrength": 1000
+			"religiousStrength": 1000,
+			"civilopediaText": [
+				{"text": "Test unit"},
+			]
 		},
 		{
 			"name": "Meo 2",
@@ -2772,7 +2921,7 @@
 			"range": 3,
 			"cost": 1,
 			"hurryCostModifier": -90,
-			"promotions": ["Slave"],
+			"promotions": ["Slave", "Retribution"],
 			"uniques": ["Ignores terrain cost", "[This Unit] gains [100] XP <upon turn end>", "May travel on Water tiles without embarking",
 						"[+5] Sight", "Can move immediately once bought", "Can see over obstacles",
 						
@@ -2780,7 +2929,10 @@
 						
 			],
 			"attackSound": "nonmetalhit"
-			"religiousStrength": 1000
+			"religiousStrength": 1000,
+			"civilopediaText": [
+				{"text": "Test unit"},
+			]
 		},
 	
 ]

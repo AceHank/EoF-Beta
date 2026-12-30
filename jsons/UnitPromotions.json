@@ -84,7 +84,7 @@
 	//Clockwerk Theotechnate~~~~~~~
 	{
 		"name": "Regenerative Bio-Steel",
-		"uniques": ["Comment [This Unit heals 5 HP at turn end]", "[This Unit] heals [5] HP <upon ending a turn in a [All] tile> <hidden from users>"]
+		"uniques": ["Comment [This Unit heals 5 HP at turn end]", "[This Unit] heals [5] HP <upon turn end> <hidden from users>"]
 	},
 	
 	//Argonautian States~~~~~~~
@@ -110,7 +110,7 @@
 	},
 	{
 		"name": "Agathinus' Recovery",
-		"uniques": ["[This Unit] heals [10] HP <upon ending a turn in a [All] tile> <when adjacent to a [Agathinus] unit>"]
+		"uniques": ["[This Unit] heals [10] HP <upon turn end> <when adjacent to a [Agathinus] unit>"]
 	},
 	
 	//Pyre Clan~~~~~~~
@@ -240,7 +240,7 @@
 	//The Wizard Council~~~~~~~
 	{
 		"name": "Dome of Protection",
-		"uniques": ["Comment [+15% Strength for adjacent allies when defending against ranged attacks]", "Protection <hidden from users>"]
+		"uniques": ["Comment [+20% Strength for adjacent allies when defending against ranged attacks]"]
 	}
 
 	//The Chroniclers~~~~~~~
@@ -288,7 +288,11 @@
 	//Troglodyte~~~~~~~
 	{
 		"name": "Retribution",
-		"uniques": ["Comment [Melee unit attacking this unit takes 10 damage, 5 damage if Ranged]"]
+		"uniques": ["Comment [Melee unit attacking this unit takes 10 damage, 5 damage if Ranged]",
+		
+					"[Target Unit] takes [15] damage <upon entering combat> <when defending> <for [Melee] units> <for [non-[Air]] units> <hidden from users>", 
+					"[Target Unit] takes [10] damage <upon entering combat> <when defending> <for [Ranged] units> <for [non-[Air]] units> <hidden from users>",
+		]
 	},
 	
 	//Leonin Kingdom~~~~~~~
@@ -398,7 +402,7 @@
 		"uniques": ["Comment [Gain 25 [Faith] and 1 [Favor] upon being defeated]",
 					"Comment [Gain 1 [Favor] upon defeating non-Barbarian unit]",
 					"Instantly gain [25] [Faith] <upon being defeated> <(modified by game speed)> <hidden from users>",
-					"Instantly gain [1] [Favor] <upon being defeated> <hidden from users>",
+					"Instantly gain [1] [Favor] <upon being defeated> <when below [1] [Valkyrie Lifespan]> <hidden from users>",
 					"Instantly gain [1] [Favor] <upon defeating a [non-[Barbarian]] unit> <when below [1] [Valkyrie Lifespan]> <hidden from users>"]
 	},
 	{
@@ -580,6 +584,8 @@
 	{
 		"name": "Disturbing Presence",
 		"uniques": ["Comment [Units attacking this unit receive [Baned] for 1 turn.]",
+					
+					"[Target Unit] gains the [Baned] status for [2] turn(s) <upon entering combat> <when defending> <hidden from users>",
 		]
 	},
 	
@@ -708,12 +714,26 @@
 		]
 	},	
 	
-	//The Atlantean
+	//Taoyuan Dynasty
+	{
+		"name": "Tuntian",
+		"uniques": [
+					"[+15]% Strength <when not in a Golden Age>",
+					"Can build [Farm] improvements on tiles <when not in a Golden Age>",
+					
+		]
+	},	
 	
 	//Universal~~~~~~~
 	{
 		"name": "Vigorous",
 		"uniques": ["[This Unit] heals [5] HP <upon turn end>",
+		]
+	},
+	{
+		"name": "Relentless Advance",
+		"uniques": ["Can move after attacking",
+				//	"[+15]% Strength <vs [Fortified] units>",
 		]
 	},
 	{
@@ -761,16 +781,20 @@
 	},
 	{
 		"name": "Decaying Aura",
-		"uniques": ["[-15]% Strength for enemy [All] units in adjacent [All] tiles"]
+		"uniques": ["[-15]% Strength for enemy [All] units in adjacent [All] tiles",]
 	},
 	{
 		"name": "Healer I",
-		"uniques": ["Healer 1 <hidden from users>", "Comment [All adjacent Land units heal [5] HP at turn end]"]
+		"uniques": ["Comment [Adjacent Land units heal [5] HP at turn end]",
+					"[Every [Land] unit within [1] tiles] heals [5] HP <upon turn end>",
+		]
 	},
 	{
 		"name": "Healer II",
 		"prerequisites":["Healer I"],
-		"uniques": ["Healer 2 <hidden from users>", "Comment [All Land units within 1-tile heal [5] HP at turn end]"]
+		"uniques": ["Comment [Adjacent Land units heal [5] more HP at turn end]",
+					"[Every [Land] unit within [1] tiles] heals [5] HP <upon turn end>",
+		]
 	},
 	{
 		"name": "Divine Watch",
@@ -882,6 +906,18 @@
 					
 		]
 	},
+	{
+		"name": "Huoqiang",
+		"uniques": ["Before engaging in combat performs an extra ranged attack with [100]% of melee combat strength",
+		]
+	},
+	{
+		"name": "Beast Rider",
+		"uniques": [
+					"[+1] Movement <when below [50] HP>",
+					"[+15]% Strength <vs [Fortified] units>",
+		]
+	},
 	
 	//~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~//
 	//Abilities (promotions that needs more than 1 promotion to function) are placed in the section below								  //
@@ -984,6 +1020,8 @@
 		"uniques": [
 					"Can pass through impassable tiles",
 					"All tiles cost 1 movement",
+					"Can see over obstacles",
+					"Ranged attacks may be performed over obstacles",
 					"Eliminates combat penalty for attacking over a river",
 					"Eliminates combat penalty for attacking across a coast",
 					"May travel on Water tiles without embarking",
@@ -1011,12 +1049,12 @@
 	//Clockwerk Theotechnate~~~~~~~
 	{
 		"name": "Overdrive Protocol",		
-		"uniques": ["Comment [Activate to gain +35% Strength and no wounded damage penalty for 2 turns. Takes 20 damage at turn end during the duration.]", 
+		"uniques": ["Comment [Activate to gain +35% Strength and no wounded damage penalty for 2 turns. Takes 15 damage at turn end during the duration.]", 
 					"[This Unit] gains the [Overdrive Protocol Active] status for [2] turn(s) <for [0] movement> <hidden from users>"]
 	},
 	{
 		"name": "Overdrive Protocol Active",
-		"uniques": ["[+35]% Strength", "No damage penalty for wounded units", "[This Unit] takes [20] damage <upon turn end>"]
+		"uniques": ["[+35]% Strength", "No damage penalty for wounded units", "[This Unit] takes [15] damage <upon turn end>"]
 	},
 	
 	//Gaia Preserver~~~~~~~
@@ -1061,7 +1099,7 @@
 	//Harpies Tribe~~~~~~~
 	{
 		"name": "Galestorm Leap",		
-		"uniques": ["Comment [Teleport up to 5 tiles away. Only useable as first action. Cannot attack after teleporting. Cooldown: 12 turns.]", 
+		"uniques": ["Comment [Teleport up to 5 tiles away. Can only be activated as first action. Cannot attack after teleporting. Cooldown: 12 turns.]", 
 					"[This Unit] gains the [Galestorm Leap Active] status for [1] turn(s) <for [0] movement> <for units without [Galestorm Leap Cooldown]> <hidden from users>",
 					"[This Unit] gains the [Galestorm Leap Cooldown] status for [12] turn(s) <upon gaining the [Galestorm Leap Active] status> <hidden from users>", 
 					]
@@ -1268,11 +1306,22 @@
 	},
 	{
 		"name": "True Demon Form",		
-		"uniques": ["[Target Unit] takes [15] damage <upon damaging a [All] unit>",
+		"uniques": [
+					"[Target Unit] gains the [TDF Activator] status for [1] turn(s) <upon damaging a [All] unit> <hidden from users>",
 					"[This Unit] heals [15] HP <upon turn end>",
-					"[+1] Movement", "Flying", "Anti-Air", "Can pass through impassable tiles", "Can see over obstacles",
+					"[+1] Movement",
+					
+					"[This Unit] gains the [Fly Active] status for [3] turn(s) <upon gaining the [True Demon Form] status> <hidden from users>",	
+					
 					"[+1]% Strength <hidden from users>", 
 					]
+	},
+	{
+		"name": "TDF Activator",		
+		"uniques": ["Comment [Deals 15 extra damage to this and adjacent units]",
+		
+					"[Every [All] unit within [1] tiles] takes [15] damage <upon gaining the [TDF Activator] status> <hidden from users>",
+		],
 	},
 	
 	//High Elf Concordat~~~~~~~
@@ -1358,7 +1407,10 @@
 	//Phrygian Kingdom~~~~~~~
 	{
 		"name": "Gordian Knot",
-		"uniques": ["Comment [Unit attacking this unit receives [Binded] for 2 turns. [Binded] unit has its Movement reduced to 1]"]
+		"uniques": ["Comment [Unit attacking this unit receives [Binded] for 2 turns. [Binded] unit has its Movement reduced to 1]"
+		
+					"[Target Unit] gains the [Binded] status for [3] turn(s) <upon entering combat> <when defending> <hidden from users>",
+		]
 	},
 	
 	//Kemetian Dynasty~~~~~~
@@ -1733,7 +1785,6 @@
 				//	"[This Unit] heals [1] HP <upon losing at least [7] HP in a single attack> <when adjacent to a [Aura of Protection Aura] unit> <hidden from users>","[This Unit] heals [1] HP <upon losing at least [8] HP in a single attack> <when adjacent to a [Aura of Protection Aura] unit> <hidden from users>",
 		],
 	},	
-	
 	{
 		"name": "Moving Bastion",
 		"uniques": ["Comment [Reduces damage taken by 20 once every turn, but has -2 Movement]",
@@ -1815,13 +1866,9 @@
 	},
 	{
 		"name": "Explosive Charge",		
-		"uniques": ["Comment [Deals 20 extra damage to this unit, then adjacent enemies at turn start]",
+		"uniques": ["Comment [Deals 20 extra damage to this and adjacent units]",
 		
-					"[This Unit] takes [20] damage <upon gaining the [Explosive Charge] status> <hidden from users>",
-					"[This Unit] loses the [Explosive Charge] status <upon turn end> <hidden from users>",
-		],
-        "civilopediaText": [
-			{"text": "Explosive Charge doesn't stack, and if 2 or more units attacked the same target, only one would be applied and go on cooldown."}
+					"[Every [All] unit within [1] tiles] takes [20] damage <upon gaining the [Explosive Charge] status> <hidden from users>",
 		],
 	},
 	{
@@ -1884,15 +1931,13 @@
 		"name": "Pandemy",		
 		"uniques": ["Comment [Attack applies [Infected] for 3 turns in a radius of 1-tile at their turn start. [Infected] unit has -10% Strength and takes 10 damage at turn start.]",
 					
-					"[Target Unit] gains the [Infected Aura] status for [2] turn(s) <hidden from users>",
+					"[Target Unit] gains the [Infected Aura] status for [1] turn(s) <upon entering combat> <when attacking> <hidden from users>",
 		]
 	},
 	{
 		"name": "Infected Aura",
 		"uniques": ["Not shown on world screen",
-					"[This Unit] gains the [Infected] status for [2] turn(s) <upon gaining the [Infected Aura] status>",
-					"[This Unit] takes [10] damage <upon turn start>",
-					"[This Unit] loses the [Infected Aura] status <upon turn end>",
+					"[Every [All] unit within [1] tiles] gains the [Infected] status for [3] turn(s) <upon gaining the [Infected Aura] status>",
 					
 					],
 	},
@@ -1900,7 +1945,7 @@
 	//Bakunawa's Chosen
 	{
 		"name": "Mind Spike",
-		"uniques": ["Comment [Damaging an enemy applies [Disoriented] for 2 turns. [Disoriented] unit has -1 Range if Ranged and will miss 50% of its attack if Melee.]",
+		"uniques": ["Comment [Damaging an enemy applies [Disoriented] for 2 turns. [Disoriented] unit has -1 Range if Ranged and target has 50% chance withdraw from combat if Melee.]",
 					"[Target Unit] gains the [Disoriented] status for [3] turn(s) <upon damaging a [All] unit> <hidden from users>",
 					]
 	},
@@ -2137,7 +2182,7 @@
 	//Hide Clan
 	{
 		"name": "Shadow Exit",
-		"uniques": ["Comment [Activate to gain Invisibility for 2 turn and may teleport 3-tiles away. Only useable as first action. Cannot attack after teleporting. Can only be used once.]",
+		"uniques": ["Comment [Activate to gain Invisibility for 2 turn and may teleport 3-tiles away. Can only be activated as first action. Cannot attack after teleporting. Can only be used once.]",
 					"[This Unit] gains the [Shadow Exit Active] status for [1] turn(s) <for [0] movement> <if it hasn't used other actions yet> <removing the [Shadow Exit] promotion/status> <hidden from users>",	
 					],
 	},
@@ -2205,6 +2250,16 @@
 		"name": "Sword Control Cooldown",
 		"uniques": ["Comment [Sword Control is on cooldown.]"]
 	},
+	
+	//Yujiang Dynasty
+	{
+		"name": "Fire Punisher",
+		"uniques": ["Comment [Applies [Burning] for 2 turns to enemy attacking this unit. [Burning] unit takes 10 damage at turn start.]",
+		
+					"[Target Unit] gains the [Burning] status for [2] turn(s) <upon entering combat> <when defending> <hidden from users>", 
+		]
+	},
+	
 	
 	//~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~//
 	//							Neutral List																			  //
@@ -2367,7 +2422,6 @@
 					"Comment [Takes 10 damage at turn start]",
 					
 					"[This Unit] takes [10] damage <upon turn start> <hidden from users>",
-					"[This Unit] takes [10] damage <upon gaining the [Infected] status> <when adjacent to a [Infected Aura] unit> <hidden from users>",
 		]
 	},
 	{

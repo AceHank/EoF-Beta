@@ -362,7 +362,7 @@
 		"outerColor": [225, 140, 50],
 		"innerColor": [5, 120, 65],
 		"uniqueName": "Draconic Wisdom",
-		"uniques": ["Comment [Melee footman units gain the ability to Fly, they may pass through impassable terrains and cannot be attacked by Melee units during its duration]",
+		"uniques": ["Comment [Melee Sword/Gunpowder-type units gain the ability to Fly, they may pass through impassable terrains and cannot be attacked by Melee units during its duration]",
 					"Comment [Gain 15 Influence when gifting a unit with Flying abiility to City-States]"
 		
 					"Gain [15] Influence with a [Fly] gift to a City-State <hidden from users>", 
@@ -1175,7 +1175,6 @@
 					
 					"Free [Peacemaker Spell] appears <upon entering a new era> <hidden from users>",
 					
-					"[+15]% Strength <when defending> <vs [Ranged] units> <when adjacent to a [Protection] unit> <hidden from users>",
 					],
 		"cities": ["Blasicken","Phocaea","Elashmunein","Poitien","Velitrae","Niue","Boien","Ishe","Madirae","Kiea",
 			"Sil Ifken","Ringsten","Godthenae","Hellulae","Novosten"],
@@ -2263,7 +2262,7 @@
 					"Comment [Gain 1 [Favor] upon defeating a non-[Barbarian] unit]",
 					"Comment [Gain 10 [Favor] upon entering new era]",
 					"Comment [After accumulating 30 [Favor], a [Valkyrie] will fight with us for 10 turns, increasing by 1 turn for every era]",
-					"Comment [You can't gain [Favor] from defeating units when a [Valkyrie] is present]",
+					"Comment [You can't gain [Favor] from losing or defeating units when a [Valkyrie] is present]",
 					
 					//Favor
 					"Instantly gain [10] [Favor] <upon entering a new era> <hidden from users>",
@@ -2590,7 +2589,7 @@
 		"innerColor": [92, 0, 163],
 
 		"uniqueName": "Farr-e Dutushe",
-		"uniques": ["Comment [Golden Age's [Production] and [Culture] bonuses are increased by 50%]",
+		"uniques": ["Comment [+10% [Production] and [Culture] during Golden Ages]",
 					"Comment [[Asha]: +10% Great Person generation in all cities, is earned upon declaring friendship for the first time]",
 					"Comment [[Mihir]: +15% Strength for all units, is earned upon declaring a defensive pact for the first time]",
 					"Comment [Reset [Asha] and [Mihir] if this Civilization declares war with a major Civilization]",
@@ -2996,10 +2995,11 @@
 		"uniqueName": "Most Profane Throne",
 		"uniques": ["Comment [Cast an [Unholy Ritual] once every era, consuming [Soul] for powerful empire-wide effects (See Civilopedia for the list)]",
 					"Comment [Gain 1 [Soul] upon defeating a non-[Barbarian] unit]",
-					"Comment [Gain 5 [Soul] upon constructing [Faith] building (once per building name per city)]",
+					"Comment [Gain 5 [Soul] upon constructing [Faith] building (once per building name per city) and upon conquering a city]",
 					
 					//Backend
 					"Instantly gain [1] [Soul] <upon defeating a [non-[Barbarian]] unit> <hidden from users>",
+					"Instantly gain [5] [Soul] <upon conquering a city> <hidden from users>",
 					"Triggers a [Unholy Ritual] event <upon entering a new era> <hidden from users>",
 					
 					//Unholy Ritual
@@ -3413,8 +3413,99 @@
 					"[Land] units gain the [Jade Elixir] promotion <hidden from users>",
 					
 					],
-		"cities": ["Qingyun","Yunxiao","Lingfeng","Cangyun","Feixia","Xuanfeng","Baiyun","Jianmen","Yunling","Qixia","Tianchi","Songyun","Zhaoyue","Yujing","Tianjian"],
+		"cities": ["Hanguang", "Yunti", "Cangxu", "Ningxi", "Jiuxiao", "Qingxu", "Taiyi", "Linghan", "Yingchu", "Zhenlei", "Xuanjing", "Dansha", "Guiyuan", "Wuchen", "Yaoguang"],
 		"spyNames": ["Lin Yue","Shen Feng","Gu Qing","Xu Ming","Han Xue"],
+		"civilopediaText": [
+			{"text":"Desc"},
+			{"text":"Desc"},
+        ]
+	},
+	
+	//Zhou Heng of Taoyuan Dynasty
+	{
+		"name": "Taoyuan Dynasty",
+		"leaderName": "Zhou Heng",
+		"adjective": ["Taoyuans"],
+		"startBias": ["River"],
+	//	"preferredVictoryType": "Domination",
+	//	"personality": "",
+		
+		"startIntroPart1": ".",
+		"startIntroPart2": "Can you build a civilization that will stand the test of time?",
+		
+		"declaringWar": ".",
+		"attacked": ".!",
+		"defeated": ".",
+		"introduction": "Greetings!",
+		
+		"neutralHello": ".",
+		"hateHello": ".",
+		"tradeRequest": ".",
+					
+		"outerColor": [145, 45, 60],
+		"innerColor": [145, 195, 205],
+
+		"uniqueName": "Mandate of Heaven",
+		"uniques": [
+					"Comment [Free Great Person appears for every 3rd [Golden Age] entered]",
+					"Comment [Military units gain +15% Strength and can build [Farm] when not in [Golden Age]]",
+					"Comment [Gain access to [Fire Lancer]]",
+					
+					//backend
+					"Chinese Dynasty <hidden from users>",
+					"[Military] units gain the [Tuntian] promotion <hidden from users>",
+					//GP stuff
+					"Instantly gain [1] [Counter Something] <upon entering a Golden Age> <hidden from users>",
+					"Instantly gain [-3] [Counter Something] <upon entering a Golden Age> <when above [3] [Counter Something]> <hidden from users>",
+					"Free Great Person <upon entering a Golden Age> <when number of [Counter Something] is equal to [3]> <hidden from users>",
+					
+					],
+		"cities": ["Tianxia", "Fengchu", "Dongfeng", "Wenjiu", "Qijin", "Lianhuan", "Chiyan", "Chitu", "Dilu", "Fangtian", "Qinggang", "Yitian", "Maolu", "Shuijing", "Sangu", "Zhulu"],
+		"spyNames": ["Zhao Ren", "Wang Shu", "Chen Yu", "Liu Feng", "Sun Qian"],
+		"civilopediaText": [
+			{"text":"Desc"},
+			{"text":"Desc"},
+        ]
+	},
+	
+	//Yu Lian of Yujiang Dynasty
+	{
+		"name": "Yujiang Dynasty",
+		"leaderName": "Yu Lian",
+		"adjective": ["Yujiangs"],
+		"startBias": ["River"],
+		"preferredVictoryType": "Cultural",
+	//	"personality": "",
+		
+		"startIntroPart1": ".",
+		"startIntroPart2": "Can you build a civilization that will stand the test of time?",
+		
+		"declaringWar": ".",
+		"attacked": ".!",
+		"defeated": ".",
+		"introduction": "Greetings!",
+		
+		"neutralHello": ".",
+		"hateHello": ".",
+		"tradeRequest": ".",
+					
+		"outerColor": [55, 125, 125],
+		"innerColor": [225, 215, 185]
+
+		"uniqueName": "Hundred Beasts Court",
+		"uniques": [
+					"Comment [[+1]% Production when constructing World Wonder for every World Wonder constructed by other known Civilizations]",
+					"[Mounted] units gain the [Beast Rider] promotion",
+					"Comment [Gain access to [Fire Lancer]]",
+					
+					//backend
+					"Chinese Dynasty <hidden from users>",
+					//Wonders stuff positive
+					"[+1]% Production when constructing [World Wonder] buildings [in all cities] <for every [[World Wonder] Buildings by [{non-[Yujiang Dynasty]} {Known}] Civilizations]> <hidden from users>",
+					
+					],
+		"cities": ["Hetu", "Luoshu", "Biyong", "Mingtang", "Shendao", "Luanyu", "Fenglai", "Yongzhao", "Jingyun", "Chengxiang", "Qingbo", "Zhaoxiang", "Longyan", "Yinglong", "Yunhan", "Xianrui"],
+		"spyNames": ["Wei Jian", "Zhao Ming", "Lin Yue", "Chen Rui", "Xu Wen"],
 		"civilopediaText": [
 			{"text":"Desc"},
 			{"text":"Desc"},

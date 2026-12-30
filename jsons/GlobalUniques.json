@@ -8,6 +8,7 @@
 		"[-100]% to Flank Attack bonuses <vs [Flank Immune] units>",
 		"[-50]% to Flank Attack bonuses <vs [Flank Resist] units>",
 		"[+50]% to Flank Attack bonuses <vs [Blinded] units>",
+		"[+20]% Strength <when defending> <vs [Ranged] units> <when adjacent to a [Dome of Protection] unit> <hidden from users>",
 		//Arata Clan
 		"[-99] Movement <within [1] tiles of a [YamajiroMarker]> <in [Enemy] tiles>",
 		//Ekkimil Empire
@@ -27,9 +28,9 @@
 		//The Justfolk
 		"[-5]% Strength <vs [The Justfolk] units> <for every [20] [[Military] Units]>",
 		//The Kaleeki
-		"Provides [1] [CD Limit] <if [Increase Chrono Disruption Limit] is constructed by anybody>",
-		"Provides [1] [CD Limit] <if [Increase Chrono Disruption Limit I] is constructed by anybody>",
-		"Provides [1] [CD Limit] <if [Increase Chrono Disruption Limit II] is constructed by anybody>",
+		"Provides [1] [CD Limit] <if [Increase Chrono Disruption Limit] is constructed by anybody> <for [non-[The Kaleeki]] Civilizations>",
+		"Provides [1] [CD Limit] <if [Increase Chrono Disruption Limit I] is constructed by anybody> <for [non-[The Kaleeki]] Civilizations>",
+		"Provides [1] [CD Limit] <if [Increase Chrono Disruption Limit II] is constructed by anybody> <for [non-[The Kaleeki]] Civilizations>",
 
         // Filtering uniques must be listed here to tell RulesetValidator they're OK despite untyped
         "Aircraft"
@@ -37,8 +38,6 @@
     ],
 	"unitUniques": [
 					
-		//Blighted
-		"[This Unit] gains the [Infected] status for [2] turn(s) <upon turn start> <when adjacent to a [Infected Aura] unit> <for units without [Infected]>",
 		//Celestials
 		"[This Unit] takes [40] damage <upon defeating a [Volatile] unit> <for [Melee] units>", 
 		"[This Unit] takes [20] damage <upon defeating a [Volatile] unit> <for [Ranged] units>", 
@@ -48,16 +47,8 @@
 		"[This Unit] gains the [Poisoned] status for [2] turn(s) <upon entering combat> <when attacking> <vs [Poisonous Scales] units> <for [Melee] units>",
 		//Kaleeki
 		"[This Unit] gains the [Dimensional Prison] status for [2] turn(s) <upon entering combat> <when attacking> <vs [Chrono Disruption] units> <when number of [[Dimensional Prison] Units] is different than [CD Limit]>",
-		"[This Unit] gains the [Explosive Charge] status for [1] turn(s) <upon turn start> <when adjacent to a [Explosive Charge] unit>",
 		//Night Elven
 		"[This Unit] gains the [Elune's Rooted] status for [2] turn(s) <upon entering a [Enchanted Forest] tile> <in [Enemy Land] tiles> <for units without [Elune's Protection]> <if [Elune's Shrine] is constructed by anybody>",
-		//Phrygian Kingdom
-		"[This Unit] gains the [Binded] status for [3] turn(s) <upon entering combat> <when attacking> <vs [Gordian Knot] units>",
-		//Thanatos Theocracy
-		"[This Unit] gains the [Baned] status for [1] turn(s) <upon entering combat> <when attacking> <vs [Disturbing Presence] units>",
-		//Troglodyte
-		"[This Unit] takes [10] damage <upon entering combat> <when attacking> <vs [Retribution] units> <for [Melee] units> <for [non-[Air]] units>", 
-		"[This Unit] takes [5] damage <upon entering combat> <when attacking> <vs [Retribution] units> <for [Ranged] units> <for [non-[Air]] units>",
 		//Vigilo Order
 		"[This Unit] gains the [Debuff Immune] status for [1] turn(s) <upon turn end> <when stacked with a [Potionist] unit>",
 			
@@ -70,9 +61,5 @@
 		"[1] additional attacks per turn <when stacked with a [Rallying Cry] unit>", 	//Rallying Cry
 		"Can move after attacking <when stacked with a [Rallying Cry] unit>", 	//Rallying Cry
 					
-		//Healer
-		"[This Unit] heals [5] HP <upon turn end> <when adjacent to a [Healer 1] unit> <for [{non-[Air]} {Land}] units>",
-		"[This Unit] heals [5] HP <upon turn end> <when adjacent to a [Healer 2] unit> <for [{non-[Air]} {Land}] units>",
-		"[This Unit] heals [5] HP <upon turn end> <when stacked with a [Healer 2] unit> <for [{non-[Air]} {Land}] units>",
 	],
 }

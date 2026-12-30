@@ -333,7 +333,7 @@
 		"happiness": 2,
 		"hurryCostModifier": 50,
 		"uniques": ["Removes extra unhappiness from annexed cities", "Comment [Can be built in your own cities]",
-					"Comment [Gain +3 Golden Age points every turn]",
+					"Comment [Gain +3 Golden Age points every turn]", "Destroyed when the city is captured",
 					"Instantly gain [3] [Golden Age points] <upon turn end> <hidden from users>",
 		],
 		"requiredTech": "Mathematics",
@@ -589,9 +589,9 @@
 		"uniqueTo": "The Titans",
 		"replaces": "Colosseum",
 		"maintenance": 1,
-		"happiness": 2,
+		"happiness": 3,
 		"hurryCostModifier": 25,
-		"uniques": ["All newly-trained [relevant] units [in this city] receive the [Shock I] promotion"],
+		"uniques": ["All newly-trained [Military] units [in this city] receive the [Shock I] promotion"],
 		"requiredTech": "Construction",
 		"civilopediaText": [
 			{"text": "The Titans has a tradition of fighting for entertainment. Even though it has 'Blood' in the name, the Arena of Blood outlaw the act of killing and incapacitating in the Arena."},
@@ -2111,8 +2111,25 @@
 					
 					],
 		"hurryCostModifier": 25,
-		"maintenance": 1,
+		"maintenance": 2,
 		"requiredTech": "Theology"
+	},
+	
+	//Taoyuan Dynasty
+	{
+		"name": "Wen Pavilion",
+		"uniqueTo": "Taoyuan Dynasty",
+		"replaces": "Library",
+		"specialistSlots": {"Scientist": 1},
+		"hurryCostModifier": 25,
+		"maintenance": 1,
+		"uniques": ["[+1 Science] per [2] population [in this city]", "Comment [+1 Scientist slot]",
+					"[+1 Culture] from every [Scientist] <in this city>",
+		],
+		"requiredTech": "Writing",
+		"civilopediaText": [
+			{"text": "A place where the Archiver store their records of the world."},
+        ]
 	},
 	
 	/*
