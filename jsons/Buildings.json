@@ -720,7 +720,7 @@
 	
 	//Lyrian Kingdom
 	{
-		"name": "Bulwark",
+		"name": "Grand Walls",
 		"uniqueTo": "Lyrian Kingdom",
 		"replaces": "Walls",
 		"cityStrength": 5

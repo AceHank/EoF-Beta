@@ -818,7 +818,7 @@
 		"uniques": ["[+1] Sight", "Withdraws before melee combat <with [80]% chance>"],
 		"hurryCostModifier": 30,
 		"attackSound": "cannon"
-		"promotions": ["Boarding Party I", "Supply"],
+		"promotions": ["Boarding Party I", "Supply", "Thalassic Affinity"],
 		"civilopediaText": [
 			{"text": "A type of Chinese sailing ship with fully battened sails. Famous for their easy to produce frame."},
         ]
@@ -2835,7 +2835,7 @@
 		"uniques": ["Consumes [2] [Horses]",
 					"Can move after attacking","No defensive terrain bonus","[-33]% Strength <vs cities> <when attacking>",
 		],
-		"promotions": ["Fire Punisher", "Regeneration", "Beast Rider"],
+		"promotions": ["Fire Punisher", "Regeneration"],
 		"hurryCostModifier": 20,
 		"attackSound": "nonmetalhit",
 		"civilopediaText": [
@@ -2843,7 +2843,7 @@
         ]
 	},
 	{
-		"name": "Longma Cataphract",
+		"name": "Bixie Cataphract",
 		"replaces": "Knight",
 		"uniqueTo": "Yujiang Dynasty",
 		"unitType": "Mounted",
@@ -2854,7 +2854,7 @@
 		"obsoleteTech": "Combustion",
 		"upgradesTo": "Cavalry",
 	//	"requiredResource": "Horses",
-		"promotions": ["Sturdy", "Heavily Armored", "Beast Rider"],
+		"promotions": ["Sturdy", "Heavily Armored", "Warding"],
 		"uniques": ["Consumes [2] [Horses]", "Comment [Obsolete at [Combustion] vs [Military Science]]", "[+7] Strength <after discovering [Military Science]>",
 					"Can move after attacking","No defensive terrain bonus","[-33]% Strength <vs cities> <when attacking>","Never appears as a Barbarian unit",
 		],
@@ -2871,11 +2871,11 @@
 		"replaces": "Pikeman",
 		"unitType": "Sword",
 		"movement": 2,
-		"strength": 17,
+		"strength": 16,
 		"cost": 90,
 		"requiredTech": "Civil Service",
-		"promotions": ["Huoqiang"],
-		"uniques": ["[+50]% Strength <vs [Mounted] units>"],
+	//	"promotions": ["Huoqiang"],
+		"uniques": ["[+50]% Strength <vs [Mounted] units>", "Before engaging in combat performs an extra ranged attack with [100]% of melee combat strength",],
 		"upgradesTo": "Lancer",
 		"obsoleteTech": "Metallurgy",
 		"attackSound": "metalhit",

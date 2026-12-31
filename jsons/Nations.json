@@ -362,7 +362,7 @@
 		"outerColor": [225, 140, 50],
 		"innerColor": [5, 120, 65],
 		"uniqueName": "Draconic Wisdom",
-		"uniques": ["Comment [Melee Sword/Gunpowder-type units gain the ability to Fly, they may pass through impassable terrains and cannot be attacked by Melee units during its duration]",
+		"uniques": ["Comment [Melee footman units gain the ability to Fly, they may pass through impassable terrains and cannot be attacked by Melee units during its duration]",
 					"Comment [Gain 15 Influence when gifting a unit with Flying abiility to City-States]"
 		
 					"Gain [15] Influence with a [Fly] gift to a City-State <hidden from users>", 
@@ -1045,10 +1045,10 @@
 		"innerColor": [35, 77, 108],
 		"uniqueName": "Byggare",
 		"uniques": ["Comment [+40% [Production] when constructing World Wonder for the first time in a city]",
-					"Comment [Military Land units gain +15% Strength but are more expensive to produce]",
+					"Comment [Military Land units gain +20% Strength but are more expensive to produce]",
 					
 					"[+40]% Production when constructing [World Wonder] wonders [in all cities] <in cities without a [World Wonder]> <hidden from users>",
-					"[+15]% Strength <for [{Military} {Land}] units> <hidden from users>", 
+					"[+20]% Strength <for [{Military} {Land}] units> <hidden from users>", 
 					"[Gold] cost of purchasing [{Military} {Land}] units [+43]% <hidden from users>", 
 					"[Faith] cost of purchasing [{Military} {Land}] units [+43]% <hidden from users>", 
 					"[-30]% Production when constructing [{Military} {Land}] units [in all cities] <hidden from users>"
@@ -1134,7 +1134,14 @@
 		"uniqueName": "Abundance of Wealth",
 		"uniques": ["Comment [+1 [Gold] from [Coast]]",
 					"Comment [Receive 3 [Porcelain]s in Capital upon constructing [National Treasury]]",
+					"[Water] units gain the [Thalassic Affinity] promotion",
 					
+					"Comment [\n[Thalassic Affinity]:]",
+					"Comment [Land unit: 1 Movement to embark/disembark; May attack when embarked]",
+					"Comment [Water unit: Ignores Zone of Control; +50% Flank Attack bonuses]",
+					"Comment [Air unit: [+2] Range within 1-tile of Water tile]",
+					
+					//backend
 					"[+1 Gold] from every [Coast] <hidden from users>",
 					"Gain a free [Qingbai Wares] [in capital] <if [National Treasury] is constructed> <hidden from users>"
 					],
@@ -3495,11 +3502,13 @@
 		"uniqueName": "Hundred Beasts Court",
 		"uniques": [
 					"Comment [[+1]% Production when constructing World Wonder for every World Wonder constructed by other known Civilizations]",
-					"[Mounted] units gain the [Beast Rider] promotion",
+					"Comment [Mounted units gain +1 Movement when below 50 HP and +15% Strength vs Fortified units]",
 					"Comment [Gain access to [Fire Lancer]]",
 					
 					//backend
 					"Chinese Dynasty <hidden from users>",
+					"[+1] Movement <when below [50] HP> <for [Mounted] units> <hidden from users>",
+					"[+15]% Strength <vs [Fortified] units> <for [Mounted] units> <hidden from users>",
 					//Wonders stuff positive
 					"[+1]% Production when constructing [World Wonder] buildings [in all cities] <for every [[World Wonder] Buildings by [{non-[Yujiang Dynasty]} {Known}] Civilizations]> <hidden from users>",
 					

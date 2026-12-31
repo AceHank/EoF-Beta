@@ -136,9 +136,9 @@
 	//Sacred Sun Theocracy~~~~~~~
 	{
 		"name": "Devoted Learner",
-		"uniques": ["Comment [When adjacent to a [Great Prophet], this unit gain 1 XP every 2 turns]",
+		"uniques": ["Comment [When adjacent to a [Great Prophet], this unit gain 1 XP every 3 turns]",
 		
-					"[This Unit] gains [1] XP <upon turn end> <every [2] turns> <when adjacent to a [Great Prophet] unit> <hidden from users>",
+					"[This Unit] gains [1] XP <upon turn end> <every [3] turns> <when adjacent to a [Great Prophet] unit> <hidden from users>",
 		]
 	},
 	
@@ -1146,16 +1146,16 @@
 	//Lithoid Combine~~~~~~~
 	{
 		"name": "Reckless Spewing",		
-		"uniques": ["Comment [Activate to gain unlimited attack and no damage penalty for wounded units for 1 turn, but takes 30 damage with every attack. Cannot attack Cities during the duration. Can only be activated at full HP.]",
+		"uniques": ["Comment [Activate to gain +2 additional attack and no damage penalty for wounded units for this turn, but takes 90 damage. Can only be activated at full HP.]",
 					"[This Unit] gains the [Reckless Spewing Active] status for [1] turn(s) <for [0] movement> <when above [99] HP> <hidden from users>",]
 	},
 	{
 		"name": "Reckless Spewing Active",
 		"uniques": ["Comment [Reckless Spewing is active]", 
 					"[+1]% Strength <hidden from users>", 
-					"[99] additional attacks per turn", "No damage penalty for wounded units",
-					"[This Unit] gains [1] movement <upon damaging a [All] unit>", "Cannot attack <vs cities>",
-					"[This Unit] takes [30] damage <upon damaging a [All] unit>"],
+					"[2] additional attacks per turn", "No damage penalty for wounded units",
+					"[This Unit] gains [1] movement <upon entering combat> <when attacking>",
+					"[This Unit] takes [90] damage <upon gaining the [Reckless Spewing Active] status>"],
 	},
 	
 	//Shinso~~~~~~~
@@ -2258,8 +2258,7 @@
 		
 					"[Target Unit] gains the [Burning] status for [2] turn(s) <upon entering combat> <when defending> <hidden from users>", 
 		]
-	},
-	
+	},	
 	
 	//~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~//
 	//							Neutral List																			  //
@@ -2559,6 +2558,42 @@
 					
 					"[+1]% Strength <hidden from users>",
 		],
+	},
+	
+	{
+		"name": "Warding",		
+		"uniques": ["Comment [Negate the first debuff gained on enemy turn]", 
+					"[This Unit] gains the [Debuff Immune] status for [1] turn(s) <upon turn end> <hidden from users>",
+					
+					"[This Unit] loses the [Debuff Immune] status <upon gaining the [Stunned] status> <hidden from users>",
+					"[This Unit] loses the [Debuff Immune] status <upon gaining the [Baned] status> <hidden from users>",
+					"[This Unit] loses the [Debuff Immune] status <upon gaining the [Burning] status> <hidden from users>",
+					"[This Unit] loses the [Debuff Immune] status <upon gaining the [Binded] status> <hidden from users>",
+					"[This Unit] loses the [Debuff Immune] status <upon gaining the [Bleeding] status> <hidden from users>",
+					"[This Unit] loses the [Debuff Immune] status <upon gaining the [Blinded] status> <hidden from users>",
+					"[This Unit] loses the [Debuff Immune] status <upon gaining the [Brittle] status> <hidden from users>",
+					"[This Unit] loses the [Debuff Immune] status <upon gaining the [Broken] status> <hidden from users>",
+					"[This Unit] loses the [Debuff Immune] status <upon gaining the [Chained] status> <hidden from users>",
+					"[This Unit] loses the [Debuff Immune] status <upon gaining the [Chilled] status> <hidden from users>",
+					"[This Unit] loses the [Debuff Immune] status <upon gaining the [Crippled] status> <hidden from users>",
+					"[This Unit] loses the [Debuff Immune] status <upon gaining the [Crushed] status> <hidden from users>",
+					"[This Unit] loses the [Debuff Immune] status <upon gaining the [Disarmed] status> <hidden from users>",
+					"[This Unit] loses the [Debuff Immune] status <upon gaining the [Disoriented] status> <hidden from users>",
+					"[This Unit] loses the [Debuff Immune] status <upon gaining the [Ensnared] status> <hidden from users>",
+					"[This Unit] loses the [Debuff Immune] status <upon gaining the [Fatigued] status> <hidden from users>",
+					"[This Unit] loses the [Debuff Immune] status <upon gaining the [Frostbitten] status> <hidden from users>",
+					"[This Unit] loses the [Debuff Immune] status <upon gaining the [Frozen] status> <hidden from users>",
+					"[This Unit] loses the [Debuff Immune] status <upon gaining the [Infected] status> <hidden from users>",
+					"[This Unit] loses the [Debuff Immune] status <upon gaining the [Marked] status> <hidden from users>",
+					"[This Unit] loses the [Debuff Immune] status <upon gaining the [Poisoned] status> <hidden from users>",
+					"[This Unit] loses the [Debuff Immune] status <upon gaining the [Rooted] status> <hidden from users>",
+					"[This Unit] loses the [Debuff Immune] status <upon gaining the [Elune's Rooted] status> <hidden from users>",
+					"[This Unit] loses the [Debuff Immune] status <upon gaining the [Shackled] status> <hidden from users>",
+					"[This Unit] loses the [Debuff Immune] status <upon gaining the [Shocked] status> <hidden from users>",
+					"[This Unit] loses the [Debuff Immune] status <upon gaining the [Slowed] status> <hidden from users>",
+					"[This Unit] loses the [Debuff Immune] status <upon gaining the [Withered] status> <hidden from users>",
+					
+					]
 	},
 	
 	/*
