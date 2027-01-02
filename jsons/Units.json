@@ -2826,7 +2826,7 @@
 		"replaces": "Horseman",
 		"unitType": "Mounted",
 		"movement": 4,
-		"strength": 13,
+		"strength": 15,
 		"cost": 90,
 		"requiredTech": "Horseback Riding",
 		"upgradesTo": "Knight",
@@ -2848,7 +2848,7 @@
 		"uniqueTo": "Yujiang Dynasty",
 		"unitType": "Mounted",
 		"movement": 4,
-		"strength": 21,
+		"strength": 22,
 		"cost": 150,
 		"requiredTech": "Chivalry",
 		"obsoleteTech": "Combustion",
@@ -2884,6 +2884,7 @@
         ]
 	},
 	
+	/*
 	//Test Purpose
 		{
 			"name": "Meo",
@@ -2934,5 +2935,5 @@
 				{"text": "Test unit"},
 			]
 		},
-	
+	*/
 ]

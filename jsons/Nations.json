@@ -3502,13 +3502,13 @@
 		"uniqueName": "Hundred Beasts Court",
 		"uniques": [
 					"Comment [[+1]% Production when constructing World Wonder for every World Wonder constructed by other known Civilizations]",
-					"Comment [Mounted units gain +1 Movement when below 50 HP and +15% Strength vs Fortified units]",
+					"Comment [Mounted units gain +1 Movement when below 50 HP and +25% Strength vs Fortified units]",
 					"Comment [Gain access to [Fire Lancer]]",
 					
 					//backend
 					"Chinese Dynasty <hidden from users>",
 					"[+1] Movement <when below [50] HP> <for [Mounted] units> <hidden from users>",
-					"[+15]% Strength <vs [Fortified] units> <for [Mounted] units> <hidden from users>",
+					"[+25]% Strength <vs [Fortified] units> <for [Mounted] units> <hidden from users>",
 					//Wonders stuff positive
 					"[+1]% Production when constructing [World Wonder] buildings [in all cities] <for every [[World Wonder] Buildings by [{non-[Yujiang Dynasty]} {Known}] Civilizations]> <hidden from users>",
 					
